@@ -1,5 +1,6 @@
 name: Suggest a hackathon
-about: Suggest an event with an official source
+description: Suggest an event for source review. An issue does not publish a listing.
+title: "Event: "
 labels: [event]
 body:
   - type: input
@@ -11,12 +12,14 @@ body:
   - type: input
     id: official
     attributes:
-      label: Official organizer URL
+      label: Official organizer event URL
       placeholder: https://
     validations:
       required: true
   - type: textarea
-    id: details
+    id: evidence
     attributes:
-      label: Verified dates, eligibility, and location
-      description: Add links for each fact. Leave unknown details blank.
+      label: Dates, deadline, registration, eligibility, location, and source links
+      description: Link each fact to the organizer. Leave unknown facts blank.
+    validations:
+      required: true

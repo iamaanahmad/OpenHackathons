@@ -37,7 +37,17 @@
       "https://qnx.devpost.com/rules"
     ],
     "last_verified": "2026-12-14",
-    "featured": true
+    "featured": true,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "codegeist-2026",
@@ -75,7 +85,17 @@
       "https://codegeist2026.devpost.com/rules"
     ],
     "last_verified": "2026-12-14",
-    "featured": true
+    "featured": true,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "cognizant-agentic-web-2027",
@@ -112,7 +132,17 @@
       "https://cognizant-agenticweb.devpost.com/"
     ],
     "last_verified": "2026-12-14",
-    "featured": false
+    "featured": false,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "cloud9-jetbrains-2026",
@@ -151,7 +181,17 @@
       "https://cloud9.devpost.com/"
     ],
     "last_verified": "2026-12-14",
-    "featured": false
+    "featured": false,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "twilio-voice-ai-2027",
@@ -190,7 +230,17 @@
       "https://twilio.devpost.com/rules"
     ],
     "last_verified": "2026-12-14",
-    "featured": true
+    "featured": true,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "aeco-bau-2027",
@@ -219,7 +269,17 @@
       "https://luma.com/gpm4s6w7"
     ],
     "last_verified": "2026-12-14",
-    "featured": false
+    "featured": false,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "ddd-b2b-2027",
@@ -252,7 +312,17 @@
       "https://luma.com/ne4kxwcd"
     ],
     "last_verified": "2026-12-14",
-    "featured": false
+    "featured": false,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "hacknorth-chennai-2026",
@@ -293,7 +363,17 @@
       "https://hacknorth.devfolio.co/overview"
     ],
     "last_verified": "2026-12-14",
-    "featured": false
+    "featured": false,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "openverse-india-2026",
@@ -326,7 +406,17 @@
       "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
     ],
     "last_verified": "2026-12-14",
-    "featured": false
+    "featured": false,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   },
   {
     "id": "cape-town-hackmamba-2027",
@@ -362,6 +452,16 @@
       "https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c"
     ],
     "last_verified": "2026-12-14",
-    "featured": false
+    "featured": false,
+    "added_at": "2026-12-14",
+    "updated_at": "2026-12-14",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Check official rules for geographic restrictions."
+    }
   }
 ]
