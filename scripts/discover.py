@@ -11,7 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / 'data/candidates.json'
-SOURCES = ['X hackathon', 'LinkedIn hackathon', 'Reddit hackathon', 'Devpost hackathon', 'Devfolio hackathon', 'MLH hackathon', 'DoraHacks hackathon', 'Unstop hackathon', 'Superteam Earn hackathon', 'Luma hackathon', 'university hackathon']
+SOURCES = ['X hackathon', 'LinkedIn hackathon', 'Reddit hackathon', 'Devpost hackathon', 'Devfolio hackathon', 'MLH hackathon', 'DoraHacks hackathon', 'Unstop hackathon', 'HackerEarth hackathon', 'lablab.ai hackathon', 'Kaggle competition', 'ETHGlobal hackathon', 'Hack2skill hackathon', 'Reskilll hackathon', 'HackIndia hackathon', 'HackerRank hackathon', 'TAIKAI hackathon', 'AngelHack hackathon', 'Superteam Earn hackathon', 'Luma hackathon', 'university hackathon']
 REGIONS = ['Africa', 'Asia', 'Europe', 'North America', 'South America', 'Oceania', 'Middle East']
 LOCAL = ['hackathon España', 'hackathon Brasil', 'hackathon India', 'hackathon France', 'hackathon Deutschland', 'hackathon 日本', 'hackathon مصر']
 QUERIES = [f'{s} 2027 registration' for s in SOURCES] + [f'hackathon {r} 2027 registration' for r in REGIONS] + LOCAL
@@ -24,7 +24,7 @@ def fetch(query):
     for item in root.findall('./channel/item')[:12]:
         title = item.findtext('title', '').strip()
         link = item.findtext('link', '').strip()
-        if title and link and re.search(r'hackathon|buildathon|coding challenge', title, re.I):
+        if title and link and re.search(r'hackathon|buildathon|coding challenge|competition', title, re.I):
             yield {'title': title, 'discovery_url': link, 'query': query, 'status': 'unverified'}
 
 def main():
