@@ -36,8 +36,22 @@ jobs:
             git commit -m 'Refresh hackathon discovery and listings'
             git push
           fi
+      - name: Check Pages availability
+        id: pages_state
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if gh api "repos/${GITHUB_REPOSITORY}/pages" > /dev/null 2>&1; then
+            echo 'enabled=true' >> "$GITHUB_OUTPUT"
+          else
+            echo 'enabled=false' >> "$GITHUB_OUTPUT"
+            echo 'Pages is not enabled. Set Source to GitHub Actions in repository Settings > Pages.' >> "$GITHUB_STEP_SUMMARY"
+          fi
       - uses: actions/configure-pages@v5
+        if: steps.pages_state.outputs.enabled == 'true'
       - uses: actions/upload-pages-artifact@v3
+        if: steps.pages_state.outputs.enabled == 'true'
         with:
           path: site
       - uses: actions/deploy-pages@v4
+        if: steps.pages_state.outputs.enabled == 'true'
