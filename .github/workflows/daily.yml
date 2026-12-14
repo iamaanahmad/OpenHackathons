@@ -23,6 +23,17 @@ jobs:
       - run: python3 -m unittest discover -s tests -v
       - run: python3 scripts/catalog.py
       - run: python3 scripts/check_links.py > link-report.json
+      - name: Summarize link checks
+        run: |
+          python3 - <<'PYREPORT' >> "$GITHUB_STEP_SUMMARY"
+          import json
+          rows = [row for row in json.load(open('link-report.json')) if row['outcome'] != 'ok']
+          print('## Organizer links needing review')
+          if not rows:
+              print('No link failures found.')
+          for row in rows:
+              print(f"- [{row['name']}]({row['url']}): {row['status']} ({row['outcome']}). {row['next_action']}")
+          PYREPORT
       - uses: actions/upload-artifact@v4
         with:
           name: link-report

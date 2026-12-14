@@ -2,16 +2,16 @@
 
 Find verified hackathons worldwide. Filter by region, mode, technology, prize, and deadline. Every listing links to its organizer.
 
-**10 open events** · Last generated 2026-12-14 UTC · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
+**10 current listings** · Catalog updated 2026-12-14 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
 
 Missing details stay unknown. Dates and eligibility can change; check the official page before entering.
 
-## Open hackathons
+## Current hackathons
 
 | Deadline | Hackathon | Region / mode | Prize | Official source |
 |---|---|---|---|---|
-| 15 Dec 2026; time not stated | [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7) | Europe / offline | Not announced | [Organizer](https://luma.com/gpm4s6w7) |
 | 15 Dec 2026, 2:00 PM EST | [QNX Global Hackathon](https://qnx.devpost.com/) | Global / online | $50,000 cash | [Organizer](https://qnx.devpost.com/) |
+| 15 Dec 2026; time not stated | [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7) | Europe / offline | Not announced | [Organizer](https://luma.com/gpm4s6w7) |
 | Submit by 18 Dec 2026; time not stated | [HackNorth 2026](https://hacknorth.devfolio.co/overview) | Asia / hybrid | $3,676 in prizes | [Organizer](https://hacknorth.devfolio.co/overview) |
 | 22 Dec 2026, noon PST | [Codegeist 2026](https://codegeist2026.devpost.com/) | Global / online | $120,000 cash | [Organizer](https://codegeist2026.devpost.com/) |
 | Register by 24 Dec 2026, 11:59 PM IST | [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473) | Asia / online | ₹5,000 first prize | [Organizer](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473) |
@@ -69,11 +69,11 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ## Recently added
 
-[AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [QNX Global Hackathon](https://qnx.devpost.com/), [HackNorth 2026](https://hacknorth.devfolio.co/overview), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
 ## Closing soon
 
-[AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [QNX Global Hackathon](https://qnx.devpost.com/), [HackNorth 2026](https://hacknorth.devfolio.co/overview)
+[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview)
 
 ## High prize
 

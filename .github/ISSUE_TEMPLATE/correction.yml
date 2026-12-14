@@ -1,5 +1,6 @@
 name: Correct a listing
-about: Report a changed date, broken link, or wrong fact
+description: Report a changed date, broken link, or wrong fact with an organizer source.
+title: "Correction: "
 labels: [correction]
 body:
   - type: input
@@ -11,6 +12,13 @@ body:
   - type: textarea
     id: correction
     attributes:
-      label: Correction and official source
+      label: What changed, and what should the listing say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source URL
+      placeholder: https://
     validations:
       required: true
