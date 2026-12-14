@@ -1,0 +1,126 @@
+#!/usr/bin/env python3
+"""Validate the source catalog and render README and static Pages files."""
+import argparse
+import html
+import json
+import re
+from datetime import date, datetime, time, timezone, timedelta
+from pathlib import Path
+from urllib.parse import urlparse
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data/events.json"
+SITE = ROOT / "site"
+REQUIRED = {"id", "name", "organizer", "description", "start_date", "end_date", "deadline", "deadline_label", "region", "country", "city", "mode", "technologies", "eligibility", "team_size", "prize", "travel_sponsorship", "fee", "tracks", "official_url", "source_urls", "last_verified", "featured"}
+
+
+def deadline_value(value):
+    if len(value) == 10:
+        return datetime.combine(date.fromisoformat(value), time.max, timezone.utc)
+    return datetime.fromisoformat(value.replace("Z", "+00:00"))
+
+
+def validate(events):
+    errors, ids, urls = [], set(), set()
+    for n, event in enumerate(events, 1):
+        missing = REQUIRED - event.keys()
+        if missing:
+            errors.append(f"row {n}: missing {', '.join(sorted(missing))}")
+            continue
+        ident = event["id"]
+        if not re.fullmatch(r"[a-z0-9]+(?:-[a-z0-9]+)*", ident) or ident in ids:
+            errors.append(f"row {n}: invalid or repeated id")
+        ids.add(ident)
+        url = event["official_url"].rstrip("/").lower()
+        if url in urls:
+            errors.append(f"row {n}: duplicate official URL")
+        urls.add(url)
+        if event["mode"] not in ("online", "offline", "hybrid"):
+            errors.append(f"row {n}: invalid mode")
+        try:
+            start = date.fromisoformat(event["start_date"])
+            end = date.fromisoformat(event["end_date"])
+            cutoff = deadline_value(event["deadline"])
+            date.fromisoformat(event["last_verified"])
+            # Local closing times can fall on the next UTC day.
+            if end < start or cutoff.date() > end + timedelta(days=1):
+                errors.append(f"row {n}: inconsistent dates")
+        except (ValueError, TypeError):
+            errors.append(f"row {n}: invalid date")
+        for key in ("official_url",):
+            if urlparse(event[key]).scheme != "https":
+                errors.append(f"row {n}: {key} must use HTTPS")
+        if not event["source_urls"] or event["official_url"] not in event["source_urls"]:
+            errors.append(f"row {n}: official URL must be a source")
+        if not isinstance(event["technologies"], list) or not isinstance(event["tracks"], list):
+            errors.append(f"row {n}: tags must be lists")
+        prize = event["prize"]
+        if prize is not None and (not isinstance(prize.get("amount"), (int, float)) or prize["amount"] < 0 or not prize.get("currency") or not prize.get("label")):
+            errors.append(f"row {n}: invalid prize")
+    return errors
+
+
+def esc(value):
+    return html.escape(str(value), quote=True)
+
+
+def render(events, today):
+    active = sorted((e for e in events if deadline_value(e["deadline"]).date() >= today), key=lambda e: e["deadline"])
+    expired = sorted((e for e in events if deadline_value(e["deadline"]).date() < today), key=lambda e: e["deadline"], reverse=True)
+    intro = "Find verified hackathons worldwide. Filter by region, mode, technology, prize, and deadline. Every listing links to its organizer."
+    readme = ["# OpenHackathons", "", intro, "", f"**{len(active)} open events** · Last generated {today.isoformat()} UTC · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)", "", "Missing details stay unknown. Dates and eligibility can change; check the official page before entering.", "", "## Open hackathons", "", "| Deadline | Hackathon | Region / mode | Prize | Official source |", "|---|---|---|---|---|"]
+    for e in active:
+        prize = e["prize"]["label"] if e["prize"] else "Not announced"
+        readme.append(f'| {e["deadline_label"]} | [{e["name"]}]({e["official_url"]}) | {e["region"]} / {e["mode"]} | {prize} | [Organizer]({e["official_url"]}) |')
+    readme += ["", "## Browse by category", ""]
+    categories = [("Online", lambda e: e["mode"] == "online"), ("In person", lambda e: e["mode"] == "offline"), ("Hybrid", lambda e: e["mode"] == "hybrid")]
+    categories += [(region, lambda e, region=region: e["region"] == region) for region in sorted({e["region"] for e in active})]
+    categories += [(country, lambda e, country=country: e["country"] == country) for country in sorted({e["country"] for e in active if e["country"]})]
+    for title, predicate in categories:
+        subset = [e for e in active if predicate(e)]
+        if subset:
+            readme += [f"### {title}", "", ", ".join(f'[{e["name"]}]({e["official_url"]})' for e in subset), ""]
+    readme += ["## Recently added", "", ", ".join(f'[{e["name"]}]({e["official_url"]})' for e in active if e["last_verified"] >= (date.fromordinal(today.toordinal()-7)).isoformat()) or "No entries this week.", "", "## Closing soon", "", ", ".join(f'[{e["name"]}]({e["official_url"]})' for e in active if (deadline_value(e["deadline"]).date() - today).days <= 7) or "No deadlines within seven days.", "", "## High prize", "", ", ".join(f'[{e["name"]}]({e["official_url"]})' for e in active if e["prize"] and e["prize"]["currency"] == "USD" and e["prize"]["amount"] >= 25000) or "No verified high-prize entries.", "", "## Travel sponsored", "", ", ".join(f'[{e["name"]}]({e["official_url"]})' for e in active if e["travel_sponsorship"] is True) or "No verified travel offers yet.", "", "## Contribute", "", "Add or correct an event in [`data/events.json`](data/events.json). Include an official source. See [CONTRIBUTING.md](CONTRIBUTING.md).", "", "## Data and license", "", "Event facts link to their organizers. The repository code and original text use the MIT License. See [LICENSE](LICENSE).", ""]
+    if expired:
+        readme += ["## Archive", "", ", ".join(f'[{e["name"]}]({e["official_url"]})' for e in expired), ""]
+    (ROOT / "README.md").write_text("\n".join(readme), encoding="utf-8")
+    SITE.mkdir(exist_ok=True)
+    payload = json.dumps(active, ensure_ascii=False).replace("</", "<\\/")
+    cards = "\n".join(f'''<article class="event" data-id="{esc(e['id'])}"><div class="event-top"><span class="eyebrow">{esc(e['region'])} · {esc(e['mode'].title())}</span><span class="time">{esc(e['deadline_label'])}</span></div><h3><a href="events/{esc(e['id'])}.html">{esc(e['name'])}</a></h3><p>{esc(e['description'])}</p><div class="event-bottom"><span>{esc(e['prize']['label'] if e['prize'] else 'Prize not announced')}</span><a href="events/{esc(e['id'])}.html">View details →</a></div></article>''' for e in active)
+    page = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(intro)}"><meta name="theme-color" content="#101e2a"><title>OpenHackathons · Find your next build</title><link rel="canonical" href="https://iamaanahmad.github.io/OpenHackathons/"><link rel="stylesheet" href="style.css"><script type="application/ld+json">{json.dumps({'@context':'https://schema.org','@type':'CollectionPage','name':'OpenHackathons','url':'https://iamaanahmad.github.io/OpenHackathons/'})}</script></head><body><header class="site-header"><div class="wrap nav"><a class="brand" href="./"><span class="brand-mark">O<span>H</span></span>OpenHackathons</a><a class="nav-link" href="https://github.com/iamaanahmad/OpenHackathons">Contribute on GitHub ↗</a></div></header><main><section class="hero"><div class="wrap hero-grid"><div><p class="eyebrow light">OPEN SOURCE · WORLDWIDE</p><h1>Find your next <em>build.</em></h1><p class="hero-copy">Verified hackathons, clear deadlines, and direct organizer links. Find the event that fits your work.</p><a class="primary" href="#explore">Explore {len(active)} open events <span>↘</span></a></div><div class="hero-art" aria-hidden="true"><div class="orbit one"></div><div class="orbit two"></div><div class="orbit three"></div><div class="art-center">BUILD<br>ANYWHERE<span>→</span></div></div></div></section><section id="explore" class="explore wrap"><div class="section-head"><div><p class="eyebrow">THE CURRENT BOARD</p><h2>Open opportunities</h2><p>Checked against organizer pages on {today.strftime('%-d %B %Y')}.</p></div><div class="count"><strong id="result-count">{len(active)}</strong><span>events shown</span></div></div><div class="filter-panel"><label class="search"><span>Search</span><input id="search" type="search" placeholder="Name, organizer, technology…" autocomplete="off"></label><div class="filters"><label>Region<select id="region"><option value="">All regions</option></select></label><label>Country<select id="country"><option value="">All countries</option></select></label><label>Mode<select id="mode"><option value="">Any mode</option><option value="online">Online</option><option value="offline">In person</option><option value="hybrid">Hybrid</option></select></label><label>Technology<select id="tech"><option value="">All technologies</option></select></label><label>Eligibility<select id="eligibility"><option value="">All eligibility</option><option value="students">Students</option><option value="adults">Adults</option></select></label><label>Sort<select id="sort"><option value="deadline">Soonest deadline</option><option value="prize">Highest USD prize</option><option value="new">Recently verified</option></select></label></div><div class="quick"><button data-quick="soon">Closing soon</button><button data-quick="prize">High prize</button><button data-quick="travel">Travel sponsored</button><button data-quick="new">Newly added</button><button id="reset">Clear filters</button></div></div><div class="event-grid" id="events">{cards}</div><p id="empty" class="empty" hidden>No events match these filters. Try a wider search.</p></section><section class="method"><div class="wrap method-grid"><div><p class="eyebrow">A COMMUNITY DIRECTORY</p><h2>Know one we missed?</h2></div><div><p>Listings need an official organizer source. Missing facts stay blank until verified. Add an event or fix a detail through a pull request.</p><a href="https://github.com/iamaanahmad/OpenHackathons/blob/main/CONTRIBUTING.md">Read the contribution guide ↗</a></div></div></section></main><footer><div class="wrap foot"><span>© OpenHackathons · Built for builders everywhere.</span><a href="https://tin.computer"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#66DC9D"/></svg>Growth by Tin</a></div></footer><script id="catalog-data" type="application/json">{payload}</script><script src="app.js" defer></script></body></html>'''
+    (SITE / "index.html").write_text(page, encoding="utf-8")
+    event_dir = SITE / "events"
+    event_dir.mkdir(exist_ok=True)
+    for e in events:
+        path = event_dir / f"{e['id']}.html"
+        prize = e["prize"]["label"] if e["prize"] else "Not announced"
+        rows = [("Organizer",e["organizer"]),( "Dates",f"{e['start_date']} to {e['end_date']}"),("Deadline",e["deadline_label"]),("Location",", ".join(v for v in (e["city"],e["country"]) if v) or e["region"]),("Mode",e["mode"].title()),("Prize",prize),("Eligibility",e["eligibility"]),("Team size",e["team_size"] or "Not stated"),("Travel sponsorship","Yes" if e["travel_sponsorship"] is True else "Not stated"),("Fees",e["fee"] or "Not stated"),("Technologies",", ".join(e["technologies"]) or "Not stated"),("Tracks",", ".join(e["tracks"]) or "Not stated"),("Last verified",e["last_verified"])]
+        facts = "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k,v in rows)
+        sources = "".join(f'<li><a href="{esc(u)}" rel="noopener noreferrer">{esc(u)}</a></li>' for u in e["source_urls"])
+        structured = {"@context":"https://schema.org","@type":"Event","name":e["name"],"description":e["description"],"startDate":e["start_date"],"endDate":e["end_date"],"eventAttendanceMode":"https://schema.org/OnlineEventAttendanceMode" if e["mode"] == "online" else "https://schema.org/OfflineEventAttendanceMode","url":e["official_url"],"organizer":{"@type":"Organization","name":e["organizer"]}}
+        detail = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="{esc(e['description'])}"><title>{esc(e['name'])} · OpenHackathons</title><link rel="canonical" href="https://iamaanahmad.github.io/OpenHackathons/events/{esc(e['id'])}.html"><link rel="stylesheet" href="../style.css"><script type="application/ld+json">{json.dumps(structured)}</script></head><body><header class="site-header"><div class="wrap nav"><a class="brand" href="../"><span class="brand-mark">O<span>H</span></span>OpenHackathons</a><a class="nav-link" href="../#explore">All events ↗</a></div></header><main class="detail wrap"><a class="back" href="../#explore">← All hackathons</a><p class="eyebrow">{esc(e['region'])} · {esc(e['mode'].title())}</p><h1>{esc(e['name'])}</h1><p class="detail-lead">{esc(e['description'])}</p><a class="primary" href="{esc(e['official_url'])}" rel="noopener noreferrer">Open official event ↗</a><div class="detail-grid"><section><h2>Event details</h2><dl>{facts}</dl></section><aside><h2>Source check</h2><p>Facts were checked on {esc(e['last_verified'])}. Organizers may update dates and rules. Confirm before applying.</p><ul>{sources}</ul></aside></div></main><footer><div class="wrap foot"><span>© OpenHackathons · Built for builders everywhere.</span><a href="https://tin.computer"><svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" fill="#66DC9D"/></svg>Growth by Tin</a></div></footer></body></html>'''
+        path.write_text(detail, encoding="utf-8")
+    (SITE / "robots.txt").write_text("User-agent: *\nAllow: /\nSitemap: https://iamaanahmad.github.io/OpenHackathons/sitemap.xml\n", encoding="utf-8")
+    urls = ["https://iamaanahmad.github.io/OpenHackathons/"] + [f"https://iamaanahmad.github.io/OpenHackathons/events/{e['id']}.html" for e in active]
+    (SITE / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?><urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">'+''.join(f'<url><loc>{esc(u)}</loc><lastmod>{today.isoformat()}</lastmod></url>' for u in urls)+'</urlset>', encoding="utf-8")
+    return len(active), len(expired)
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--check", action="store_true")
+    parser.add_argument("--today", default=date.today().isoformat())
+    args = parser.parse_args()
+    events = json.loads(DATA.read_text(encoding="utf-8"))
+    errors = validate(events)
+    if errors:
+        raise SystemExit("\n".join(errors))
+    if args.check:
+        print(f"Validated {len(events)} unique events")
+    else:
+        count, expired = render(events, date.fromisoformat(args.today))
+        print(f"Rendered {count} open events and {expired} archived events")
+
+
+if __name__ == "__main__":
+    main()

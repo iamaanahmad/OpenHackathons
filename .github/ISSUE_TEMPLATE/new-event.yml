@@ -1,0 +1,22 @@
+name: Suggest a hackathon
+about: Suggest an event with an official source
+labels: [event]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Event name
+    validations:
+      required: true
+  - type: input
+    id: official
+    attributes:
+      label: Official organizer URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Verified dates, eligibility, and location
+      description: Add links for each fact. Leave unknown details blank.

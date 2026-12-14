@@ -1,0 +1,367 @@
+[
+  {
+    "id": "qnx-global-2026",
+    "name": "QNX Global Hackathon",
+    "organizer": "QNX",
+    "description": "Build software that runs on QNX 8.0 or helps others build for it.",
+    "start_date": "2026-11-02",
+    "end_date": "2026-12-15",
+    "deadline": "2026-12-15T19:00:00Z",
+    "deadline_label": "15 Dec 2026, 2:00 PM EST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "IoT",
+      "AI",
+      "QNX"
+    ],
+    "eligibility": "Age of majority; country restrictions apply. Check official rules.",
+    "team_size": null,
+    "prize": {
+      "amount": 50000,
+      "currency": "USD",
+      "label": "$50,000 cash"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "IoT",
+      "AI",
+      "Open ended"
+    ],
+    "official_url": "https://qnx.devpost.com/",
+    "source_urls": [
+      "https://qnx.devpost.com/",
+      "https://qnx.devpost.com/rules"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": true
+  },
+  {
+    "id": "codegeist-2026",
+    "name": "Codegeist 2026",
+    "organizer": "Atlassian",
+    "description": "Build Forge apps for connected teamwork across Atlassian products.",
+    "start_date": "2026-10-27",
+    "end_date": "2026-12-22",
+    "deadline": "2026-12-22T20:00:00Z",
+    "deadline_label": "22 Dec 2026, noon PST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Atlassian",
+      "Forge",
+      "AI"
+    ],
+    "eligibility": "Age of majority; country restrictions apply. Check official rules.",
+    "team_size": null,
+    "prize": {
+      "amount": 120000,
+      "currency": "USD",
+      "label": "$120,000 cash"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Software teams"
+    ],
+    "official_url": "https://codegeist2026.devpost.com/",
+    "source_urls": [
+      "https://codegeist2026.devpost.com/",
+      "https://codegeist2026.devpost.com/rules"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": true
+  },
+  {
+    "id": "cognizant-agentic-web-2027",
+    "name": "Open Agentic Web Challenge",
+    "organizer": "Cognizant",
+    "description": "Build open-source blocks for agents that work across the web.",
+    "start_date": "2026-11-11",
+    "end_date": "2027-01-11",
+    "deadline": "2027-01-11T16:00:00Z",
+    "deadline_label": "11 Jan 2027, 8:00 AM PST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Web",
+      "Open source"
+    ],
+    "eligibility": "Age of majority; standard country exceptions. Check official rules.",
+    "team_size": null,
+    "prize": {
+      "amount": 10000,
+      "currency": "USD",
+      "label": "$10,000 cash"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Agentic web"
+    ],
+    "official_url": "https://cognizant-agenticweb.devpost.com/",
+    "source_urls": [
+      "https://cognizant-agenticweb.devpost.com/"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": false
+  },
+  {
+    "id": "cloud9-jetbrains-2026",
+    "name": "Cloud9 x JetBrains: Sky's The Limit",
+    "organizer": "Cloud9",
+    "description": "Build coaching tools, scouting tools, or fan games with JetBrains.",
+    "start_date": "2026-11-17",
+    "end_date": "2027-01-12",
+    "deadline": "2027-01-12T19:00:00Z",
+    "deadline_label": "12 Jan 2027, 11:00 AM PST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Gaming",
+      "AI",
+      "JetBrains"
+    ],
+    "eligibility": "Age of majority; standard country exceptions. Check official rules.",
+    "team_size": null,
+    "prize": {
+      "amount": 25000,
+      "currency": "USD",
+      "label": "$25,000 cash"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Coaching",
+      "Scouting",
+      "Fan games"
+    ],
+    "official_url": "https://cloud9.devpost.com/",
+    "source_urls": [
+      "https://cloud9.devpost.com/"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": false
+  },
+  {
+    "id": "twilio-voice-ai-2027",
+    "name": "Twilio Voice AI Hackathon",
+    "organizer": "Twilio",
+    "description": "Build a real-time voice AI agent that can hold a natural call.",
+    "start_date": "2026-12-01",
+    "end_date": "2027-01-25",
+    "deadline": "2027-01-26T01:00:00Z",
+    "deadline_label": "25 Jan 2027, 5:00 PM PST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Voice AI",
+      "Twilio",
+      "AI"
+    ],
+    "eligibility": "Age of majority; standard country exceptions. Check official rules.",
+    "team_size": null,
+    "prize": {
+      "amount": 30000,
+      "currency": "USD",
+      "label": "$30,000 cash"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Voice agent",
+      "Voice-first character"
+    ],
+    "official_url": "https://twilio.devpost.com/",
+    "source_urls": [
+      "https://twilio.devpost.com/",
+      "https://twilio.devpost.com/rules"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": true
+  },
+  {
+    "id": "aeco-bau-2027",
+    "name": "AECO Hackathon @ BAU 2027",
+    "organizer": "TUM Venture Labs Built Environment",
+    "description": "Join a selected team in Munich to solve built-environment challenges.",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-17",
+    "deadline": "2026-12-15",
+    "deadline_label": "15 Dec 2026; time not stated",
+    "region": "Europe",
+    "country": "Germany",
+    "city": "Munich",
+    "mode": "offline",
+    "technologies": [
+      "Built environment"
+    ],
+    "eligibility": "Researchers, professionals, and students may apply. Host approval required.",
+    "team_size": "Up to 4",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [],
+    "official_url": "https://luma.com/gpm4s6w7",
+    "source_urls": [
+      "https://luma.com/gpm4s6w7"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": false
+  },
+  {
+    "id": "ddd-b2b-2027",
+    "name": "500 x DDD B2B App Hackathon",
+    "organizer": "DDD Invoices",
+    "description": "Build a business app with AI, payments, and compliant invoices in one day.",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-23",
+    "deadline": "2027-01-14",
+    "deadline_label": "14 Jan 2027; may close earlier",
+    "region": "Europe",
+    "country": "Slovenia",
+    "city": "Ljubljana",
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "Payments",
+      "B2B"
+    ],
+    "eligibility": "Application and host approval required; 40 places.",
+    "team_size": null,
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "B2B apps"
+    ],
+    "official_url": "https://luma.com/ne4kxwcd",
+    "source_urls": [
+      "https://luma.com/ne4kxwcd"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": false
+  },
+  {
+    "id": "hacknorth-chennai-2026",
+    "name": "HackNorth 2026",
+    "organizer": "HackNorth",
+    "description": "Student hackathon with online work and an in-person final review in Chennai.",
+    "start_date": "2026-12-17",
+    "end_date": "2026-12-18",
+    "deadline": "2026-12-18",
+    "deadline_label": "Submit by 18 Dec 2026; time not stated",
+    "region": "Asia",
+    "country": "India",
+    "city": "Chennai",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Machine learning",
+      "Hardware"
+    ],
+    "eligibility": "Students; in-person final review required.",
+    "team_size": "1 to 5",
+    "prize": {
+      "amount": 3676,
+      "currency": "USD",
+      "label": "$3,676 in prizes"
+    },
+    "travel_sponsorship": false,
+    "fee": "Free",
+    "tracks": [
+      "AI and ML",
+      "RAG and agents",
+      "Computer vision",
+      "Hardware",
+      "Open innovation"
+    ],
+    "official_url": "https://hacknorth.devfolio.co/overview",
+    "source_urls": [
+      "https://hacknorth.devfolio.co/overview"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": false
+  },
+  {
+    "id": "openverse-india-2026",
+    "name": "OpenVerse 26",
+    "organizer": "OpenVerse",
+    "description": "National online student hackathon with an open innovation theme.",
+    "start_date": "2026-12-24",
+    "end_date": "2027-01-02",
+    "deadline": "2026-12-24T18:29:00Z",
+    "deadline_label": "Register by 24 Dec 2026, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Open innovation"
+    ],
+    "eligibility": "Students in undergraduate or postgraduate programs.",
+    "team_size": "1 to 4",
+    "prize": {
+      "amount": 5000,
+      "currency": "INR",
+      "label": "₹5,000 first prize"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": false
+  },
+  {
+    "id": "cape-town-hackmamba-2027",
+    "name": "Cape Town Hackmamba",
+    "organizer": "Hackmamba",
+    "description": "In-person AI agent hackathon in Cape Town with free entry and no cash prizes.",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-29",
+    "deadline": "2027-01-29T15:00:00Z",
+    "deadline_label": "Submit by 29 Jan 2027, 5:00 PM SAST; seats may fill earlier",
+    "region": "Africa",
+    "country": "South Africa",
+    "city": "Cape Town",
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "Agents"
+    ],
+    "eligibility": "Registration needs host approval; limited seats.",
+    "team_size": "1 to 4",
+    "prize": {
+      "amount": 0,
+      "currency": "ZAR",
+      "label": "No cash prizes"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "AI agents"
+    ],
+    "official_url": "https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c",
+    "source_urls": [
+      "https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c"
+    ],
+    "last_verified": "2026-12-14",
+    "featured": false
+  }
+]

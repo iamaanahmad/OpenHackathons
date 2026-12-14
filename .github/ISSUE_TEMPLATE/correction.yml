@@ -1,0 +1,16 @@
+name: Correct a listing
+about: Report a changed date, broken link, or wrong fact
+labels: [correction]
+body:
+  - type: input
+    id: listing
+    attributes:
+      label: Listing URL or event name
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Correction and official source
+    validations:
+      required: true
