@@ -2,7 +2,7 @@
 
 Find verified hackathons worldwide. Filter by region, mode, technology, prize, and deadline. Every listing links to its organizer.
 
-**10 current listings** · Catalog updated 2026-12-14 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
+**12 current listings** · Catalog updated 2026-12-15 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
 
 Missing details stay unknown. Dates and eligibility can change; check the official page before entering.
 
@@ -18,6 +18,8 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 | 11 Jan 2027, 8:00 AM PST | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | Global / online | $10,000 cash | [Organizer](https://cognizant-agenticweb.devpost.com/) |
 | 12 Jan 2027, 11:00 AM PST | [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/) | Global / online | $25,000 cash | [Organizer](https://cloud9.devpost.com/) |
 | 14 Jan 2027; may close earlier | [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd) | Europe / offline | Not announced | [Organizer](https://luma.com/ne4kxwcd) |
+| Project submissions scheduled 17 Jan 2027 (time TBA) | [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38) | Africa / online | Not announced | [Organizer](https://africoders.com/challenges/december-ai-build-challenge-38) |
+| Round 1 PPT due 20 Jan 2027 (time not stated) | [HACK 2027 (SIMATS Engineering)](https://hack2027.in/) | Asia / hybrid | ₹2 lakh advertised prize pool (cash, perks and credits) | [Organizer](https://hack2027.in/) |
 | 25 Jan 2027, 5:00 PM PST | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | Global / online | $30,000 cash | [Organizer](https://twilio.devpost.com/) |
 | Submit by 29 Jan 2027, 5:00 PM SAST; seats may fill earlier | [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) | Africa / offline | No cash prizes | [Organizer](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) |
 
@@ -25,7 +27,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### Online
 
-[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/)
+[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Twilio Voice AI Hackathon](https://twilio.devpost.com/)
 
 ### In person
 
@@ -33,15 +35,15 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### Hybrid
 
-[HackNorth 2026](https://hacknorth.devfolio.co/overview)
+[HackNorth 2026](https://hacknorth.devfolio.co/overview), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
 
 ### Africa
 
-[Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
 ### Asia
 
-[HackNorth 2026](https://hacknorth.devfolio.co/overview), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473)
+[HackNorth 2026](https://hacknorth.devfolio.co/overview), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
 
 ### Europe
 
@@ -57,7 +59,11 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### India
 
-[HackNorth 2026](https://hacknorth.devfolio.co/overview), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473)
+[HackNorth 2026](https://hacknorth.devfolio.co/overview), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
+
+### Nigeria
+
+[Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38)
 
 ### Slovenia
 
@@ -69,7 +75,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ## Recently added
 
-[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
 ## Closing soon
 

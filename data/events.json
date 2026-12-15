@@ -463,5 +463,99 @@
       "excluded_countries": [],
       "notes": "Check official rules for geographic restrictions."
     }
+  },
+  {
+    "id": "africoders-ai-build-2027",
+    "name": "Africoders AI Build Challenge",
+    "organizer": "Africoders Network",
+    "description": "Free online AI hackathon for adult builders across Nigeria. Request to join on Luma; host approval is required. Registration cutoff has not been announced.",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "deadline": "2027-01-17",
+    "deadline_label": "Project submissions scheduled 17 Jan 2027 (time TBA)",
+    "region": "Africa",
+    "country": "Nigeria",
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI"
+    ],
+    "eligibility": "Builders aged 18 or older across Nigeria’s 36 states and the Federal Capital Territory.",
+    "team_size": null,
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Healthcare",
+      "Education",
+      "Agriculture",
+      "Financial inclusion",
+      "Civic technology",
+      "Accessibility",
+      "Local languages",
+      "Business automation",
+      "Climate",
+      "Open innovation"
+    ],
+    "official_url": "https://africoders.com/challenges/december-ai-build-challenge-38",
+    "source_urls": [
+      "https://africoders.com/challenges/december-ai-build-challenge-38"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "Nigeria"
+      ],
+      "excluded_countries": [],
+      "notes": "Online participation is for builders across Nigeria, not worldwide."
+    }
+  },
+  {
+    "id": "simats-hack-2027",
+    "name": "HACK 2027 (SIMATS Engineering)",
+    "organizer": "SIMATS Engineering",
+    "description": "Submit a PPT online through Devfolio. Shortlisted teams attend the in-person February 18–19 final at SIMATS Engineering; the January 20 date is for Round 1 submissions, not a confirmed registration cutoff.",
+    "start_date": "2027-01-01",
+    "end_date": "2027-02-19",
+    "deadline": "2027-01-20",
+    "deadline_label": "Round 1 PPT due 20 Jan 2027 (time not stated)",
+    "region": "Asia",
+    "country": "India",
+    "city": null,
+    "mode": "hybrid",
+    "technologies": [],
+    "eligibility": "Undergraduate and postgraduate students in engineering, science, or technology. Shortlisted teams must attend the in-person final.",
+    "team_size": "3–4",
+    "prize": {
+      "amount": 200000,
+      "currency": "INR",
+      "label": "₹2 lakh advertised prize pool (cash, perks and credits)"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free online round; ₹199 per person for shortlisted teams",
+    "tracks": [],
+    "official_url": "https://hack2027.in/",
+    "source_urls": [
+      "https://hack2027.in/",
+      "https://hack2027.devfolio.co/overview"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No entrant residency rule verified. The final requires in-person attendance in India."
+    }
   }
 ]
