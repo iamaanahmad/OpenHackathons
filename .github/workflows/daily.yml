@@ -1,5 +1,12 @@
 name: Daily discovery and publish
 on:
+  push:
+    branches: [main]
+    paths:
+      - 'data/events.json'
+      - 'scripts/catalog.py'
+      - 'site/**'
+      - '.github/workflows/daily.yml'
   schedule:
     - cron: '17 7 * * *'
   workflow_dispatch:
@@ -18,12 +25,17 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python3 scripts/discover.py
+      - name: Discover candidates
+        if: github.event_name != 'push'
+        run: python3 scripts/discover.py
       - run: python3 scripts/catalog.py --check
       - run: python3 -m unittest discover -s tests -v
       - run: python3 scripts/catalog.py
-      - run: python3 scripts/check_links.py > link-report.json
+      - name: Check organizer links
+        if: github.event_name != 'push'
+        run: python3 scripts/check_links.py > link-report.json
       - name: Summarize link checks
+        if: github.event_name != 'push'
         run: |
           python3 - <<'PYREPORT' >> "$GITHUB_STEP_SUMMARY"
           import json
@@ -35,10 +47,12 @@ jobs:
               print(f"- [{row['name']}]({row['url']}): {row['status']} ({row['outcome']}). {row['next_action']}")
           PYREPORT
       - uses: actions/upload-artifact@v4
+        if: github.event_name != 'push'
         with:
           name: link-report
           path: link-report.json
       - name: Commit meaningful catalog changes
+        if: github.event_name != 'push'
         run: |
           git config user.name 'iamaanahmad'
           git config user.email '114710254+iamaanahmad@users.noreply.github.com'
