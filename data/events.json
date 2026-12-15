@@ -557,5 +557,518 @@
       "excluded_countries": [],
       "notes": "No entrant residency rule verified. The final requires in-person attendance in India."
     }
+  },
+  {
+    "id": "data-for-good-work-2027",
+    "name": "Data for Good Work",
+    "organizer": "ClickHouse, with AWS and Langfuse",
+    "description": "Online hackathon for public-interest projects using ClickHouse, AWS and Langfuse. Applications are reviewed on a rolling basis. Summit travel is a prize for selected winners, not participant sponsorship.",
+    "start_date": "2027-01-04",
+    "end_date": "2027-02-05",
+    "deadline": "2027-02-05T23:59:00-12:00",
+    "deadline_label": "Projects due 5 Feb 2027, 11:59 p.m. AoE",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Data engineering",
+      "Cloud",
+      "AI"
+    ],
+    "eligibility": "Adults 18+ who are current customers of at least one of ClickHouse, AWS or Langfuse. Residency exclusions apply.",
+    "team_size": "1–4",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "Public-interest technology"
+    ],
+    "official_url": "https://globalhackathon.clickhouse.com/",
+    "source_urls": [
+      "https://globalhackathon.clickhouse.com/"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Worldwide subject to residency restrictions; the rules also list excluded Ukrainian regions and other comprehensively sanctioned locations.",
+      "allowed_countries": [],
+      "excluded_countries": [
+        "Afghanistan",
+        "Antarctica",
+        "Belarus",
+        "China",
+        "Cuba",
+        "Djibouti",
+        "Iran",
+        "Iraq",
+        "Kazakhstan",
+        "North Korea",
+        "Russia",
+        "Somalia",
+        "Sudan",
+        "Syria",
+        "Venezuela",
+        "Vietnam",
+        "Western Sahara"
+      ]
+    }
+  },
+  {
+    "id": "cosmo-hacks-2026",
+    "name": "Cosmo Hacks 2026",
+    "organizer": "Cosmo Hacks",
+    "description": "A beginner-friendly online hackathon for projects that help students, schools or local communities.",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-18",
+    "deadline": "2027-01-18T16:00:00-06:00",
+    "deadline_label": "Register and submit by 18 Jan 2027, 4 p.m. CST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software"
+    ],
+    "eligibility": "Middle school, high school and college students aged 13+. All teammates must enter in the same division.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 700,
+      "currency": "USD",
+      "label": "$700 confirmed cash pool, plus sponsor benefits"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Student or community life"
+    ],
+    "official_url": "https://cosmohacks.devpost.com/",
+    "source_urls": [
+      "https://cosmohacks.devpost.com/"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Worldwide except the exclusions in the official rules.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "pico-space-program-2027",
+    "name": "Build with AI: PICO Space Program",
+    "organizer": "XR Bootcamp",
+    "description": "Build a spatial app, game or developer tool using AI and the PICO tools. Read the official rules for eligible representatives and prize recipients.",
+    "start_date": "2026-11-18",
+    "end_date": "2027-02-01",
+    "deadline": "2027-02-01T12:00:00-08:00",
+    "deadline_label": "Register and submit by 1 Feb 2027, noon PST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "XR",
+      "Spatial computing"
+    ],
+    "eligibility": "Individual entrants and team representatives must be 18+, of local age of majority, and resident in a listed jurisdiction. Teams can include other members, but they cannot receive prizes.",
+    "team_size": "Individuals, teams or eligible organizations; cap not verified",
+    "prize": {
+      "amount": 51000,
+      "currency": "USD",
+      "label": "$51,000 total prize value"
+    },
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "Spatial design",
+      "Spatial development"
+    ],
+    "official_url": "https://pico-space-program.devpost.com/",
+    "source_urls": [
+      "https://pico-space-program.devpost.com/",
+      "https://pico-space-program.devpost.com/rules"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "regional",
+      "notes": "Eligible individual entrants and team representatives: US, Canada except Québec, EU/EEA, UK, Switzerland, Türkiye and additional listed jurisdictions. Do not assume worldwide prize eligibility.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "callin-voice-ai-2027",
+    "name": "Callin.io Hackathon: January Edition",
+    "organizer": "Callin.io",
+    "description": "Build an AI phone agent, integration or developer tool on the Callin.io platform during a 48-hour online build.",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "deadline": "2027-01-07T23:59:00+01:00",
+    "deadline_label": "Register by 7 Jan 2027, 11:59 p.m. Rome time",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Voice AI",
+      "APIs",
+      "Automation"
+    ],
+    "eligibility": "Open to people aged 18+; employees, contractors and jury members cannot compete for prizes.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 1000,
+      "currency": "USD",
+      "label": "$1,000 cash for first; other placements receive credits"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Voice agents",
+      "Integrations",
+      "Developer tools"
+    ],
+    "official_url": "https://callin.io/hackathon",
+    "source_urls": [
+      "https://callin.io/hackathon"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Organizer describes participation from anywhere.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "aicd-global-app-agent-2027",
+    "name": "AICD Global Hackathon 2027: App + Agent",
+    "organizer": "AI Community Days",
+    "description": "Apply with an idea for an app and an AI agent. Selected teams start building after kickoff and can advance from country or continental rounds to the global final.",
+    "start_date": "2027-01-16",
+    "end_date": "2027-04-24",
+    "deadline": "2027-01-05T23:59:00+01:00",
+    "deadline_label": "Apply before 5 Jan 2027, 11:59 p.m. Paris time",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI agents",
+      "Apps"
+    ],
+    "eligibility": "Teams apply with an idea; countries without a dedicated round have a continental open round.",
+    "team_size": "2–5",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "App + Agent"
+    ],
+    "official_url": "https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027",
+    "source_urls": [
+      "https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Country selection determines the competition round; continental open rounds cover teams without a country round.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "mistral-applied-ai-paris-2027",
+    "name": "Mistral Applied AI Hackathon",
+    "organizer": "Mistral AI",
+    "description": "A one-day solo build in Paris. Selected standouts may be invited to interview for an Applied AI internship; that is not a job offer.",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "deadline": "2026-12-24",
+    "deadline_label": "Apply by 24 Dec 2026 (organizer says midnight)",
+    "region": "Europe",
+    "country": "France",
+    "city": "Paris",
+    "mode": "offline",
+    "technologies": [
+      "Applied AI"
+    ],
+    "eligibility": "M1/M2 students or recent graduates seeking an entry-level internship. Admission by application.",
+    "team_size": "Solo",
+    "prize": null,
+    "travel_sponsorship": false,
+    "fee": null,
+    "tracks": [
+      "Applied AI"
+    ],
+    "official_url": "https://luma.com/mistral-jqs5",
+    "source_urls": [
+      "https://luma.com/mistral-jqs5"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "notes": "In-person attendance in Paris required; no entrant residency rule verified.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "innerve-11-ait-pune-2027",
+    "name": "Innerve 11.0",
+    "organizer": "AIT Open Source Software Club",
+    "description": "Free student hackathon with an idea-pitching stage and a 24-hour finale at the Army Institute of Technology in Pune.",
+    "start_date": "2026-12-15",
+    "end_date": "2027-01-30",
+    "deadline": "2026-12-30T23:59:00+05:30",
+    "deadline_label": "Register by 30 Dec 2026, 11:59 p.m. IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Pune",
+    "mode": "offline",
+    "technologies": [
+      "Software",
+      "AI"
+    ],
+    "eligibility": "Student teams; check organizer rules for campus and team eligibility.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 1200000,
+      "currency": "INR",
+      "label": "₹12 lakh+ advertised pool; not all cash"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://innerve-11.devfolio.co/",
+    "source_urls": [
+      "https://innerve-11.devfolio.co/",
+      "https://innerve-11.devfolio.co/schedule",
+      "https://www.innerve.tech/"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "notes": "Organizer targets student innovators across India; exact residency restrictions not verified. Finale in Pune.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "quasar-5-mumbai-2027",
+    "name": "QUASAR 5.0",
+    "organizer": "VPPCOE & VA",
+    "description": "Free hackathon with an online idea deck and a 36-hour campus finale in Mumbai. Check individual problem statements for capacity before starting.",
+    "start_date": "2026-12-01",
+    "end_date": "2027-01-24",
+    "deadline": "2026-12-21",
+    "deadline_label": "Register by 21 Dec 2026; PPT due 25 Dec",
+    "region": "Asia",
+    "country": "India",
+    "city": "Mumbai",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "IoT",
+      "Design"
+    ],
+    "eligibility": "Eligible students and working professionals, subject to organizer rules.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 150000,
+      "currency": "INR",
+      "label": "₹1.5 lakh advertised prize pool"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Fintech",
+      "Waste management",
+      "Edtech",
+      "Energy",
+      "Design"
+    ],
+    "official_url": "https://quasar-vppcoe.vercel.app/",
+    "source_urls": [
+      "https://quasar-vppcoe.vercel.app/"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "notes": "The campus finale is in Mumbai; verify entrant residency with organizer.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "hack-on-line-2027",
+    "name": "Hack On-Line 2027",
+    "organizer": "Hack On-Line",
+    "description": "Free 24-hour online hackathon. Build during the event and submit a public deployment and a short screencast.",
+    "start_date": "2027-02-27",
+    "end_date": "2027-02-28",
+    "deadline": "2027-01-30T23:59:00+05:30",
+    "deadline_label": "Register by 30 Jan 2027, 11:59 p.m. IST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software"
+    ],
+    "eligibility": "Open to students, professionals and independent developers worldwide.",
+    "team_size": "1–5",
+    "prize": {
+      "amount": 15000,
+      "currency": "INR",
+      "label": "Up to ₹15,000 cash in total"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://www.hackon-line.co.in/",
+    "source_urls": [
+      "https://www.hackon-line.co.in/",
+      "https://www.hackon-line.co.in/terms"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Organizer terms allow worldwide participation.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "yai-singapore-university-2027",
+    "name": "YAI Singapore: University Division",
+    "organizer": "Youth and Children Education Society (YCESS)",
+    "description": "Build online from any eligible location. Finalists outside Singapore can present remotely; the local final is in Singapore.",
+    "start_date": "2026-10-19",
+    "end_date": "2027-01-31",
+    "deadline": "2027-01-02T23:59:00+08:00",
+    "deadline_label": "Register by 2 Jan 2027, 11:59 p.m. SGT",
+    "region": "Asia",
+    "country": "Singapore",
+    "city": "Singapore",
+    "mode": "hybrid",
+    "technologies": [
+      "AI"
+    ],
+    "eligibility": "Born 2002–2008; eligible full-time students and specified school-leaver, starting-student or national-service exceptions. University graduates and postgraduate students are excluded.",
+    "team_size": "1–4",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": "S$68 per student; fee waivers available",
+    "tracks": [],
+    "official_url": "https://yai.sg/university/",
+    "source_urls": [
+      "https://yai.sg/university/",
+      "https://yai.sg/rules/"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Students abroad can participate and overseas finalists can present online, subject to local law and payment rules.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "govtech-match-ai-2027",
+    "name": "GovTech Match AI Hackathon",
+    "organizer": "Red de Innovación Local (RIL)",
+    "description": "Build a Kaggle-hosted agent with open models and anonymized data to help Latin American local governments find relevant GovTech solutions.",
+    "start_date": "2026-12-09",
+    "end_date": "2027-01-31",
+    "deadline": "2027-01-31",
+    "deadline_label": "Submit by 31 Jan 2027 (cutoff time not verified)",
+    "region": "Latin America",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI agents",
+      "Open models",
+      "Data"
+    ],
+    "eligibility": "Organizer invites developers, data and AI specialists, designers and public-innovation practitioners. Check Kaggle rules for entry restrictions.",
+    "team_size": "Solo or team; limit not verified",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "GovTech",
+      "Public innovation"
+    ],
+    "official_url": "https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton",
+    "source_urls": [
+      "https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton",
+      "https://govtechconnect.org/en/novedades/we-launched-the-govtech-match-ai-hackathon-a-challenge-to-build-an-ai-agent-that-connects-local-governments-with-govtech-solutions"
+    ],
+    "last_verified": "2026-12-15",
+    "featured": false,
+    "added_at": "2026-12-15",
+    "updated_at": "2026-12-15",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "notes": "Latin America is the project focus, not a verified entrant residency rule.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
   }
 ]

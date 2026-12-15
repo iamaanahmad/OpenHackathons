@@ -2,7 +2,7 @@
 
 Find verified hackathons worldwide. Filter by region, mode, technology, prize, and deadline. Every listing links to its organizer.
 
-**12 current listings** · Catalog updated 2026-12-15 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
+**23 current listings** · Catalog updated 2026-12-15 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
 
 Missing details stay unknown. Dates and eligibility can change; check the official page before entering.
 
@@ -13,29 +13,40 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 | 15 Dec 2026, 2:00 PM EST | [QNX Global Hackathon](https://qnx.devpost.com/) | Global / online | $50,000 cash | [Organizer](https://qnx.devpost.com/) |
 | 15 Dec 2026; time not stated | [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7) | Europe / offline | Not announced | [Organizer](https://luma.com/gpm4s6w7) |
 | Submit by 18 Dec 2026; time not stated | [HackNorth 2026](https://hacknorth.devfolio.co/overview) | Asia / hybrid | $3,676 in prizes | [Organizer](https://hacknorth.devfolio.co/overview) |
+| Register by 21 Dec 2026; PPT due 25 Dec | [QUASAR 5.0](https://quasar-vppcoe.vercel.app/) | Asia / hybrid | ₹1.5 lakh advertised prize pool | [Organizer](https://quasar-vppcoe.vercel.app/) |
 | 22 Dec 2026, noon PST | [Codegeist 2026](https://codegeist2026.devpost.com/) | Global / online | $120,000 cash | [Organizer](https://codegeist2026.devpost.com/) |
 | Register by 24 Dec 2026, 11:59 PM IST | [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473) | Asia / online | ₹5,000 first prize | [Organizer](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473) |
+| Apply by 24 Dec 2026 (organizer says midnight) | [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5) | Europe / offline | Not announced | [Organizer](https://luma.com/mistral-jqs5) |
+| Register by 30 Dec 2026, 11:59 p.m. IST | [Innerve 11.0](https://innerve-11.devfolio.co/) | Asia / offline | ₹12 lakh+ advertised pool; not all cash | [Organizer](https://innerve-11.devfolio.co/) |
+| Register by 2 Jan 2027, 11:59 p.m. SGT | [YAI Singapore: University Division](https://yai.sg/university/) | Asia / hybrid | Not announced | [Organizer](https://yai.sg/university/) |
+| Apply before 5 Jan 2027, 11:59 p.m. Paris time | [AICD Global Hackathon 2027: App + Agent](https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027) | Global / online | Not announced | [Organizer](https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027) |
+| Register by 7 Jan 2027, 11:59 p.m. Rome time | [Callin.io Hackathon: January Edition](https://callin.io/hackathon) | Global / online | $1,000 cash for first; other placements receive credits | [Organizer](https://callin.io/hackathon) |
 | 11 Jan 2027, 8:00 AM PST | [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/) | Global / online | $10,000 cash | [Organizer](https://cognizant-agenticweb.devpost.com/) |
 | 12 Jan 2027, 11:00 AM PST | [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/) | Global / online | $25,000 cash | [Organizer](https://cloud9.devpost.com/) |
 | 14 Jan 2027; may close earlier | [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd) | Europe / offline | Not announced | [Organizer](https://luma.com/ne4kxwcd) |
 | Project submissions scheduled 17 Jan 2027 (time TBA) | [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38) | Africa / online | Not announced | [Organizer](https://africoders.com/challenges/december-ai-build-challenge-38) |
+| Register and submit by 18 Jan 2027, 4 p.m. CST | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Global / online | $700 confirmed cash pool, plus sponsor benefits | [Organizer](https://cosmohacks.devpost.com/) |
 | Round 1 PPT due 20 Jan 2027 (time not stated) | [HACK 2027 (SIMATS Engineering)](https://hack2027.in/) | Asia / hybrid | ₹2 lakh advertised prize pool (cash, perks and credits) | [Organizer](https://hack2027.in/) |
 | 25 Jan 2027, 5:00 PM PST | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | Global / online | $30,000 cash | [Organizer](https://twilio.devpost.com/) |
 | Submit by 29 Jan 2027, 5:00 PM SAST; seats may fill earlier | [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) | Africa / offline | No cash prizes | [Organizer](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) |
+| Register by 30 Jan 2027, 11:59 p.m. IST | [Hack On-Line 2027](https://www.hackon-line.co.in/) | Global / online | Up to ₹15,000 cash in total | [Organizer](https://www.hackon-line.co.in/) |
+| Submit by 31 Jan 2027 (cutoff time not verified) | [GovTech Match AI Hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton) | Latin America / online | Not announced | [Organizer](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton) |
+| Register and submit by 1 Feb 2027, noon PST | [Build with AI: PICO Space Program](https://pico-space-program.devpost.com/) | Global / online | $51,000 total prize value | [Organizer](https://pico-space-program.devpost.com/) |
+| Projects due 5 Feb 2027, 11:59 p.m. AoE | [Data for Good Work](https://globalhackathon.clickhouse.com/) | Global / online | Not announced | [Organizer](https://globalhackathon.clickhouse.com/) |
 
 ## Browse by category
 
 ### Online
 
-[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Twilio Voice AI Hackathon](https://twilio.devpost.com/)
+[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [AICD Global Hackathon 2027: App + Agent](https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027), [Callin.io Hackathon: January Edition](https://callin.io/hackathon), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Hack On-Line 2027](https://www.hackon-line.co.in/), [GovTech Match AI Hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton), [Build with AI: PICO Space Program](https://pico-space-program.devpost.com/), [Data for Good Work](https://globalhackathon.clickhouse.com/)
 
 ### In person
 
-[AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [Innerve 11.0](https://innerve-11.devfolio.co/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
 ### Hybrid
 
-[HackNorth 2026](https://hacknorth.devfolio.co/overview), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
+[HackNorth 2026](https://hacknorth.devfolio.co/overview), [QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [YAI Singapore: University Division](https://yai.sg/university/), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
 
 ### Africa
 
@@ -43,15 +54,23 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### Asia
 
-[HackNorth 2026](https://hacknorth.devfolio.co/overview), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
+[HackNorth 2026](https://hacknorth.devfolio.co/overview), [QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Innerve 11.0](https://innerve-11.devfolio.co/), [YAI Singapore: University Division](https://yai.sg/university/), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
 
 ### Europe
 
-[AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd)
+[AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd)
 
 ### Global
 
-[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/)
+[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [AICD Global Hackathon 2027: App + Agent](https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027), [Callin.io Hackathon: January Edition](https://callin.io/hackathon), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Hack On-Line 2027](https://www.hackon-line.co.in/), [Build with AI: PICO Space Program](https://pico-space-program.devpost.com/), [Data for Good Work](https://globalhackathon.clickhouse.com/)
+
+### Latin America
+
+[GovTech Match AI Hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton)
+
+### France
+
+[Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5)
 
 ### Germany
 
@@ -59,11 +78,15 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### India
 
-[HackNorth 2026](https://hacknorth.devfolio.co/overview), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
+[HackNorth 2026](https://hacknorth.devfolio.co/overview), [QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Innerve 11.0](https://innerve-11.devfolio.co/), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
 
 ### Nigeria
 
 [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38)
+
+### Singapore
+
+[YAI Singapore: University Division](https://yai.sg/university/)
 
 ### Slovenia
 
@@ -75,15 +98,15 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ## Recently added
 
-[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview), [QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Codegeist 2026](https://codegeist2026.devpost.com/), [OpenVerse 26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [Innerve 11.0](https://innerve-11.devfolio.co/), [YAI Singapore: University Division](https://yai.sg/university/), [AICD Global Hackathon 2027: App + Agent](https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027), [Callin.io Hackathon: January Edition](https://callin.io/hackathon), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c), [Hack On-Line 2027](https://www.hackon-line.co.in/), [GovTech Match AI Hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton), [Build with AI: PICO Space Program](https://pico-space-program.devpost.com/), [Data for Good Work](https://globalhackathon.clickhouse.com/)
 
 ## Closing soon
 
-[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview)
+[QNX Global Hackathon](https://qnx.devpost.com/), [AECO Hackathon @ BAU 2027](https://luma.com/gpm4s6w7), [HackNorth 2026](https://hacknorth.devfolio.co/overview), [QUASAR 5.0](https://quasar-vppcoe.vercel.app/)
 
 ## High prize
 
-[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/)
+[QNX Global Hackathon](https://qnx.devpost.com/), [Codegeist 2026](https://codegeist2026.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Build with AI: PICO Space Program](https://pico-space-program.devpost.com/)
 
 ## Travel sponsored
 
