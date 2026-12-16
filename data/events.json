@@ -47,7 +47,8 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Check official rules for geographic restrictions."
-    }
+    },
+    "adult_minimum": "majority"
   },
   {
     "id": "codegeist-2026",
@@ -95,7 +96,8 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Check official rules for geographic restrictions."
-    }
+    },
+    "adult_minimum": "majority"
   },
   {
     "id": "cognizant-agentic-web-2027",
@@ -142,7 +144,8 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Check official rules for geographic restrictions."
-    }
+    },
+    "adult_minimum": "majority"
   },
   {
     "id": "cloud9-jetbrains-2026",
@@ -191,7 +194,8 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Check official rules for geographic restrictions."
-    }
+    },
+    "adult_minimum": "majority"
   },
   {
     "id": "twilio-voice-ai-2027",
@@ -240,7 +244,8 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Check official rules for geographic restrictions."
-    }
+    },
+    "adult_minimum": "majority"
   },
   {
     "id": "aeco-bau-2027",
@@ -377,8 +382,8 @@
   },
   {
     "id": "openverse-india-2026",
-    "name": "OpenVerse 26",
-    "organizer": "OpenVerse",
+    "name": "OpenVerse '26",
+    "organizer": "Campus Code",
     "description": "National online student hackathon with an open innovation theme.",
     "start_date": "2026-12-24",
     "end_date": "2027-01-02",
@@ -405,17 +410,19 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-16",
     "featured": false,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-16",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "open",
     "geographic_eligibility": {
-      "scope": "unknown",
-      "allowed_countries": [],
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
       "excluded_countries": [],
-      "notes": "Check official rules for geographic restrictions."
+      "notes": "National online hackathon for college students across India."
     }
   },
   {
@@ -514,7 +521,8 @@
       ],
       "excluded_countries": [],
       "notes": "Online participation is for builders across Nigeria, not worldwide."
-    }
+    },
+    "adult_minimum": "18-plus"
   },
   {
     "id": "simats-hack-2027",
@@ -617,7 +625,8 @@
         "Vietnam",
         "Western Sahara"
       ]
-    }
+    },
+    "adult_minimum": "18-plus"
   },
   {
     "id": "cosmo-hacks-2026",
@@ -711,7 +720,8 @@
       "notes": "Eligible individual entrants and team representatives: US, Canada except Québec, EU/EEA, UK, Switzerland, Türkiye and additional listed jurisdictions. Do not assume worldwide prize eligibility.",
       "allowed_countries": [],
       "excluded_countries": []
-    }
+    },
+    "adult_minimum": "18-plus"
   },
   {
     "id": "callin-voice-ai-2027",
@@ -760,7 +770,8 @@
       "notes": "Organizer describes participation from anywhere.",
       "allowed_countries": [],
       "excluded_countries": []
-    }
+    },
+    "adult_minimum": "18-plus"
   },
   {
     "id": "aicd-global-app-agent-2027",
@@ -1067,6 +1078,193 @@
     "geographic_eligibility": {
       "scope": "unknown",
       "notes": "Latin America is the project focus, not a verified entrant residency rule.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "buildwithbold-india-2026",
+    "name": "BuildWithBold India 2026",
+    "organizer": "BuildX",
+    "description": "Three fully online rounds: PDF proposal, functional product, and final improvement. Shortlisting applies after the first round.",
+    "start_date": "2026-12-29",
+    "end_date": "2027-01-07",
+    "deadline": "2026-12-28T18:29:00+05:30",
+    "deadline_label": "Register by 28 Dec 2026, 6:29 p.m. IST",
+    "region": "Asia",
+    "country": "India",
+    "mode": "online",
+    "technologies": [
+      "Agentic AI",
+      "Full-stack engineering"
+    ],
+    "eligibility": "Organizer invites students, developers, designers and technology enthusiasts across India. Platform eligibility tags emphasize student categories; non-students should confirm entry with the organizer.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 30000,
+      "currency": "INR",
+      "label": "₹30,000 advertised for the top three teams; other benefits are conditional"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Agentic AI",
+      "Full-Stack Product Engineering"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
+    "city": null,
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-16",
+    "featured": false,
+    "added_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "notes": "Organizer invites entrants across India; citizenship and age requirements not stated.",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": []
+    }
+  },
+  {
+    "id": "ey-techathon-7-2027",
+    "name": "EY Techathon 7.0: AI for a Billion Voices",
+    "organizer": "Ernst & Young LLP",
+    "description": "Voice-first AI for Indian public services, frontline workers or small businesses. Register Jan 15; submit the online idea Jan 17 at 11:59 p.m. IST. Shortlisted finalists present in person (EY lists Mar 15; venue to be confirmed). Build entirely during the competition.",
+    "start_date": "2026-12-08",
+    "end_date": "2027-03-15",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 p.m. IST",
+    "region": "Asia",
+    "country": "India",
+    "mode": "hybrid",
+    "technologies": [
+      "Voice AI",
+      "Vision AI"
+    ],
+    "eligibility": "Indian citizens residing in India, over 18, enrolled in a degree or diploma at an Indian college. The full terms allow up to two non-students on a student-majority team; verify mixed-team enrollment with EY.",
+    "team_size": "1–5",
+    "prize": {
+      "amount": 500000,
+      "currency": "INR",
+      "label": "₹3 lakh first prize and ₹2 lakh runner-up; finalists may be considered for interviews"
+    },
+    "fee": "Free",
+    "tracks": [
+      "AI for Every Citizen",
+      "AI for Every Worker",
+      "AI for Every Business"
+    ],
+    "official_url": "https://www.ey.com/en_in/techathon-7",
+    "city": null,
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-16",
+    "featured": false,
+    "added_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "source_urls": [
+      "https://www.ey.com/en_in/techathon-7",
+      "https://api.unstop.com/competitions/crp-ey-techathon-70-ey-1839992",
+      "https://www.ey.com/content/dam/ey-unified-site/ey-com/en-in/campaigns/techathon/techathon-07/ey-techathon-7-terms-and-conditions.pdf"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "notes": "Indian citizenship and Indian residence are required.",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": []
+    },
+    "adult_minimum": "18-plus"
+  },
+  {
+    "id": "beyond-the-prompt-2027",
+    "name": "Beyond the Prompt 2027",
+    "organizer": "Fundex Global Pty Ltd",
+    "description": "48-hour asynchronous AI and automation hackathon. Global Showcase entrants get feedback and can earn certificates. Cash prize entries need at least one contributing Australian resident. Optional team matching closes Jan 17 at 23:59 UTC.",
+    "start_date": "2027-01-23",
+    "end_date": "2027-01-25",
+    "deadline": "2027-01-20T12:00:00Z",
+    "deadline_label": "Register by 20 Jan 2027, 12:00 UTC",
+    "region": "Oceania",
+    "country": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Automation",
+      "No-code"
+    ],
+    "eligibility": "Age 18+ at kickoff. Australian residents can enter for prizes solo; international members need a contributing Australian resident on the team for prize eligibility, otherwise enter Showcase.",
+    "team_size": "1–4",
+    "prize": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://www.fundexglobal.vc/hackathon/register",
+    "city": null,
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-16",
+    "featured": false,
+    "added_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "source_urls": [
+      "https://www.fundexglobal.vc/hackathon/register",
+      "https://www.fundexglobal.vc/hackathon/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Global showcase entry subject to official eligibility rules; prize teams require an Australian resident.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    },
+    "adult_minimum": "18-plus"
+  },
+  {
+    "id": "sunnyhacks-jan-2027",
+    "name": "SunnyHacks Jan 2027",
+    "organizer": "SunnyHacks",
+    "description": "Free online student hackathon. Build something that helps people start a new activity. Projects must start on or after Jan 25; public source repository and short demo are required. Nine non-cash awards are listed.",
+    "start_date": "2027-01-25",
+    "end_date": "2027-01-31",
+    "deadline": "2027-01-31T23:45:00-08:00",
+    "deadline_label": "Submit by 31 Jan 2027, 11:45 p.m. PST",
+    "region": "Global",
+    "country": null,
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "Hardware",
+      "AI"
+    ],
+    "eligibility": "Students aged 13+; ages under 18 should have parent or guardian permission under the rules. Platform territory exceptions apply.",
+    "team_size": "1–4",
+    "prize": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://sunnyhacks-jan-2027.devpost.com/",
+    "city": null,
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-16",
+    "featured": false,
+    "added_at": "2026-12-16",
+    "updated_at": "2026-12-16",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "source_urls": [
+      "https://sunnyhacks-jan-2027.devpost.com/",
+      "https://sunnyhacks-jan-2027.devpost.com/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Worldwide subject to Devpost standard exceptions.",
       "allowed_countries": [],
       "excluded_countries": []
     }
