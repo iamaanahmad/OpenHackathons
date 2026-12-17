@@ -33,7 +33,7 @@ function daysUntil(value) { return Math.ceil((deadlineInstant(value) - new Date(
 function render() {
   const current = events.filter(event => deadlineInstant(event.deadline) >= new Date()).sort(byDeadline);
   const heroCount = document.querySelector('.hero .primary');
-  heroCount.firstChild.textContent = `Explore ${current.length} current events `;
+  heroCount.firstChild.textContent = `Browse ${current.length} current ${current.length === 1 ? 'event' : 'events'} `;
   const next = document.querySelector('.hero-feature');
   if (next) {
     next.hidden = current.length === 0;
@@ -43,7 +43,7 @@ function render() {
       next.querySelector('.feature-date').textContent = event.deadline_label;
       next.querySelector('h2 a').textContent = event.name;
       next.querySelector('h2 a').href = `events/${event.id}.html`;
-      next.querySelector('.feature-meta').textContent = `${event.region} / ${event.mode[0].toUpperCase()}${event.mode.slice(1)}`;
+      next.querySelector('.feature-meta').textContent = `${event.region} / ${event.mode === 'offline' ? 'In person' : event.mode[0].toUpperCase() + event.mode.slice(1)}`;
       next.querySelector('.feature-link').href = `events/${event.id}.html`;
     }
   }
