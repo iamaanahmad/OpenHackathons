@@ -68,7 +68,7 @@
       "Forge",
       "AI"
     ],
-    "eligibility": "Age of majority; country restrictions apply. Check official rules.",
+    "eligibility": "Individuals of legal age in their location, teams of eligible individuals, and eligible organizations. Residency and conflict-of-interest restrictions apply.",
     "team_size": null,
     "prize": {
       "amount": 120000,
@@ -85,17 +85,27 @@
       "https://codegeist2026.devpost.com/",
       "https://codegeist2026.devpost.com/rules"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-17",
     "featured": true,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-17",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "open",
     "geographic_eligibility": {
-      "scope": "unknown",
+      "scope": "global",
       "allowed_countries": [],
-      "excluded_countries": [],
-      "notes": "Check official rules for geographic restrictions."
+      "excluded_countries": [
+        "Brazil",
+        "Russia",
+        "Belarus",
+        "Cuba",
+        "Iran",
+        "North Korea",
+        "Syria",
+        "Sudan",
+        "Myanmar"
+      ],
+      "notes": "Quebec and Crimea also excluded; see rules for other legal and geographic restrictions."
     },
     "adult_minimum": "majority"
   },
@@ -331,9 +341,9 @@
   },
   {
     "id": "hacknorth-chennai-2026",
-    "name": "HackNorth 2026",
-    "organizer": "HackNorth",
-    "description": "Student hackathon with online work and an in-person final review in Chennai.",
+    "name": "HackNorth: Polar Edition",
+    "organizer": "IEEE SSCS VIT Chennai and AI Club VIT Chennai",
+    "description": "Applications are closed. The 18 Dec deadline is for projects from accepted teams; teams must attend the final review in Chennai.",
     "start_date": "2026-12-17",
     "end_date": "2026-12-18",
     "deadline": "2026-12-18",
@@ -367,12 +377,12 @@
     "source_urls": [
       "https://hacknorth.devfolio.co/overview"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-17",
     "featured": false,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-17",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "unknown",
       "allowed_countries": [],
@@ -940,7 +950,7 @@
     "source_urls": [
       "https://quasar-vppcoe.vercel.app/"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-17",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-15",
@@ -1267,6 +1277,197 @@
       "notes": "Worldwide subject to Devpost standard exceptions.",
       "allowed_countries": [],
       "excluded_countries": []
+    }
+  },
+  {
+    "id": "technika-dev-conquest-patna-2027",
+    "name": "Dev Conquest at TECHNIKA ’27",
+    "organizer": "BIT Mesra, Patna Campus",
+    "description": "Submit an idea deck online. Shortlisted teams build a fresh prototype in person at BIT Patna. The listing gives a 14 Jan reporting date and a 15–17 Jan event window; confirm the exact final schedule before booking travel.",
+    "start_date": "2027-01-14",
+    "end_date": "2027-01-17",
+    "deadline": "2026-12-23T23:59:00+05:30",
+    "deadline_label": "Register by 23 Dec 2026, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Patna",
+    "mode": "hybrid",
+    "technologies": [
+      "Web",
+      "Mobile",
+      "Open innovation"
+    ],
+    "eligibility": "Currently enrolled undergraduate or postgraduate students in any discipline. Inter-college teams allowed.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 30000,
+      "currency": "INR",
+      "label": "₹30,000 advertised prize value"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Waste management",
+      "Rural healthcare",
+      "Scam awareness",
+      "Bihar flood resilience",
+      "Open innovation"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
+    ],
+    "last_verified": "2026-12-17",
+    "featured": false,
+    "added_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "The organizer does not specify residency; finalists must attend at BIT Patna."
+    }
+  },
+  {
+    "id": "hax-baby-clone-2027",
+    "name": "Clone Hackathon",
+    "organizer": "haX.baby",
+    "description": "Pitch a software rebuild and show shipped work. Finalists have 72 hours to recreate the same surprise app from scratch. Apply on haX.baby; Unstop lists an earlier registration cutoff of 30 Dec at 12:00 AM IST.",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-06",
+    "deadline": "2026-12-30T23:59:00+05:30",
+    "deadline_label": "haX.baby proposal: 30 Dec 2026, 11:59 PM IST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Web",
+      "Frontend",
+      "Full stack"
+    ],
+    "eligibility": "Open worldwide, solo or squad. Round 1 requires a public GitHub or portfolio and proof of work.",
+    "team_size": "1–3",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": "Round 1 free; check finale terms",
+    "tracks": [
+      "Software replication"
+    ],
+    "official_url": "https://hax.baby/clone",
+    "source_urls": [
+      "https://hax.baby/clone",
+      "https://api.unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
+    ],
+    "last_verified": "2026-12-17",
+    "featured": false,
+    "added_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "The organizer's Unstop listing describes entry as worldwide."
+    }
+  },
+  {
+    "id": "checkpoint-1-games-for-good-2027",
+    "name": "Checkpoint 1: Games for Good",
+    "organizer": "Checkpoint",
+    "description": "A 48-hour game jam to build a new game for social good. Create code and assets within the event window.",
+    "start_date": "2027-01-08",
+    "end_date": "2027-01-10",
+    "deadline": "2027-01-10T19:00:00+07:00",
+    "deadline_label": "Submit by 10 Jan 2027, 7:00 PM ICT",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Game development",
+      "AI"
+    ],
+    "eligibility": "Ages 13–18 at registration, with parent or guardian permission. Devpost account required.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 16393,
+      "currency": "USD",
+      "label": "$16,393 advertised in-kind prize value (not cash)"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Games for social good"
+    ],
+    "official_url": "https://checkpoint-1.devpost.com/",
+    "source_urls": [
+      "https://checkpoint-1.devpost.com/",
+      "https://checkpoint-1.devpost.com/rules"
+    ],
+    "last_verified": "2026-12-17",
+    "featured": false,
+    "added_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No residency restriction in organizer rules; individual prizes can have restrictions."
+    }
+  },
+  {
+    "id": "graft-hacks-2027",
+    "name": "Graft Hacks",
+    "organizer": "Geek Room and Graftcode",
+    "description": "Build an AI agent or a modular app that uses Graftcode in at least one integration. Project due 31 Jan at 11:59 PM IST; finalists demo online on 27 Feb.",
+    "start_date": "2027-01-15",
+    "end_date": "2027-02-27",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 PM IST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Graftcode",
+      "AI agents",
+      "APIs"
+    ],
+    "eligibility": "Developers, students, working professionals and founders from any country.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 1000,
+      "currency": "USD",
+      "label": "$1,000 prize pool"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "AI agents",
+      "Polyglot apps",
+      "Modular systems"
+    ],
+    "official_url": "https://spaces.geekroom.co.in/hackathons/graft-hacks",
+    "source_urls": [
+      "https://spaces.geekroom.co.in/hackathons/graft-hacks"
+    ],
+    "last_verified": "2026-12-17",
+    "featured": false,
+    "added_at": "2026-12-17",
+    "updated_at": "2026-12-17",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer confirms entrants can join from any country."
     }
   }
 ]

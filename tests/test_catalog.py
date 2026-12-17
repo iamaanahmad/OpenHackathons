@@ -43,6 +43,9 @@ class CatalogTests(unittest.TestCase):
     def test_unverified_never_publishes_and_hybrid_schema_is_correct(self):
         events = copy.deepcopy(self.events)
         hybrid = next(e for e in events if e['mode'] == 'hybrid')
+        # The live event can close or expire independently of this test.
+        hybrid.update(deadline='2026-12-18', registration_status='open',
+                      verification_status='verified')
         for event in events:
             if event is not hybrid:
                 event['verification_status'] = 'needs_review'
@@ -53,6 +56,8 @@ class CatalogTests(unittest.TestCase):
                 page = (root / 'site/events' / (hybrid['id'] + '.html')).read_text()
                 self.assertIn('MixedEventAttendanceMode', page)
                 self.assertNotIn('Checked against organizer pages on', (root / 'site/index.html').read_text())
+                hybrid['registration_status'] = 'closed'
+                self.assertEqual(render(events, datetime(2026, 12, 14, tzinfo=timezone.utc)), (0, 1))
 
     def test_metadata_validation(self):
         for field, value in [('verification_status', 'verified-by-bot'), ('registration_status', 'maybe'), ('geographic_eligibility', {})]:
