@@ -1,5 +1,61 @@
 [
   {
+    "title": "Startup Sengal 2027",
+    "discovery_url": "https://startup-sengal-2026.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-17"
+  },
+  {
+    "title": "SID ANNOUNCES 54-HOUR HACKATHON IN NNEWI WITH ONE MILLION NAIRA SEED INVESTMENT FOR TOP TEAMS - Anambra State Government",
+    "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNellwT1NFZnVmbzBHQWt5cGdOc1FPNVdHVU9EemdrLV9FSEk3RUExMWFDekNyZzZyVDlLUmZXWHVDamxzWTluNFdKRmZPeXZiTUJDUnppblN2VXI1OGJIQ0xKY1EwRUxQdDFSalIzM0RPR0RUNGI4RGhyVGlMX1ZhTVhJUWQtUjJRbERsTlJUMHVQd0tpOTZrMGhvcjNWY1B6ZWR2eTZWaGgxT05wNXVjaUV1MmpiZ0FVLXBBWWYwOA",
+    "source": "Google News",
+    "query": "X hackathon 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-17"
+  },
+  {
+    "title": "RoseHack",
+    "discovery_url": "https://rosehackucr.com/",
+    "source": "MLH",
+    "query": "https://www.mlh.com/seasons/2027/events",
+    "status": "unverified",
+    "discovered_on": "2026-12-17"
+  },
+  {
+    "title": "Qassim University Launches Prophetic Biography Hackathon with 300 Participants - UrduPoint",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBtYlZsdGxHQWdpSE9TUGtXQjI3Y1RxLTR5WTZfSEszakpuQmU3RGUwR2pCbnE1bDcyNXN4NVFNYnRLc0RlbXZhbFVPeVMwVGd0UVpnWjliaVpQWjBFNFVrdQ",
+    "source": "Google News",
+    "query": "hackathon مصر",
+    "status": "unverified",
+    "discovered_on": "2026-12-17"
+  },
+  {
+    "title": "Open Call for Arab Youth Hackathon - fundsforNGOs - Grants and Resources for Sustainability",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNdHJkS09hTmNod1g0c05Kc2F0QXpjN2hEQjRYYlJFdjh6TXJrTy02S0ROeXpRMWRaSjBrUm9XOHBHVHZ4dzU2MzdQdF95RDM4NUVXZDVBMlp1MnJkUUdMYW1oeW9RVUhtX2VOUTEwcDV1MXM1UmlGUWw2Z092dGc4MVZn0gGHAUFVX3lxTFBkQ0FjYkZzamFfZjJVeGgxZlg3SnNFUGdnTmItaG9fX09ZSkRITjdyaTRrQ1JCVDVXMkYyd3RwemNaaFk1VE1vS2pFZmxuRmRVM19uSEFLNThLMWtSR1RrUElqQVdEeURIYlBlNmx5cG5SeWQzbTEtRnNJZVZ3T2JLaDVySnlLRQ",
+    "source": "Google News",
+    "query": "hackathon inscrição",
+    "status": "unverified",
+    "discovered_on": "2026-12-17"
+  },
+  {
+    "title": "Cruzhacks",
+    "discovery_url": "https://cruzhacks.com/",
+    "source": "MLH",
+    "query": "https://www.mlh.com/seasons/2027/events",
+    "status": "unverified",
+    "discovered_on": "2026-12-17"
+  },
+  {
+    "title": "Axiometa and Anthropic open registration for London embodied AI hardware hackathon - EdTech Innovation Hub",
+    "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xcHl4SGxxdlVuaXhZcmx3SmRUcHQ5dzZ5UEU5M1NvMUNRLS0tWDV2a19pMmJLM3d0aDlxM0xRSS1DQXZUdGwxeVdBWnk3WjNhUHlWYlhycjd6NUp5STFiZG5VRzFZTGxCekl6ZHRVM2FvYXBBYjEzSGYwQQ",
+    "source": "Google News",
+    "query": "X hackathon 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-17"
+  },
+  {
     "title": "₦5 Million in Prizes for the Ogun Digital Summit 2026 Hackathon Application Call - After School Africa",
     "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tVTRCQUIwa3dXRDVtLS1rZGFxUkZ6dEJMM21wS2hlUDhGSDBBZy1XWi1VbF9jYkM4Y2dqTWtmaGctZ2VKMmRwSGE4UkM0Mml2NnRmRENqd0xCTklmTWZwTko3Sm5weGZZckJ3bHhzRF9UR2Y4Wjg1VFVIMA",
     "source": "Google News",
@@ -1472,14 +1528,6 @@
     "discovered_on": "2026-12-14"
   },
   {
-    "title": "LeedsHack 2027",
-    "discovery_url": "https://leedshack.com/",
-    "source": "MLH",
-    "query": "https://www.mlh.com/seasons/2027/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
     "title": "Innerve 11.0",
     "discovery_url": "https://innerve-11.devfolio.co/",
     "source": "Devfolio",
@@ -1542,14 +1590,6 @@
     "status": "unverified",
     "discovered_on": "2026-12-14",
     "source": "Google News"
-  },
-  {
-    "title": "HackTU 8.0",
-    "discovery_url": "https://hacktu-8.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
   },
   {
     "title": "HackHive",
@@ -1684,14 +1724,6 @@
     "discovery_url": "https://convergence2027.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "Code for Change",
-    "discovery_url": "https://code-4-change.com/",
-    "source": "MLH",
-    "query": "https://www.mlh.com/seasons/2027/events",
     "status": "unverified",
     "discovered_on": "2026-12-14"
   },
