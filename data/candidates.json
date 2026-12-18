@@ -1,5 +1,21 @@
 [
   {
+    "title": "NIELIT launches CYBER KUSHTI 2026 cybersecurity, AI hackathon - ANI News",
+    "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZF9McHZZdnVlUmNIYmRvMzQzTHhFd1lYWFNzaFlwOEFhYWpxOWtzcmtHYzFhOFZVeHF0R3gzUnU5eGpJMG1rQ2FnaFpXcDR2RGgwSVhBSGJDcmZFTmpjQXdJdXhSUEtqMmp0VlpNNDFxMnhxT2w1QmJKbVhRYlJRWnRLd0ViTGtSclNVMUpxQkNaNjdzdkdhTTFCbFBWMzJ2ODZTa212by1Sa21kcUZhQ29n",
+    "source": "Google News",
+    "query": "hackathon Europe 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-18"
+  },
+  {
+    "title": "Astrathon",
+    "discovery_url": "https://astrathon.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-18"
+  },
+  {
     "title": "Startup Sengal 2027",
     "discovery_url": "https://startup-sengal-2026.devfolio.co/",
     "source": "Devfolio",
@@ -516,14 +532,6 @@
     "discovery_url": "https://ethglobal.com/events/openagents",
     "source": "ETHGlobal",
     "query": "https://ethglobal.com/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Off The Way",
-    "discovery_url": "https://off-the-way.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
