@@ -420,7 +420,7 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
     ],
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-18",
     "featured": false,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-16",
@@ -642,11 +642,11 @@
     "id": "cosmo-hacks-2026",
     "name": "Cosmo Hacks 2026",
     "organizer": "Cosmo Hacks",
-    "description": "A beginner-friendly online hackathon for projects that help students, schools or local communities.",
+    "description": "A beginner-friendly online hackathon for projects that help students, schools or local communities. Build only during the official event window.",
     "start_date": "2026-12-19",
     "end_date": "2027-01-18",
     "deadline": "2027-01-18T16:00:00-06:00",
-    "deadline_label": "Register and submit by 18 Jan 2027, 4 p.m. CST",
+    "deadline_label": "Submit by 18 Jan 2027, 4 PM CST",
     "region": "Global",
     "country": null,
     "city": null,
@@ -657,9 +657,9 @@
     "eligibility": "Middle school, high school and college students aged 13+. All teammates must enter in the same division.",
     "team_size": "1–4",
     "prize": {
-      "amount": 700,
+      "amount": 705,
       "currency": "USD",
-      "label": "$700 confirmed cash pool, plus sponsor benefits"
+      "label": "$705 advertised cash pool, plus sponsor benefits"
     },
     "travel_sponsorship": null,
     "fee": "Free",
@@ -668,12 +668,13 @@
     ],
     "official_url": "https://cosmohacks.devpost.com/",
     "source_urls": [
-      "https://cosmohacks.devpost.com/"
+      "https://cosmohacks.devpost.com/",
+      "https://cosmohacks.devpost.com/rules"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-18",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-18",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -829,7 +830,7 @@
     "id": "mistral-applied-ai-paris-2027",
     "name": "Mistral Applied AI Hackathon",
     "organizer": "Mistral AI",
-    "description": "A one-day solo build in Paris. Selected standouts may be invited to interview for an Applied AI internship; that is not a job offer.",
+    "description": "A one-day solo build in Paris. Selected standouts may be invited to interview for an Applied AI internship; that is not a job offer. The organizer does not cover travel or lodging or provide visa support.",
     "start_date": "2027-01-16",
     "end_date": "2027-01-16",
     "deadline": "2026-12-24",
@@ -853,10 +854,10 @@
     "source_urls": [
       "https://luma.com/mistral-jqs5"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-18",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-18",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1469,5 +1470,156 @@
       "excluded_countries": [],
       "notes": "Organizer confirms entrants can join from any country."
     }
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-18",
+    "featured": false,
+    "added_at": "2026-12-18",
+    "updated_at": "2026-12-18",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "acm-codenite-gwalior-2027",
+    "name": "ACM CodeNite 2027",
+    "organizer": "ACM Student Chapter, MITS-DU Gwalior",
+    "description": "Submit an idea deck online. Shortlisted teams must attend the 12-hour finale at MITS Gwalior on 17 Jan. The deck is due 3 Jan at 11:59 PM IST, after the separate registration cutoff.",
+    "start_date": "2026-12-14",
+    "end_date": "2027-01-17",
+    "deadline": "2027-01-03T00:00:00+05:30",
+    "deadline_label": "Register before midnight starting 3 Jan 2027 IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Gwalior",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Software",
+      "Open innovation"
+    ],
+    "eligibility": "Undergraduate and postgraduate students in any discipline enrolled at a recognized institution in India.",
+    "team_size": "3–4",
+    "prize": {
+      "amount": 50000,
+      "currency": "INR",
+      "label": "₹50,000+ advertised prize value; includes cash awards"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Agriculture and food",
+      "AI and digital trust",
+      "Smart cities and mobility",
+      "MSME and finance",
+      "Health and community",
+      "Open innovation"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "notes": "Enrollment in India is required; shortlisted teams attend in Gwalior.",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": []
+    }
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-18",
+    "featured": false,
+    "added_at": "2026-12-18",
+    "updated_at": "2026-12-18",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "hack-devengers-3-2027",
+    "name": "Hack Devengers 3.0",
+    "organizer": "Devengers",
+    "description": "Solo 12-hour open-innovation hackathon. Substantially prebuilt projects are not accepted. The organizer requires participants to join its WhatsApp channel to receive the submission form.",
+    "start_date": "2027-01-24",
+    "end_date": "2027-01-24",
+    "deadline": "2027-01-23T23:59:00+05:30",
+    "deadline_label": "Register by 23 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "Open innovation"
+    ],
+    "eligibility": "Open to students, developers, designers and other builders. Solo entries only.",
+    "team_size": "Solo",
+    "prize": {
+      "amount": 70000,
+      "currency": "INR",
+      "label": "₹70,000 advertised cash pool, plus perks"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "notes": "Organizer lists eligibility as all, without explicit residency rules.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-18",
+    "featured": false,
+    "added_at": "2026-12-18",
+    "updated_at": "2026-12-18",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "developerweek-hackathon-2027",
+    "name": "DeveloperWeek 2027 Hackathon",
+    "organizer": "DevNetwork",
+    "description": "Build online or at DeveloperWeek in Santa Clara. Register before kickoff; final submissions are due 11 Feb at 10 AM PST. The top five are scheduled to present on the expo stage; confirm remote presentation options if shortlisted.",
+    "start_date": "2027-01-25",
+    "end_date": "2027-02-11",
+    "deadline": "2027-01-25T10:00:00-08:00",
+    "deadline_label": "Register before kickoff, 25 Jan 2027, 10 AM PST",
+    "region": "North America",
+    "country": "United States",
+    "city": "Santa Clara",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Web",
+      "Mobile"
+    ],
+    "eligibility": "Adults 18+; Devpost also lists local legal-age and standard territorial exceptions. Organizer's Devpost overview calls for Eventbrite and Devpost preregistration.",
+    "team_size": "1–5",
+    "prize": {
+      "amount": 11000,
+      "currency": "USD",
+      "label": "$11,000 advertised cash prizes, plus noncash awards"
+    },
+    "fee": null,
+    "tracks": [
+      "Open innovation",
+      "Sponsor challenges"
+    ],
+    "official_url": "https://www.developerweek.com/hackathon/",
+    "source_urls": [
+      "https://www.developerweek.com/hackathon/",
+      "https://developerweek-2027-hackathon.devpost.com/",
+      "https://developerweek-2027-hackathon.devpost.com/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "notes": "Organizer permits entrants from any country; Devpost standard exceptions may apply.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    },
+    "adult_minimum": "18-plus"
   }
 ]
