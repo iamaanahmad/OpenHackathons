@@ -85,7 +85,7 @@
       "https://codegeist2026.devpost.com/",
       "https://codegeist2026.devpost.com/rules"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-19",
     "featured": true,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-17",
@@ -211,7 +211,7 @@
     "id": "twilio-voice-ai-2027",
     "name": "Twilio Voice AI Hackathon",
     "organizer": "Twilio",
-    "description": "Build a real-time voice AI agent that can hold a natural call.",
+    "description": "Build an interactive phone agent or voice-first character with an eligible Twilio voice integration. Judges need a callable number or a way to trigger a test call, plus a public open-source repo and demo video.",
     "start_date": "2026-12-01",
     "end_date": "2027-01-25",
     "deadline": "2027-01-26T01:00:00Z",
@@ -243,17 +243,23 @@
       "https://twilio.devpost.com/",
       "https://twilio.devpost.com/rules"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "featured": true,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-19",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "open",
     "geographic_eligibility": {
-      "scope": "unknown",
+      "scope": "global",
+      "notes": "Quebec and Crimea are also excluded; check official rules for other legal and geographic restrictions.",
       "allowed_countries": [],
-      "excluded_countries": [],
-      "notes": "Check official rules for geographic restrictions."
+      "excluded_countries": [
+        "Brazil",
+        "Russia",
+        "Cuba",
+        "Iran",
+        "North Korea"
+      ]
     },
     "adult_minimum": "majority"
   },
@@ -437,9 +443,9 @@
   },
   {
     "id": "cape-town-hackmamba-2027",
-    "name": "Cape Town Hackmamba",
+    "name": "Agents That Remember: Cape Town Hackathon",
     "organizer": "Hackmamba",
-    "description": "In-person AI agent hackathon in Cape Town with free entry and no cash prizes.",
+    "description": "In-person one-day build for AI agents that retain useful context across sessions. Free to enter; capacity is limited and reservations need approval.",
     "start_date": "2027-01-29",
     "end_date": "2027-01-29",
     "deadline": "2027-01-29T15:00:00Z",
@@ -452,12 +458,12 @@
       "AI",
       "Agents"
     ],
-    "eligibility": "Registration needs host approval; limited seats.",
+    "eligibility": "Web developers and AI-agent builders able to attend in Cape Town. Host approval required.",
     "team_size": "1 to 4",
     "prize": {
       "amount": 0,
       "currency": "ZAR",
-      "label": "No cash prizes"
+      "label": "No cash or physical prizes"
     },
     "travel_sponsorship": null,
     "fee": "Free",
@@ -468,12 +474,12 @@
     "source_urls": [
       "https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-19",
     "featured": false,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-19",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "open",
     "geographic_eligibility": {
       "scope": "unknown",
       "allowed_countries": [],
@@ -917,7 +923,7 @@
     "id": "quasar-5-mumbai-2027",
     "name": "QUASAR 5.0",
     "organizer": "VPPCOE & VA",
-    "description": "Free hackathon with an online idea deck and a 36-hour campus finale in Mumbai. Check individual problem statements for capacity before starting.",
+    "description": "Free hackathon with an online idea deck and a 36-hour campus finale in Mumbai. Fintech and EdTech showed 100/100 submissions on 19 Dec; check current capacity by track.",
     "start_date": "2026-12-01",
     "end_date": "2027-01-24",
     "deadline": "2026-12-21",
@@ -951,10 +957,10 @@
     "source_urls": [
       "https://quasar-vppcoe.vercel.app/"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-19",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-19",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1621,5 +1627,103 @@
       "excluded_countries": []
     },
     "adult_minimum": "18-plus"
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-19",
+    "featured": false,
+    "added_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "loop-2-navi-mumbai-2027",
+    "name": "LOOP 2.0",
+    "organizer": "Bharati Vidyapeeth College of Engineering, Navi Mumbai",
+    "description": "Submit an idea deck by 25 Jan at 11:59 PM IST. Shortlisted teams pitch online, then the top 50 attend the 11 Mar campus finale in Navi Mumbai.",
+    "start_date": "2027-01-11",
+    "end_date": "2027-03-11",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Navi Mumbai",
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "AI",
+      "IoT"
+    ],
+    "eligibility": "Inter-college undergraduate and postgraduate teams; see organizer listing for eligible student categories.",
+    "team_size": "3–5",
+    "prize": {
+      "amount": 100000,
+      "currency": "INR",
+      "label": "Up to ₹1,00,000 in track prizes, plus optional sponsor awards"
+    },
+    "fee": "Free initial rounds; ₹1,199 per finalist team",
+    "tracks": [
+      "Agritech",
+      "Fintech",
+      "Healthtech",
+      "Edtech"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "notes": "National collegiate event in India; no explicit residency rule stated.",
+      "allowed_countries": [],
+      "excluded_countries": []
+    }
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-19",
+    "featured": false,
+    "added_at": "2026-12-19",
+    "updated_at": "2026-12-19",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "smarthon-cup-singapore-2027",
+    "name": "SMARTHON Cup: Singapore Smart City AI Challenge",
+    "organizer": "Smarthon",
+    "description": "School robotics and AIoT challenge. Submit project materials for screening; shortlisted teams defend their builds in Singapore on 14 Apr. Required hardware includes a micro:bit, an IoT:bit and track sensors.",
+    "start_date": "2026-09-21",
+    "end_date": "2027-04-14",
+    "deadline": "2027-01-15",
+    "deadline_label": "Register by 15 Jan 2027; cutoff time not stated",
+    "region": "Asia",
+    "country": "Singapore",
+    "city": "Singapore",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "IoT",
+      "Robotics"
+    ],
+    "eligibility": "Primary ages 7–12 and secondary ages 13–18, through a school or institution in Singapore or Malaysia. Each team needs a mentor.",
+    "team_size": "2–4 students + mentor",
+    "prize": null,
+    "fee": "S$50 per team; required equipment separate",
+    "tracks": [
+      "Smart city",
+      "Smart home",
+      "Sustainability"
+    ],
+    "official_url": "https://smarthon.cc/singapore-smarthon-cup-2027/",
+    "source_urls": [
+      "https://smarthon.cc/singapore-smarthon-cup-2027/"
+    ],
+    "geographic_eligibility": {
+      "scope": "regional",
+      "notes": "School or institution must be in Singapore or Malaysia.",
+      "allowed_countries": [
+        "Singapore",
+        "Malaysia"
+      ],
+      "excluded_countries": []
+    }
   }
 ]

@@ -2,7 +2,7 @@
 
 Find verified hackathons worldwide. Filter by region, mode, technology, prize, and deadline. Every listing links to its organizer.
 
-**31 current listings** · Catalog updated 2026-12-18 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
+**33 current listings** · Catalog updated 2026-12-19 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
 
 Missing details stay unknown. Dates and eligibility can change; check the official page before entering.
 
@@ -28,6 +28,8 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 | 14 Jan 2027; may close earlier | [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd) | Europe / offline | Not announced | [Organizer](https://luma.com/ne4kxwcd) |
 | Register by 15 Jan 2027, 11:59 p.m. IST | [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7) | Asia / hybrid | ₹3 lakh first prize and ₹2 lakh runner-up; finalists may be considered for interviews | [Organizer](https://www.ey.com/en_in/techathon-7) |
 | Register by 15 Jan 2027, 11:59 PM IST | [Graft Hacks](https://spaces.geekroom.co.in/hackathons/graft-hacks) | Global / online | $1,000 prize pool | [Organizer](https://spaces.geekroom.co.in/hackathons/graft-hacks) |
+| Register by 15 Jan 2027, 11:59 PM IST | [LOOP 2.0](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) | Asia / hybrid | Up to ₹1,00,000 in track prizes, plus optional sponsor awards | [Organizer](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859) |
+| Register by 15 Jan 2027; cutoff time not stated | [SMARTHON Cup: Singapore Smart City AI Challenge](https://smarthon.cc/singapore-smarthon-cup-2027/) | Asia / hybrid | Not announced | [Organizer](https://smarthon.cc/singapore-smarthon-cup-2027/) |
 | Project submissions scheduled 17 Jan 2027 (time TBA) | [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38) | Africa / online | Not announced | [Organizer](https://africoders.com/challenges/december-ai-build-challenge-38) |
 | Submit by 18 Jan 2027, 4 PM CST | [Cosmo Hacks 2026](https://cosmohacks.devpost.com/) | Global / online | $705 advertised cash pool, plus sponsor benefits | [Organizer](https://cosmohacks.devpost.com/) |
 | Register by 20 Jan 2027, 12:00 UTC | [Beyond the Prompt 2027](https://www.fundexglobal.vc/hackathon/register) | Oceania / online | Not announced | [Organizer](https://www.fundexglobal.vc/hackathon/register) |
@@ -35,7 +37,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 | Register by 23 Jan 2027, 11:59 PM IST | [Hack Devengers 3.0](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389) | Asia / online | ₹70,000 advertised cash pool, plus perks | [Organizer](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389) |
 | Register before kickoff, 25 Jan 2027, 10 AM PST | [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/) | North America / hybrid | $11,000 advertised cash prizes, plus noncash awards | [Organizer](https://www.developerweek.com/hackathon/) |
 | 25 Jan 2027, 5:00 PM PST | [Twilio Voice AI Hackathon](https://twilio.devpost.com/) | Global / online | $30,000 cash | [Organizer](https://twilio.devpost.com/) |
-| Submit by 29 Jan 2027, 5:00 PM SAST; seats may fill earlier | [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) | Africa / offline | No cash prizes | [Organizer](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) |
+| Submit by 29 Jan 2027, 5:00 PM SAST; seats may fill earlier | [Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) | Africa / offline | No cash or physical prizes | [Organizer](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c) |
 | Register by 30 Jan 2027, 11:59 p.m. IST | [Hack On-Line 2027](https://www.hackon-line.co.in/) | Global / online | Up to ₹15,000 cash in total | [Organizer](https://www.hackon-line.co.in/) |
 | Submit by 31 Jan 2027 (cutoff time not verified) | [GovTech Match AI Hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton) | Latin America / online | Not announced | [Organizer](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton) |
 | Submit by 31 Jan 2027, 11:45 p.m. PST | [SunnyHacks Jan 2027](https://sunnyhacks-jan-2027.devpost.com/) | Global / online | Not announced | [Organizer](https://sunnyhacks-jan-2027.devpost.com/) |
@@ -50,19 +52,19 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### In person
 
-[Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [Innerve 11.0](https://innerve-11.devfolio.co/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [Innerve 11.0](https://innerve-11.devfolio.co/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
 ### Hybrid
 
-[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [YAI Singapore: University Division](https://yai.sg/university/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/)
+[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [YAI Singapore: University Division](https://yai.sg/university/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [LOOP 2.0](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859), [SMARTHON Cup: Singapore Smart City AI Challenge](https://smarthon.cc/singapore-smarthon-cup-2027/), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/)
 
 ### Africa
 
-[Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
 ### Asia
 
-[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [BuildWithBold India 2026](https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178), [Innerve 11.0](https://innerve-11.devfolio.co/), [YAI Singapore: University Division](https://yai.sg/university/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [Hack Devengers 3.0](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389)
+[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [BuildWithBold India 2026](https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178), [Innerve 11.0](https://innerve-11.devfolio.co/), [YAI Singapore: University Division](https://yai.sg/university/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [LOOP 2.0](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859), [SMARTHON Cup: Singapore Smart City AI Challenge](https://smarthon.cc/singapore-smarthon-cup-2027/), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [Hack Devengers 3.0](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389)
 
 ### Europe
 
@@ -90,7 +92,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### India
 
-[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [BuildWithBold India 2026](https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178), [Innerve 11.0](https://innerve-11.devfolio.co/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
+[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [BuildWithBold India 2026](https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178), [Innerve 11.0](https://innerve-11.devfolio.co/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [LOOP 2.0](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/)
 
 ### Nigeria
 
@@ -98,7 +100,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### Singapore
 
-[YAI Singapore: University Division](https://yai.sg/university/)
+[YAI Singapore: University Division](https://yai.sg/university/), [SMARTHON Cup: Singapore Smart City AI Challenge](https://smarthon.cc/singapore-smarthon-cup-2027/)
 
 ### Slovenia
 
@@ -106,7 +108,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### South Africa
 
-[Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
 ### United States
 
@@ -114,7 +116,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ## Recently added
 
-[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Codegeist 2026](https://codegeist2026.devpost.com/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [BuildWithBold India 2026](https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178), [Innerve 11.0](https://innerve-11.devfolio.co/), [Clone Hackathon](https://hax.baby/clone), [YAI Singapore: University Division](https://yai.sg/university/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [AICD Global Hackathon 2027: App + Agent](https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027), [Callin.io Hackathon: January Edition](https://callin.io/hackathon), [Checkpoint 1: Games for Good](https://checkpoint-1.devpost.com/), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [Graft Hacks](https://spaces.geekroom.co.in/hackathons/graft-hacks), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), [Beyond the Prompt 2027](https://www.fundexglobal.vc/hackathon/register), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [Hack Devengers 3.0](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389), [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Cape Town Hackmamba](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c), [Hack On-Line 2027](https://www.hackon-line.co.in/), [GovTech Match AI Hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton), [SunnyHacks Jan 2027](https://sunnyhacks-jan-2027.devpost.com/), [Build with AI: PICO Space Program](https://pico-space-program.devpost.com/), [Data for Good Work](https://globalhackathon.clickhouse.com/)
+[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Codegeist 2026](https://codegeist2026.devpost.com/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [BuildWithBold India 2026](https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178), [Innerve 11.0](https://innerve-11.devfolio.co/), [Clone Hackathon](https://hax.baby/clone), [YAI Singapore: University Division](https://yai.sg/university/), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [AICD Global Hackathon 2027: App + Agent](https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027), [Callin.io Hackathon: January Edition](https://callin.io/hackathon), [Checkpoint 1: Games for Good](https://checkpoint-1.devpost.com/), [Open Agentic Web Challenge](https://cognizant-agenticweb.devpost.com/), [Cloud9 x JetBrains: Sky's The Limit](https://cloud9.devpost.com/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [EY Techathon 7.0: AI for a Billion Voices](https://www.ey.com/en_in/techathon-7), [Graft Hacks](https://spaces.geekroom.co.in/hackathons/graft-hacks), [LOOP 2.0](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859), [SMARTHON Cup: Singapore Smart City AI Challenge](https://smarthon.cc/singapore-smarthon-cup-2027/), [Africoders AI Build Challenge](https://africoders.com/challenges/december-ai-build-challenge-38), [Cosmo Hacks 2026](https://cosmohacks.devpost.com/), [Beyond the Prompt 2027](https://www.fundexglobal.vc/hackathon/register), [HACK 2027 (SIMATS Engineering)](https://hack2027.in/), [Hack Devengers 3.0](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389), [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/), [Twilio Voice AI Hackathon](https://twilio.devpost.com/), [Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c), [Hack On-Line 2027](https://www.hackon-line.co.in/), [GovTech Match AI Hackathon](https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton), [SunnyHacks Jan 2027](https://sunnyhacks-jan-2027.devpost.com/), [Build with AI: PICO Space Program](https://pico-space-program.devpost.com/), [Data for Good Work](https://globalhackathon.clickhouse.com/)
 
 ## Closing soon
 
