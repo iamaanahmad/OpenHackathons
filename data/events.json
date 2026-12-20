@@ -926,8 +926,8 @@
     "description": "Free hackathon with an online idea deck and a 36-hour campus finale in Mumbai. Fintech and EdTech showed 100/100 submissions on 19 Dec; check current capacity by track.",
     "start_date": "2026-12-01",
     "end_date": "2027-01-24",
-    "deadline": "2026-12-21",
-    "deadline_label": "Register by 21 Dec 2026; PPT due 25 Dec",
+    "deadline": "2026-12-21T23:59:00+05:30",
+    "deadline_label": "Register by 21 Dec 2026, 11:59 PM IST; PPT due 25 Dec",
     "region": "Asia",
     "country": "India",
     "city": "Mumbai",
@@ -955,12 +955,13 @@
     ],
     "official_url": "https://quasar-vppcoe.vercel.app/",
     "source_urls": [
-      "https://quasar-vppcoe.vercel.app/"
+      "https://quasar-vppcoe.vercel.app/",
+      "https://api.unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406"
     ],
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-20",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-19",
+    "updated_at": "2026-12-20",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1269,7 +1270,7 @@
     "official_url": "https://sunnyhacks-jan-2027.devpost.com/",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-20",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1324,7 +1325,7 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-20",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-17",
@@ -1724,6 +1725,152 @@
         "Malaysia"
       ],
       "excluded_countries": []
+    }
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-20",
+    "featured": false,
+    "added_at": "2026-12-20",
+    "updated_at": "2026-12-20",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "hacknovax-simats-chennai-2027",
+    "name": "HackNovax’27",
+    "organizer": "Department of Industrial Mathematics, SIMATS Engineering",
+    "description": "Register on the event site, then submit a proposal deck by 30 Jan (time not published). Shortlisted teams build a fresh solution from a common problem statement at the 12–13 Feb Chennai finale. Cash prizes announced; amounts not confirmed.",
+    "start_date": "2026-12-14",
+    "end_date": "2027-02-13",
+    "deadline": "2027-01-24T23:59:00+05:30",
+    "deadline_label": "Register by 24 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Chennai",
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "AI",
+      "IoT"
+    ],
+    "eligibility": "College students across India, including computer applications; inter-college and cross-discipline teams allowed.",
+    "team_size": "1–3",
+    "prize": null,
+    "fee": "₹100 per participant for Round 1; ₹900 per finalist team",
+    "tracks": [
+      "AI and automation",
+      "Sustainability",
+      "IoT",
+      "Open innovation"
+    ],
+    "official_url": "https://hacknovax27.tech/",
+    "source_urls": [
+      "https://hacknovax27.tech/",
+      "https://api.unstop.com/hackathons/hacknovax27-hacknovax27-saveetha-school-of-engineering-1864049"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "College students across India; in-person final in Chennai."
+    }
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-20",
+    "featured": false,
+    "added_at": "2026-12-20",
+    "updated_at": "2026-12-20",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "innovart-hack-day-2027",
+    "name": "InnovArt 2027: Art and Technology Hack Day",
+    "organizer": "InnovArt",
+    "description": "Create an art-and-technology project and submit it on Devpost. Register separately to present by the same cutoff, then present online on 3 Jan to qualify for awards. Prior entries need significant, disclosed new work. 14 non-cash awards listed.",
+    "start_date": "2027-01-02",
+    "end_date": "2027-01-03",
+    "deadline": "2027-01-02T12:00:00-05:00",
+    "deadline_label": "Project and presentation signup due 2 Jan 2027, noon EST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Creative coding",
+      "Media",
+      "UI/UX"
+    ],
+    "eligibility": "International, any skill level; the organizer welcomes all ages, but the required Devpost submission lists ages 13+.",
+    "team_size": null,
+    "prize": null,
+    "fee": "Free",
+    "tracks": [
+      "Arts",
+      "Music",
+      "Design",
+      "Performance"
+    ],
+    "official_url": "https://innovart2027.devpost.com/",
+    "source_urls": [
+      "https://innovart2027.devpost.com/",
+      "https://innovart2027.devpost.com/rules",
+      "https://innovart-hack.com/"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer describes it as international; consult Devpost requirements before submitting."
+    }
+  },
+  {
+    "travel_sponsorship": null,
+    "last_verified": "2026-12-20",
+    "featured": false,
+    "added_at": "2026-12-20",
+    "updated_at": "2026-12-20",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "id": "hacksmart-2-gurugram-2027",
+    "name": "HackSmart 2.0",
+    "organizer": "Battery Smart × Geek Room",
+    "description": "Build for electric mobility, battery swapping or operations. Apply online for profile screening; selected teams attend the 20–21 Feb Gurugram build and demo. Use the live stage dashboard to confirm the idea deadline.",
+    "start_date": "2027-02-20",
+    "end_date": "2027-02-21",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Gurugram",
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "Automation"
+    ],
+    "eligibility": "Students, professionals and independent builders. Any separate hiring interview is subject to experience and selection.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 100000,
+      "currency": "INR",
+      "label": "₹1 lakh cash plus vouchers and separate non-cash awards"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Electric mobility",
+      "Battery swapping",
+      "Operations"
+    ],
+    "official_url": "https://www.geekroom.co.in/event/hacksmart-2",
+    "source_urls": [
+      "https://www.geekroom.co.in/event/hacksmart-2",
+      "https://api.unstop.com/hackathons/hacksmart-20-geek-room-1799091"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No explicit residency rule found; in-person build and demo in Gurugram."
     }
   }
 ]
