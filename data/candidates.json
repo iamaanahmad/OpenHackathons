@@ -1,5 +1,77 @@
 [
   {
+    "title": "hack-mas",
+    "discovery_url": "https://hack-mas.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Sea x OpenAI Regional Hackathon series commences in Malaysia - The Edge Malaysia",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBPTkQ2Mk9rN1Zqd2pwRmh0X2VYVFhRTmpxU0lkUGdJbGJkWWViZmVPcmhIdkN3YkF5SUpyWm51YVgzNFVKTGR0YndIOFFfUjIz",
+    "source": "Google News",
+    "query": "hackathon 日本",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Physical AI Hackathon by Hebbian Robotics & OpenAI - Superpower Daily",
+    "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGxrVWprQ1R0UnN4bmIyS184YU1uSXV1UlJmYS1oZkRwd0cyQUFIcE9LYjE2UVZjWGNYejZOYVZfOVR2TGc4amt5VkFJaEM2MUloUU5IMm5KTGJUNC1QU2c4bUgyVnczandfTXdfcXc2N3I1ZHlVN1U1NVB1V1BRRlhJZDVnUDROUzVvdjIzOXhkRkFELV96SVMxNVIzNHlZcXhjN3NwVmcxWDYzSFNmWUV5OXpjS3gyTEVDMQ",
+    "source": "Google News",
+    "query": "hackathon North America 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Off The Way",
+    "discovery_url": "https://off-the-way.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Minefesto 2K27",
+    "discovery_url": "https://minefesto2k27.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Hackathon Africa opens in Enugu, offers 20 youths pathway to global tech careers - The Sun Nigeria",
+    "discovery_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOSnF1ZWVhUUEyNXlJVWRWTHg4TWVDamlFa2w5RnBJR0pwZUZrTjNRcmstWGsyZklXTlNhZHBjQnZZRUVkckNQX2VRelNBNnhPZmZmV3hTNE41RmFJRzM0bnBMUlc4YXNLZy1XcFEzRnRwUG4wOUxHRnZ5Smt1UjhaUHBYdERzWTdBUDd0dkJ2aWdyNWkxeFVPWHR4UFFrejQ",
+    "source": "Google News",
+    "query": "hackathon Afrique",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Call For Applications: Rise Networks AI4Elections Hackathon 2026 (Up To ₦10 Million Prize Pool) - MSME Africa",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFB6TTdhNHdta01mWUF5enV1cUo4U0Q1OVlrUi1qY3RsTUthNzMwcTBDUEp4OHRWS19CX2hyRGZYbk9uYi1WOG5lSlJocTNjNjFEeUt6cHRiWmlUc1I2ZklzYXpMWE9zeC1pOGtvMk44ZnVkdnY2c21mQTU1LVNZMGlFRTJTT1dGVW45aEJnZExvRTduSEZydXYwaTI1Vzg2OU9weXRwZkFYTEU1bUlJZjIyc3RYOEstMmRwS0Z1eGZJQTUxYW8tclNB",
+    "source": "Google News",
+    "query": "hackathon Africa 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Call For Applications: NASA Space Apps Challenge 2026 (Free Global Hackathon) - MSME Africa",
+    "discovery_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPblJYYUZqRUhsZlpTNFJJYnp6TzNka05fUFJuVTZ5RzlMUko3MXdlQUZiMmRzeDRiUzRPMVNlVWpfSmJ2dkwyWF9wSTJIMWNXOElEa1pYUEVHZC1WMVkxSWdCNEJ5cWtoOWhaUEtFNkk3RVlWc25SeGZkOTc3UmpCbU44aGc2Wkl6b3RRMDh4MFEtLU53SkFsMFRkeVFkeFpsZEFxbUJoWQ",
+    "source": "Google News",
+    "query": "hackathon Africa 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
+    "title": "Build What Moves India: OpenAI Public UX Hackathon (2026) - explainx.ai",
+    "discovery_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRnNrWEN0WEJvRHpLOXRPNHlkZGdsQW1wMGdSdlJHMHlqWV92anRGa1NqZFJFbnh1T3lzYW9tUDZESWdfVUhrSkxjbUlXa3V5am9Uamdqbkppa2NzdUstNS1EbG1mYTFjcDRhZXNQZ2tpRllEZ2tzLXlXS3BwWUVzTG8zNlFDX2ZtNTFJZnRacHlHdUNSbEhN",
+    "source": "Google News",
+    "query": "X hackathon 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-20"
+  },
+  {
     "title": "Singapore-India Hackathon brings together 120 student innovators and opens pathways to careers and further study - us.acrofan.com",
     "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WRTBwa3A5NkhCbm42OTNnQzRtYlcwd21nZUdmZVRaMHVHQUlGbUNzelJSMENiTk5Ec29MOUZvTlh0ZlRNQXowZ1poSWJBb3FlajZNRWxBX2trUldG",
     "source": "Google News",
@@ -20,14 +92,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmhfYkhHb3FMaHEyR0otZlRTVDI5bURjWEFiU1FKbml3SEF0djQtbnYyOUhiMU9ZNU80SF9jaWhuWEsweC00WGVOSHB5akhGSFdWdW5BUlFSamx2QmdocTJ6bk16Z25ZdVQxSUlXMTU1THlxalhOU1VDUm10d1hsay1FRGQ4NWdTZ1EtU1A4UDVQVUJlTFltZk4yb1hEc21rQmlvRUdRR051WGVHSG91NHMzRzI",
     "source": "Google News",
     "query": "hackathon Afrique",
-    "status": "unverified",
-    "discovered_on": "2026-12-19"
-  },
-  {
-    "title": "Chain Forge",
-    "discovery_url": "https://chain-forge.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-19"
   },
@@ -60,14 +124,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZF9McHZZdnVlUmNIYmRvMzQzTHhFd1lYWFNzaFlwOEFhYWpxOWtzcmtHYzFhOFZVeHF0R3gzUnU5eGpJMG1rQ2FnaFpXcDR2RGgwSVhBSGJDcmZFTmpjQXdJdXhSUEtqMmp0VlpNNDFxMnhxT2w1QmJKbVhRYlJRWnRLd0ViTGtSclNVMUpxQkNaNjdzdkdhTTFCbFBWMzJ2ODZTa212by1Sa21kcUZhQ29n",
     "source": "Google News",
     "query": "hackathon Europe 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-18"
-  },
-  {
-    "title": "Astrathon",
-    "discovery_url": "https://astrathon.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-18"
   },
@@ -1774,14 +1830,6 @@
     "status": "unverified",
     "discovered_on": "2026-12-14",
     "source": "Google News"
-  },
-  {
-    "title": "Convergence-1.0",
-    "discovery_url": "https://convergence2027.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
   },
   {
     "title": "Call for Applications: AI Fiqh Hackathon in Islamic Finance 2026 (Malaysia) - fundsforNGOs - Grants and Resources for Sustainability",
