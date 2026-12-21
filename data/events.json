@@ -85,7 +85,7 @@
       "https://codegeist2026.devpost.com/",
       "https://codegeist2026.devpost.com/rules"
     ],
-    "last_verified": "2026-12-19",
+    "last_verified": "2026-12-21",
     "featured": true,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-17",
@@ -113,7 +113,7 @@
     "id": "cognizant-agentic-web-2027",
     "name": "Open Agentic Web Challenge",
     "organizer": "Cognizant",
-    "description": "Build open-source blocks for agents that work across the web.",
+    "description": "Build a public website that conforms to the organizer’s open agentic web specification, with a browser runtime, network JSON, screenshots, and a public demo video under two minutes. Existing projects must be significantly updated during the submission period.",
     "start_date": "2026-11-11",
     "end_date": "2027-01-11",
     "deadline": "2027-01-11T16:00:00Z",
@@ -141,19 +141,26 @@
     ],
     "official_url": "https://cognizant-agenticweb.devpost.com/",
     "source_urls": [
-      "https://cognizant-agenticweb.devpost.com/"
+      "https://cognizant-agenticweb.devpost.com/",
+      "https://cognizant-agenticweb.devpost.com/rules"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-21",
     "featured": false,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-21",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "open",
     "geographic_eligibility": {
-      "scope": "unknown",
+      "scope": "global",
       "allowed_countries": [],
-      "excluded_countries": [],
-      "notes": "Check official rules for geographic restrictions."
+      "excluded_countries": [
+        "Brazil",
+        "Russia",
+        "Cuba",
+        "Iran",
+        "North Korea"
+      ],
+      "notes": "Quebec and Crimea are also excluded; see rules for other legal or conflict-of-interest restrictions."
     },
     "adult_minimum": "majority"
   },
@@ -426,7 +433,7 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
     ],
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-21",
     "featured": false,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-16",
@@ -923,7 +930,7 @@
     "id": "quasar-5-mumbai-2027",
     "name": "QUASAR 5.0",
     "organizer": "VPPCOE & VA",
-    "description": "Free hackathon with an online idea deck and a 36-hour campus finale in Mumbai. Fintech and EdTech showed 100/100 submissions on 19 Dec; check current capacity by track.",
+    "description": "Free hackathon with an online idea deck and a 36-hour campus finale in Mumbai. Fintech and EdTech showed 100/100 submissions on 21 Dec; check current capacity by track.",
     "start_date": "2026-12-01",
     "end_date": "2027-01-24",
     "deadline": "2026-12-21T23:59:00+05:30",
@@ -958,10 +965,10 @@
       "https://quasar-vppcoe.vercel.app/",
       "https://api.unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406"
     ],
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-21",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-20",
+    "updated_at": "2026-12-21",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1871,6 +1878,109 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "No explicit residency rule found; in-person build and demo in Gurugram."
+    }
+  },
+  {
+    "last_verified": "2026-12-21",
+    "featured": false,
+    "added_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "id": "future-agi-hacks-2027",
+    "name": "Future AGI Hacks",
+    "organizer": "Geek Room × Future AGI",
+    "description": "Build and demo a working AI agent. Submit a public repository and 2–3 minute demo by 7 Jan, 11:59 PM IST. The event FAQ requires a Future AGI integration; the guide awards bonus points for showing tracing and evaluation.",
+    "start_date": "2026-12-20",
+    "end_date": "2027-01-16",
+    "deadline": "2026-12-31T23:59:00+05:30",
+    "deadline_label": "Register by 31 Dec 2026, 11:59 PM IST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Agents",
+      "Evaluation"
+    ],
+    "eligibility": "Students, developers, professionals and founders from any country; solo entries welcome.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 500,
+      "currency": "USD",
+      "label": "$500 / ₹50,000 advertised prize pool"
+    },
+    "tracks": [
+      "Business",
+      "Engineering",
+      "Hiring",
+      "Customer support",
+      "Research",
+      "Open innovation"
+    ],
+    "official_url": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+    "source_urls": [
+      "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
+      "https://spaces.geekroom.co.in/images/programs/future-agi-hacks/participant-guide.pdf"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer says entrants can apply from any country."
+    }
+  },
+  {
+    "last_verified": "2026-12-21",
+    "featured": false,
+    "added_at": "2026-12-21",
+    "updated_at": "2026-12-21",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "id": "defy-vit-chennai-2027",
+    "name": "DeFy’27",
+    "organizer": "The DAO Community and Business Innovation Community, VIT Chennai",
+    "description": "Register the full team on Unstop and complete individual check-in and online idea submission. Unstop displays a 6:29 PM IST registration cutoff on 24 Dec even though organizer copy lists 11:59 PM for registration and ideas. Use the earlier deadline. Shortlisted teams build their proposal at VIT Chennai on 9–10 Jan.",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-10",
+    "deadline": "2026-12-24T18:29:00+05:30",
+    "deadline_label": "Register by 24 Dec 2026, 6:29 PM IST (Unstop)",
+    "region": "Asia",
+    "country": "India",
+    "city": "Chennai",
+    "mode": "hybrid",
+    "technologies": [
+      "Web3",
+      "Blockchain"
+    ],
+    "eligibility": "Undergraduate and postgraduate students across disciplines; all four to six members must register and finalists must attend in person.",
+    "team_size": "4–6",
+    "prize": {
+      "amount": 2000000,
+      "currency": "INR",
+      "label": "₹20 lakh+ advertised, cash and sponsor credits combined"
+    },
+    "tracks": [
+      "DeFi",
+      "Public goods",
+      "Open innovation"
+    ],
+    "official_url": "https://defy.daocommunity.in/",
+    "source_urls": [
+      "https://defy.daocommunity.in/",
+      "https://api.unstop.com/hackathons/defy27-vellore-institute-of-technology-vit-chennai-1806122",
+      "https://defy-27.devpost.com/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Student teams from across India are invited; no explicit residency restriction verified. Final is at VIT Chennai."
     }
   }
 ]
