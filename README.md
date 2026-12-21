@@ -125,7 +125,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ## Closing soon
 
-[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Codegeist 2026](https://codegeist2026.devpost.com/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [DeFy’27](https://defy.daocommunity.in/), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5)
+[QUASAR 5.0](https://quasar-vppcoe.vercel.app/), [Codegeist 2026](https://codegeist2026.devpost.com/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [DeFy’27](https://defy.daocommunity.in/), [OpenVerse '26](https://api.unstop.com/hackathons/openverse-26-campus-code-1821473), [Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [BuildWithBold India 2026](https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178)
 
 ## High prize
 

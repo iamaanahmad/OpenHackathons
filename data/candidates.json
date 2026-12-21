@@ -1,5 +1,61 @@
 [
   {
+    "title": "Unstop Launches India's First Hackathon Built for Talent Acquisition Teams, Co-Powered by People Matters - PNN Digital",
+    "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNEJGZWxfQW5pTjM2MGhUNHFmdTY0S2tjMHZpU1JoQkRBRUliZzFMRS1NRzJyME1LSUl5b1Q5NUJoYXNOdERTd1RKUUh3N28wN3dWTS0zNzhSZWlhTlJFWW11VG1PdHhpRXI4V3EtZUlYTUxfam5XWXNHZi1LbWFjTGhBNkl1djNXRk1uMTMwMV9Edjc4U2laWUNQcWhHOGhrUnBhWUhmTzkyOERIT0RKcWhRYnA5LXNSb1FtYWZweGJoVGNoSlF0SnBjNEduNXhQ",
+    "source": "Google News",
+    "query": "Unstop hackathon 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-21"
+  },
+  {
+    "title": "The Cortex Hub Launches The MCP Hackathon - CIO Africa",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOa0VEN0FQYWt5RjNPNXRMaGg4aTkxZDJHRXBZOXpmQ3FOYjJYVUt6T0t2Z3lVYzZPZkNXUGs1Mml4R0dxQzZQVl9uZDN3MWVaRGhfbDVkTkhiUkpjQk1yRFZGLTg1MWZ0aGdsSldERF9FMU5hRDJOTEFMNWJxeEgxXy05LXpPS2U2S0E",
+    "source": "Google News",
+    "query": "hackathon Afrique",
+    "status": "unverified",
+    "discovered_on": "2026-12-21"
+  },
+  {
+    "title": "Saudi Arabia’s Microsoft Copilot Hackathon Sets January 2027 Dates, but Registration Is Unclear - Windows Forum",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNLWpLenh1MVpSRE5IemRvYUFvZmZGc3cxSzI3Mm54emxqSW0zQ2Iwb3JIYmVRVUthbU5UbHhJZWNRWHpoOUJPNFE0TWVtdVlES04xZEFuSmh0TFA5dFJpSXpCS093M0htdkdteTZYcDUtTFpVSXZRWGhvMVYwck9xWVktWnRiOTRJNW1vUjJINS1hZGZzbTh1NllRY1JsNVV6ZHVjbGpwSXFSeWJRZ284X0NXaE9ldE55NXkxcUd1OGlZUkl4Z1JLZGd0SQ",
+    "source": "Google News",
+    "query": "X hackathon 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-21"
+  },
+  {
+    "title": "LNMHacks 9.0",
+    "discovery_url": "https://lnmhacks.live/",
+    "source": "MLH",
+    "query": "https://www.mlh.com/seasons/2027/events",
+    "status": "unverified",
+    "discovered_on": "2026-12-21"
+  },
+  {
+    "title": "Cognizant Announces Nationwide Hackathon, Mandates 50% Women Participation - analyticsindiamag.com",
+    "discovery_url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPVVpJYUIwemc3YWZuenFsZEZuMHRZVktyV3JRcmkyWU95YTc2MHF1VXlOaFdwNHdndXpsTzhuWmRLa1hJQWZiZUk4ZEw5Sy11WmcxYVpNTnljaWpPVmRNOVhWWEhnUjMwNUh0SW01OGNaVjhHdEFmalBWOWR1NloxVHBJOUtaMk1iVS1Tb0Y0RWNMbmtzUFFjcEZYR3ZOa3lpWk1Fa0RPaFJPT1lIYkRj",
+    "source": "Google News",
+    "query": "hackathon North America 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-21"
+  },
+  {
+    "title": "Call for Applications: QNX Global Hackathon 2026 (Up to $50,000 in Prizes) - MSME Africa",
+    "discovery_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNck1YS2pROVZFMkpETTFQQ293Q2pTN2duN0RDMVZ2UU16VzdxX21EZUVqSUxTc193VlN6SnVqaDdDRUp2Y2NfRm9Xd1kzNHJ6NXd1WV83T3JRNWhIZDQtMVg2aHg1ZWxJaG9FZ1FEVXcyei1SQmlfV2pLZHBqVExhemxnQjlQSjRZdFgzRWZyYUtKTnRvaldISDR6aEtzV0NF",
+    "source": "Google News",
+    "query": "Devpost hackathon 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-21"
+  },
+  {
+    "title": "BrébeufHx 10.0",
+    "discovery_url": "https://brebeufhackathon.com/",
+    "source": "MLH",
+    "query": "https://www.mlh.com/seasons/2027/events",
+    "status": "unverified",
+    "discovered_on": "2026-12-21"
+  },
+  {
     "title": "hack-mas",
     "discovery_url": "https://hack-mas.devfolio.co/",
     "source": "Devfolio",
@@ -80,14 +136,6 @@
     "discovered_on": "2026-12-19"
   },
   {
-    "title": "PolyHacks 2027",
-    "discovery_url": "https://polyhacks.io/",
-    "source": "MLH",
-    "query": "https://www.mlh.com/seasons/2027/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-19"
-  },
-  {
     "title": "Meta and Deloitte Ireland Launch “Llama for Good” Hackathon to Empower NGOs with AI - Deloitte",
     "discovery_url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPUmhfYkhHb3FMaHEyR0otZlRTVDI5bURjWEFiU1FKbml3SEF0djQtbnYyOUhiMU9ZNU80SF9jaWhuWEsweC00WGVOSHB5akhGSFdWdW5BUlFSamx2QmdocTJ6bk16Z25ZdVQxSUlXMTU1THlxalhOU1VDUm10d1hsay1FRGQ4NWdTZ1EtU1A4UDVQVUJlTFltZk4yb1hEc21rQmlvRUdRR051WGVHSG91NHMzRzI",
     "source": "Google News",
@@ -140,14 +188,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNellwT1NFZnVmbzBHQWt5cGdOc1FPNVdHVU9EemdrLV9FSEk3RUExMWFDekNyZzZyVDlLUmZXWHVDamxzWTluNFdKRmZPeXZiTUJDUnppblN2VXI1OGJIQ0xKY1EwRUxQdDFSalIzM0RPR0RUNGI4RGhyVGlMX1ZhTVhJUWQtUjJRbERsTlJUMHVQd0tpOTZrMGhvcjNWY1B6ZWR2eTZWaGgxT05wNXVjaUV1MmpiZ0FVLXBBWWYwOA",
     "source": "Google News",
     "query": "X hackathon 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-17"
-  },
-  {
-    "title": "RoseHack",
-    "discovery_url": "https://rosehackucr.com/",
-    "source": "MLH",
-    "query": "https://www.mlh.com/seasons/2027/events",
     "status": "unverified",
     "discovered_on": "2026-12-17"
   },
@@ -1562,14 +1602,6 @@
   {
     "title": "TechNova",
     "discovery_url": "https://itstechnova.org/",
-    "source": "MLH",
-    "query": "https://www.mlh.com/seasons/2027/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "TAMUhack 2027",
-    "discovery_url": "https://th27.tamuhack.org/",
     "source": "MLH",
     "query": "https://www.mlh.com/seasons/2027/events",
     "status": "unverified",
