@@ -1,5 +1,53 @@
 [
   {
+    "title": "Submit Applications for Build Your Bharat Hackathon (India) - fundsforNGOs",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPVEdxMWp5d1BQQXdocVhUM1Z2YWFwUTVPTkc4ZEhHaWZ5elFGdkdwdzJwdzZFbVhpdF9YWjNKRllyOTNoMEgya1pQTy1DWlB6ZjVlV3dVTXc1ZGk5ZnFwQzBSNnpUcVE2WGpiVE1fOFNMNF9hbTBvd254Q2pRdXRLUDFSdDJNbmlZMlZiQUhWSG9sd1BTaGQ1eTJtbzNpSDlVN3fSAacBQVVfeXFMUGdwRm9DVWJOOU16UjhqT2JOdUZDMkwzQnhleGphWldyZE1YeFE0b1ptcnZzczl6MkxWaVotLWZPcThQMlY3ZXM1MHp0QWtpVnhqdUx4SnZsakRaaTlNdnNJNk9SblRHTmFsSDlna2dTVDZZcERQS3g3c21GYThqc0ltcmppSGN6aHZvUFBRbFcwdnAyajdVZXh4Nkt5cFlyMmltbFdKdkU",
+    "source": "Google News",
+    "query": "hackathon India",
+    "status": "unverified",
+    "discovered_on": "2026-12-22"
+  },
+  {
+    "title": "Saudi ministry opens January AI hackathon to private-sector staff - https://houseofsaud.com/",
+    "discovery_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQNGVwa2FYcXFPRVpIdEk4N25nTXYyemU3THlWSUV3UGduY1IwZkVlb2owR0phSmZweE1vZXNyNFlIY3BxY2RDRV92Z1BQaG5nSFgzcjVkZ2NXbDJ4TnhFZUZxWVphOVRSYlJfUkdZckhGb25PMy0xN3QtVGFvMFZUTDJRYk90QXRFdEVYaA",
+    "source": "Google News",
+    "query": "hackathon North America 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-22"
+  },
+  {
+    "title": "Makeathon 9.0",
+    "discovery_url": "https://makeathon-9.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-22"
+  },
+  {
+    "title": "Kaggle and Google DeepMind open Gemma 4 hackathon focused on AI skills and real-world impact - EdTech Innovation Hub",
+    "discovery_url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQM1FsUzNlX0lOR3NKQUF6ZlNWdzFGdmNZYjdySkdHWUNMRHNma083VlY1dk1hMUpoZF80UmVvQlRkb25MTGlhU19hemtVMU9GbVZKbHVJdDZYeGF5cGt3UnBUQm93eHFhVTJGLVRiMzFuenZsclh2RW1xckVmNG9wWHZqUldJclQ2NWlaOFdOWnJXTmtvdkl2VUN5Ynk4czlSQTBWQ0FxTG0zUkV6eGFhdndnZWpjeXBMOWVBS3BXNWxSTkY5ZEhscWdnSkdrZw",
+    "source": "Google News",
+    "query": "Kaggle competition 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-22"
+  },
+  {
+    "title": "DragonHacks",
+    "discovery_url": "https://dragonhacks.xyz/",
+    "source": "MLH",
+    "query": "https://www.mlh.com/seasons/2027/events",
+    "status": "unverified",
+    "discovered_on": "2026-12-22"
+  },
+  {
+    "title": "Convergence-1.0",
+    "discovery_url": "https://convergence2027.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-22"
+  },
+  {
     "title": "Unstop Launches India's First Hackathon Built for Talent Acquisition Teams, Co-Powered by People Matters - PNN Digital",
     "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPNEJGZWxfQW5pTjM2MGhUNHFmdTY0S2tjMHZpU1JoQkRBRUliZzFMRS1NRzJyME1LSUl5b1Q5NUJoYXNOdERTd1RKUUh3N28wN3dWTS0zNzhSZWlhTlJFWW11VG1PdHhpRXI4V3EtZUlYTUxfam5XWXNHZi1LbWFjTGhBNkl1djNXRk1uMTMwMV9Edjc4U2laWUNQcWhHOGhrUnBhWUhmTzkyOERIT0RKcWhRYnA5LXNSb1FtYWZweGJoVGNoSlF0SnBjNEduNXhQ",
     "source": "Google News",
@@ -818,14 +866,6 @@
   {
     "title": "Hacktonix '27",
     "discovery_url": "https://hacktonix-27.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Hackpulse : The heist",
-    "discovery_url": "https://hackpulse-the-heist.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
@@ -1658,14 +1698,6 @@
   {
     "title": "McHacks 14",
     "discovery_url": "https://mchacks.ca/",
-    "source": "MLH",
-    "query": "https://www.mlh.com/seasons/2027/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "Makeathon 9.0",
-    "discovery_url": "https://makeathon9.mlsctiet.com/",
     "source": "MLH",
     "query": "https://www.mlh.com/seasons/2027/events",
     "status": "unverified",
