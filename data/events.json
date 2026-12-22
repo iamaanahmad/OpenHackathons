@@ -85,7 +85,7 @@
       "https://codegeist2026.devpost.com/",
       "https://codegeist2026.devpost.com/rules"
     ],
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-22",
     "featured": true,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-17",
@@ -867,7 +867,7 @@
     "source_urls": [
       "https://luma.com/mistral-jqs5"
     ],
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-22",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-18",
@@ -930,7 +930,7 @@
     "id": "quasar-5-mumbai-2027",
     "name": "QUASAR 5.0",
     "organizer": "VPPCOE & VA",
-    "description": "Free hackathon with an online idea deck and a 36-hour campus finale in Mumbai. Fintech and EdTech showed 100/100 submissions on 21 Dec; check current capacity by track.",
+    "description": "Registration closed 21 Dec according to Unstop. Registered teams submit an idea deck by 25 Dec; shortlisted teams attend the 23–24 Jan Mumbai finale.",
     "start_date": "2026-12-01",
     "end_date": "2027-01-24",
     "deadline": "2026-12-21T23:59:00+05:30",
@@ -965,12 +965,12 @@
       "https://quasar-vppcoe.vercel.app/",
       "https://api.unstop.com/hackathons/quasar-50-36-hour-international-hackathon-vasantdada-patil-pratishthans-college-of-engineering-and-visual-art-1772406"
     ],
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-22",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-22",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "unknown",
       "notes": "The campus finale is in Mumbai; verify entrant residency with organizer.",
@@ -1138,7 +1138,7 @@
     "official_url": "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-22",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1301,8 +1301,8 @@
     "description": "Submit an idea deck online. Shortlisted teams build a fresh prototype in person at BIT Patna. The listing gives a 14 Jan reporting date and a 15–17 Jan event window; confirm the exact final schedule before booking travel.",
     "start_date": "2027-01-14",
     "end_date": "2027-01-17",
-    "deadline": "2026-12-23T23:59:00+05:30",
-    "deadline_label": "Register by 23 Dec 2026, 11:59 PM IST",
+    "deadline": "2026-12-25T23:59:00+05:30",
+    "deadline_label": "Register by 25 Dec 2026, 11:59 PM IST (extended)",
     "region": "Asia",
     "country": "India",
     "city": "Patna",
@@ -1332,10 +1332,10 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
     ],
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-22",
     "featured": false,
     "added_at": "2026-12-17",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-22",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1981,6 +1981,183 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Student teams from across India are invited; no explicit residency restriction verified. Final is at VIT Chennai."
+    }
+  },
+  {
+    "last_verified": "2026-12-22",
+    "featured": false,
+    "added_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "fee": null,
+    "prize": null,
+    "team_size": null,
+    "id": "sustainovate-ai-csir-neeri-2026",
+    "name": "Sustainovate AI 2026 (2nd edition)",
+    "organizer": "CSIR-NEERI / CEIDS",
+    "description": "Propose an AI-enabled environmental solution; an idea or system design is acceptable. The submission must contain under 20% AI-generated content. Shortlisted online demos on 10 Mar, winners 15 Mar and awards 8 Apr. The form requires availability in person at Nagpur if accepted; Certificate and optional mentorship advertised; cash and fees not stated.",
+    "start_date": "2026-12-21",
+    "end_date": "2027-04-08",
+    "deadline": "2027-01-31",
+    "deadline_label": "Proposal due 31 Jan 2027 (time not stated)",
+    "region": "Asia",
+    "country": "India",
+    "city": "Nagpur",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Environmental science"
+    ],
+    "eligibility": "Undergraduate, postgraduate and PhD students need a faculty mentor. Researchers, innovators, startups, industry and civil society also welcome.",
+    "tracks": [
+      "Air and climate",
+      "Water and sanitation",
+      "Circular economy",
+      "Biotechnology",
+      "Biodiversity"
+    ],
+    "official_url": "https://hargharnal.neeri.res.in/ctmd/events/sustainovate_ai",
+    "source_urls": [
+      "https://hargharnal.neeri.res.in/ctmd/events/sustainovate_ai",
+      "https://hargharnal.neeri.res.in/ctmd/events/sustainovate_ai/form"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "National Indian challenge; citizenship/residency rule not stated in the organizer materials. Accepted participants must be available in Nagpur."
+    }
+  },
+  {
+    "last_verified": "2026-12-22",
+    "featured": false,
+    "added_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "prize": null,
+    "team_size": "1–4",
+    "id": "hacksaigon-innovation-sprint-2027",
+    "name": "HackSaigon: Innovation Sprint 2027",
+    "organizer": "HackSaigon",
+    "description": "36-hour supply chain challenge; build during the event, enter one track, and submit public repo, test link and 2–3 minute demo by 21 Feb, 8 AM CST. Team form, roster confirmation, WorkAdventure check-in and live pitch also required. Cash award details pending.",
+    "start_date": "2027-02-19",
+    "end_date": "2027-02-21",
+    "deadline": "2027-02-01",
+    "deadline_label": "Register by 1 Feb 2027 (CST, time not stated)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "Optimization"
+    ],
+    "eligibility": "Undergraduates and recent graduates of any major aged 18+; international teams, subject to Devpost country restrictions and organizer admission.",
+    "adult_minimum": "18-plus",
+    "tracks": [
+      "Agriculture",
+      "Manufacturing",
+      "Logistics",
+      "Business strategy"
+    ],
+    "official_url": "https://hacksaigon.org/",
+    "source_urls": [
+      "https://hacksaigon.org/"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide according to the organizer, subject to Devpost country restrictions; verify eligibility before registering."
+    }
+  },
+  {
+    "last_verified": "2026-12-22",
+    "featured": false,
+    "added_at": "2026-12-22",
+    "updated_at": "2026-12-22",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": true,
+    "fee": "Participation covered by EU",
+    "prize": {
+      "amount": 12000,
+      "currency": "EUR",
+      "label": "Separate conditional EU development award up to €12,000; typical €10,000"
+    },
+    "team_size": "3+ (exceptionally 2)",
+    "id": "eap-civic-tech-moldova-2027",
+    "name": "EaP Civic Tech Hackathon 2027",
+    "organizer": "Eastern Partnership Civil Society Facility",
+    "description": "Propose a civic technology solution for EaP citizens, attend mandatory online incubation for team leaders on 11–26 Feb, then prototype in Chișinău on 12–14 Mar. Up to five teams may be invited to apply for a separate EU award; not an automatic cash prize.",
+    "start_date": "2027-02-11",
+    "end_date": "2027-03-14",
+    "deadline": "2027-01-25T23:00:00+01:00",
+    "deadline_label": "Apply by 25 Jan 2027, 11 PM CET",
+    "region": "Europe",
+    "country": "Moldova",
+    "city": "Chișinău",
+    "mode": "hybrid",
+    "technologies": [
+      "Civic technology"
+    ],
+    "eligibility": "Civic activist lead must be a citizen of Armenia, Azerbaijan, Belarus, Georgia, Moldova or Ukraine; technical members may also be EU nationals. All members over 18 with good English; past award-winning idea authors ineligible. At least one developer.",
+    "adult_minimum": "18-plus",
+    "tracks": [
+      "Information integrity",
+      "Civic engagement",
+      "Human rights",
+      "Transparency"
+    ],
+    "official_url": "https://ict.eapcivilsociety.eu/en",
+    "source_urls": [
+      "https://ict.eapcivilsociety.eu/en",
+      "https://eapcivilsociety.eu/download/23099/"
+    ],
+    "geographic_eligibility": {
+      "scope": "regional",
+      "allowed_countries": [
+        "Armenia",
+        "Azerbaijan",
+        "Belarus",
+        "Georgia",
+        "Moldova",
+        "Ukraine",
+        "Austria",
+        "Belgium",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Netherlands",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden"
+      ],
+      "excluded_countries": [],
+      "notes": "Eligibility is citizenship-based. EU nationals only as technical teammates; lead must be an EaP citizen. Travel and lodging covered for up to three members per selected team."
     }
   }
 ]
