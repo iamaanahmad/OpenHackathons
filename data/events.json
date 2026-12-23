@@ -85,12 +85,12 @@
       "https://codegeist2026.devpost.com/",
       "https://codegeist2026.devpost.com/rules"
     ],
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-23",
     "featured": true,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-23",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "global",
       "allowed_countries": [],
@@ -433,7 +433,7 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
     ],
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-23",
     "featured": false,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-16",
@@ -655,7 +655,7 @@
     "id": "cosmo-hacks-2026",
     "name": "Cosmo Hacks 2026",
     "organizer": "Cosmo Hacks",
-    "description": "A beginner-friendly online hackathon for projects that help students, schools or local communities. Build only during the official event window.",
+    "description": "Build for student or community life during the official event window. Discord and division/country registration questions required for prize eligibility; submit by 18 Jan, 4 PM CST.",
     "start_date": "2026-12-19",
     "end_date": "2027-01-18",
     "deadline": "2027-01-18T16:00:00-06:00",
@@ -670,9 +670,9 @@
     "eligibility": "Middle school, high school and college students aged 13+. All teammates must enter in the same division.",
     "team_size": "1–4",
     "prize": {
-      "amount": 705,
+      "amount": 1700,
       "currency": "USD",
-      "label": "$705 advertised cash pool, plus sponsor benefits"
+      "label": "$1,700 confirmed cash pool plus conditional sponsor benefits"
     },
     "travel_sponsorship": null,
     "fee": "Free",
@@ -684,10 +684,10 @@
       "https://cosmohacks.devpost.com/",
       "https://cosmohacks.devpost.com/rules"
     ],
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-23",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-23",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -913,7 +913,7 @@
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-23",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-15",
@@ -1934,7 +1934,7 @@
     }
   },
   {
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-23",
     "featured": false,
     "added_at": "2026-12-21",
     "updated_at": "2026-12-21",
@@ -2158,6 +2158,162 @@
       ],
       "excluded_countries": [],
       "notes": "Eligibility is citizenship-based. EU nationals only as technical teammates; lead must be an EaP citizen. Travel and lodging covered for up to three members per selected team."
+    }
+  },
+  {
+    "last_verified": "2026-12-23",
+    "featured": false,
+    "added_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "build-your-bharat-next-bharat-2027",
+    "name": "Build Your Bharat – campus launchpad",
+    "organizer": "Next Bharat Ventures",
+    "description": "Apply through the participating institute’s form with an idea deck and 3–5 minute video; shortlisted teams attend an 8-hour campus hackathon. Campus deadlines: BITS Hyderabad Jan 12, IIM Lucknow and TISS Mumbai Jan 16, AIIMS Delhi Jan 20, IIT Madras Jan 24, IIT Bombay Jan 31, IIT Gandhinagar Feb 17. ₹2 lakh cash + ₹3 lakh conditional milestone grant; up to ₹1 crore possible equity investment is separate. Organizer asks for 25+ community interviews.",
+    "start_date": "2027-01-23",
+    "end_date": "2027-02-27",
+    "deadline": "2027-02-17T23:59:00+05:30",
+    "deadline_label": "Final campus cutoff 17 Feb, 11:59 PM IST; earlier institute deadlines apply",
+    "region": "Asia",
+    "country": "India",
+    "city": null,
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "Impact entrepreneurship"
+    ],
+    "eligibility": "Students and committed startup founders including students/recent graduates up to five years after graduation. Partner institute eligibility applies; applicants outside listed campuses should confirm eligibility before applying.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 500000,
+      "currency": "INR",
+      "label": "₹2 lakh cash + ₹3 lakh milestone grant"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Agriculture",
+      "Migrant livelihoods",
+      "Rural healthcare"
+    ],
+    "official_url": "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486/amp",
+    "source_urls": [
+      "https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486/amp"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "India campus launchpad; listed partner institutes only or verify with organizer. Shortlisted teams attend campus in person."
+    }
+  },
+  {
+    "last_verified": "2026-12-23",
+    "featured": false,
+    "added_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "arbitrum-open-house-sao-paulo-2027",
+    "name": "Arbitrum Open House São Paulo – Online Buildathon",
+    "organizer": "Arbitrum Foundation × HackQuest",
+    "description": "Build or substantially extend a functional project deployed on an Arbitrum chain. Separate optional in-person Founder House; top three teams earn a place, travel funding not confirmed. Organizer advertises 100,000 USDG prizes and discretionary grants for the online phase; published terms differ on category amounts. Grant agreements required; most categories pay half after acceptance and half against milestones, with chain exclusivity and other conditions. Read terms before entering.",
+    "start_date": "2027-02-08",
+    "end_date": "2027-02-28",
+    "deadline": "2027-02-28T23:59:00-03:00",
+    "deadline_label": "Register and submit by 28 Feb 2027, 11:59 PM BRT",
+    "region": "Latin America",
+    "country": "Brazil",
+    "city": "São Paulo",
+    "mode": "online",
+    "technologies": [
+      "Web3",
+      "Solidity",
+      "Arbitrum",
+      "Stylus"
+    ],
+    "eligibility": "Individuals or teams aged 18+ from eligible jurisdictions worldwide. Sanctions, conflicts of interest, organizer approval and other legal restrictions apply.",
+    "team_size": "Solo or team; max not stated",
+    "prize": {
+      "amount": 100000,
+      "currency": "USDG",
+      "label": "100,000 USDG advertised prizes and conditional grants"
+    },
+    "fee": null,
+    "tracks": [
+      "DeFi",
+      "Gaming",
+      "Social",
+      "DePIN",
+      "Open innovation"
+    ],
+    "official_url": "https://openhouse.arbitrum.io/",
+    "source_urls": [
+      "https://openhouse.arbitrum.io/",
+      "https://www.hackquest.io/hackathons/Arbitrum-Open-House-Sao-Paulo-Online-Buildathon",
+      "https://openhouse.arbitrum.io/sao_paulo_version_open_house_buildathon_terms_and_conditions.pdf"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "South America focus, worldwide participation permitted subject to U.S., UK, EU and other applicable sanctions and legal restrictions. Online phase requires no travel."
+    },
+    "adult_minimum": "18-plus"
+  },
+  {
+    "last_verified": "2026-12-23",
+    "featured": false,
+    "added_at": "2026-12-23",
+    "updated_at": "2026-12-23",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "hackout-branchout-2027",
+    "name": "HackOut! 2027: Technology for Good",
+    "organizer": "BranchOut! Veritas Education Leaders",
+    "description": "Create a fresh project during January; planning and research before the event permitted. Every teammate must complete Devpost and BranchOut registration before hacking starts. Submit source/project files and a demo video up to 3 minutes by 31 Jan at 11:59 PM EST.",
+    "start_date": "2027-01-01",
+    "end_date": "2027-01-31",
+    "deadline": "2027-01-01T00:00:00-05:00",
+    "deadline_label": "Register by 1 Jan 2027, midnight EST (start of day)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Software",
+      "Quantum",
+      "Data"
+    ],
+    "eligibility": "High school students aged 13–18 in grades 9–12, including homeschooled students, enrolled through Jan 31. Consent from parent/guardian for minors; every member eligible.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 3000,
+      "currency": "USD",
+      "label": "$3,000 cash"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Finance",
+      "Biomedical",
+      "Sustainability",
+      "Lifestyle",
+      "Quantum"
+    ],
+    "official_url": "https://hackout-branchout.devpost.com/",
+    "source_urls": [
+      "https://hackout-branchout.devpost.com/",
+      "https://hackout-branchout.devpost.com/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide where lawful, except U.S.-sanctioned countries/regions and other local legal restrictions."
     }
   }
 ]
