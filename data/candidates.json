@@ -1,5 +1,45 @@
 [
   {
+    "title": "Hacktonix '27",
+    "discovery_url": "https://hacktonix-27.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-24"
+  },
+  {
+    "title": "HTC VIVERSE Announces \"VIVERSE Spark 2026\" Global University Hackathon with Cash Prizes - Lelezard",
+    "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbGltODU3Qkg4S3ZUekZRZWp3UnMySjFVUEJNQnNGalJ3ek5QSmFqNEN1QkxSRXdOdy1zS0JBenQ1WG1ScEs4V0NPdlpzM0ZITnZ1THlfWUF0RHYzbVJrZHpGd2piOV9WazdfYXdNVVpZZkNfNkhpOEtGZXZuSktpU2dGTUsyaXhVLVBpUnpPTk1LTU9xcXZsZ0ZzU0E2bW9pTWo2aWt6MFhUUExjZGxHLU1udHdydkstU01oSEsyckZOMkJYMmJacHdWRFc",
+    "source": "Google News",
+    "query": "LinkedIn hackathon 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-24"
+  },
+  {
+    "title": "Flat Hack",
+    "discovery_url": "https://flat-hack.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-24"
+  },
+  {
+    "title": "CODERAVE 2.0",
+    "discovery_url": "https://coderave-2.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-24"
+  },
+  {
+    "title": "Announcing the GAR-LCIA Hackathon - Global Arbitration Review",
+    "discovery_url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeFRscFJ0cWdZYlNFT2pZMzFlczRPWGtjakgzLU9GNHo2aVEwM1FZaFdtdkxGMktEVl9qNTZ4SFJXWkJYQlVSb3Jwc2VFTURrX2VIRW1jVjFLdlpQSHAtMjBfcDlsSXFGZmlLSTh5WjJNVHRiSGdWckZsSnQ3NmVTYVRadw",
+    "source": "Google News",
+    "query": "hackathon Asia 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-24"
+  },
+  {
     "title": "Unitary Foundation Launches Hackathon With Cash Bounties For Quantum Contributions - Quantum Zeitgeist",
     "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFAyTzd2WEo1Nl9XQVZtdVVZWi1wN3B1T0RSUG55ZW5nRDdWTXlic2hIU1FlSkg1T0VXMXdQN2cyOFlJdENMMDY5UHBZRVltTnNkNEdZSjlqQjFWLU9tcm91aWk1WGYzOHNMWFJoaU9RUUpOX1paUWE4bElHbw",
     "source": "Google News",
@@ -16,26 +56,10 @@
     "discovered_on": "2026-12-23"
   },
   {
-    "title": "Susegad Sprint 2027",
-    "discovery_url": "https://susegad-sprint-1.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-23"
-  },
-  {
     "title": "Liepāja Capital of Culture idea hackathon upcoming / Article - Latvian Public Service Media",
     "discovery_url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOLWFhRi11NF9BNlhSVGg3emg4RWJZclBJdEFjSkZYVldsVzBlSE9QNnZ5YUpheDNaMEFxSU90Yy1SNldPWGhneEItM3BZZjFqT214VzdCempvMnNrdjlGOGN6RVdCX2UxSmc0SU1fSUpoLVE2VTEtS0FNalZPYy1NU0ZuRGtrT1ZOTmZ4dXp5QWc3VFBaZXNQT2xuN1pqa2hWVDJLYXVsRWo1MW1BbS10YW54WQ",
     "source": "Google News",
     "query": "hackathon Europe 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-23"
-  },
-  {
-    "title": "EDUC-A-THON '27",
-    "discovery_url": "https://educathon.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-23"
   },
@@ -1876,14 +1900,6 @@
     "discovery_url": "https://ellehacks.com/",
     "source": "MLH",
     "query": "https://www.mlh.com/seasons/2027/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "ETHChiangmai & Longevity Hackathon 2026",
-    "discovery_url": "https://chiangmai.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-14"
   },
