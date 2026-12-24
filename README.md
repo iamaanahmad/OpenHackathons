@@ -2,7 +2,7 @@
 
 Find verified hackathons worldwide. Filter by region, mode, technology, prize, and deadline. Every listing links to its organizer.
 
-**47 current listings** · Catalog updated 2026-12-24 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
+**48 current listings** · Catalog updated 2026-12-24 · [Search the website](https://iamaanahmad.github.io/OpenHackathons/)
 
 Missing details stay unknown. Dates and eligibility can change; check the official page before entering.
 
@@ -55,6 +55,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 | Register by 1 Feb 2027 (CST, time not stated) | [HackSaigon: Innovation Sprint 2027](https://hacksaigon.org/) | Global / online | Not announced | [Organizer](https://hacksaigon.org/) |
 | Projects due 5 Feb 2027, 11:59 p.m. AoE | [Data for Good Work](https://globalhackathon.clickhouse.com/) | Global / online | Not announced | [Organizer](https://globalhackathon.clickhouse.com/) |
 | Proposal due 7 Feb 2027 (time not stated) | [K-Innovation Hackathon 2027](https://cit.pol.una.py/hackathon27/) | Latin America / hybrid | $5,000 equivalent in technology equipment; no cash | [Organizer](https://cit.pol.una.py/hackathon27/) |
+| Interest list open; registration cutoff TBA; demo due 14 Feb, 9 AM CET | [BarcelonaHackathon](https://www.barcelonahackathon.com/) | Europe / offline | €10,000+ advertised guaranteed prizes; cash breakdown unconfirmed | [Organizer](https://www.barcelonahackathon.com/) |
 | Final campus cutoff 17 Feb, 11:59 PM IST; earlier institute deadlines apply | [Build Your Bharat – campus launchpad](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486/amp) | Asia / hybrid | ₹2 lakh cash + ₹3 lakh milestone grant | [Organizer](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486/amp) |
 | Register and submit by 28 Feb 2027, 11:59 PM BRT | [Arbitrum Open House São Paulo – Online Buildathon](https://openhouse.arbitrum.io/) | Latin America / online | 100,000 USDG advertised prizes and conditional grants | [Organizer](https://openhouse.arbitrum.io/) |
 
@@ -66,7 +67,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### In person
 
-[Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [Innerve 11.0](https://innerve-11.devfolio.co/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
+[Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [Innerve 11.0](https://innerve-11.devfolio.co/), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c), [BarcelonaHackathon](https://www.barcelonahackathon.com/)
 
 ### Hybrid
 
@@ -82,7 +83,7 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 ### Europe
 
-[Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [EaP Civic Tech Hackathon 2027](https://ict.eapcivilsociety.eu/en)
+[Mistral Applied AI Hackathon](https://luma.com/mistral-jqs5), [500 x DDD B2B App Hackathon](https://luma.com/ne4kxwcd), [EaP Civic Tech Hackathon 2027](https://ict.eapcivilsociety.eu/en), [BarcelonaHackathon](https://www.barcelonahackathon.com/)
 
 ### Global
 
@@ -136,13 +137,17 @@ Missing details stay unknown. Dates and eligibility can change; check the offici
 
 [Agents That Remember: Cape Town Hackathon](https://luma.com/cape-town-hackathon-build-ai-agents-with-26c4787c)
 
+### Spain
+
+[BarcelonaHackathon](https://www.barcelonahackathon.com/)
+
 ### United States
 
 [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/)
 
 ## Recently added
 
-[DeFy’27](https://defy.daocommunity.in/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [Clone Hackathon](https://hax.baby/clone), [Future AGI Hacks](https://spaces.geekroom.co.in/hackathons/future-agi-hacks), [HackOut! 2027: Technology for Good](https://hackout-branchout.devpost.com/), [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com/), [India AI Fest 2027 – Corporate AI Hackathon](https://www.indiaaifest.com/ai-hackathon), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [CODERRR Hackathon 001](https://api.unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821), [Checkpoint 1: Games for Good](https://checkpoint-1.devpost.com/), [Graft Hacks](https://spaces.geekroom.co.in/hackathons/graft-hacks), [LOOP 2.0](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859), [HackSmart 2.0](https://www.geekroom.co.in/event/hacksmart-2), [SMARTHON Cup: Singapore Smart City AI Challenge](https://smarthon.cc/singapore-smarthon-cup-2027/), [Hackcelerate ’27](https://api.unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816), [Solana Latam Hackathon 2027](https://luma.com/0297qcl0?locale=es), [Hack Devengers 3.0](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389), [HackNovax’27](https://hacknovax27.tech/), [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/), [EaP Civic Tech Hackathon 2027](https://ict.eapcivilsociety.eu/en), [Sustainovate AI 2026 (2nd edition)](https://hargharnal.neeri.res.in/ctmd/events/sustainovate_ai), [HackSaigon: Innovation Sprint 2027](https://hacksaigon.org/), [K-Innovation Hackathon 2027](https://cit.pol.una.py/hackathon27/), [Build Your Bharat – campus launchpad](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486/amp), [Arbitrum Open House São Paulo – Online Buildathon](https://openhouse.arbitrum.io/)
+[DeFy’27](https://defy.daocommunity.in/), [Dev Conquest at TECHNIKA ’27](https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793), [Clone Hackathon](https://hax.baby/clone), [Future AGI Hacks](https://spaces.geekroom.co.in/hackathons/future-agi-hacks), [HackOut! 2027: Technology for Good](https://hackout-branchout.devpost.com/), [InnovArt 2027: Art and Technology Hack Day](https://innovart2027.devpost.com/), [India AI Fest 2027 – Corporate AI Hackathon](https://www.indiaaifest.com/ai-hackathon), [ACM CodeNite 2027](https://api.unstop.com/hackathons/acm-codenite-2027-madhav-institute-of-technology-and-science-mits-gwalior-1859645), [CODERRR Hackathon 001](https://api.unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821), [Checkpoint 1: Games for Good](https://checkpoint-1.devpost.com/), [Graft Hacks](https://spaces.geekroom.co.in/hackathons/graft-hacks), [LOOP 2.0](https://api.unstop.com/hackathons/loop-20-national-level-hackathon-bharati-vidyapeeth-college-of-engineering-bvcoe-navi-mumbai-1856859), [HackSmart 2.0](https://www.geekroom.co.in/event/hacksmart-2), [SMARTHON Cup: Singapore Smart City AI Challenge](https://smarthon.cc/singapore-smarthon-cup-2027/), [Hackcelerate ’27](https://api.unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816), [Solana Latam Hackathon 2027](https://luma.com/0297qcl0?locale=es), [Hack Devengers 3.0](https://api.unstop.com/hackathons/hack-devengers-30-devengers-1857389), [HackNovax’27](https://hacknovax27.tech/), [DeveloperWeek 2027 Hackathon](https://www.developerweek.com/hackathon/), [EaP Civic Tech Hackathon 2027](https://ict.eapcivilsociety.eu/en), [Sustainovate AI 2026 (2nd edition)](https://hargharnal.neeri.res.in/ctmd/events/sustainovate_ai), [HackSaigon: Innovation Sprint 2027](https://hacksaigon.org/), [K-Innovation Hackathon 2027](https://cit.pol.una.py/hackathon27/), [BarcelonaHackathon](https://www.barcelonahackathon.com/), [Build Your Bharat – campus launchpad](https://unstop.com/hackathons/build-your-bharat-hackathon-next-bharat-ventures-1853486/amp), [Arbitrum Open House São Paulo – Online Buildathon](https://openhouse.arbitrum.io/)
 
 ## Closing soon
 

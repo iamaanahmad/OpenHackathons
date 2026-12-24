@@ -2581,5 +2581,52 @@
       "excluded_countries": [],
       "notes": "Teams from across India welcome; residency rule not separately verified. Finale at SRM IST Ramapuram, Chennai."
     }
+  },
+  {
+    "id": "barcelona-hackathon-2027",
+    "name": "BarcelonaHackathon",
+    "organizer": "BarcelonaHackathon",
+    "description": "Free 48-hour build weekend in Barcelona. Themes are revealed at the Friday 18:00 CET kickoff; demo videos and projects are due Sunday at 09:00 CET, awards at 16:00, and the event concludes at 18:00. Interest list is open, but applicants must accept their place once arrangements are confirmed. Venue, full rules, registration cutoff, prize breakdown and travel support are not confirmed; avoid booking travel until admission and venue are confirmed.",
+    "start_date": "2027-02-12",
+    "end_date": "2027-02-14",
+    "deadline": "2027-02-14T09:00:00+01:00",
+    "deadline_label": "Interest list open; registration cutoff TBA; demo due 14 Feb, 9 AM CET",
+    "region": "Europe",
+    "country": "Spain",
+    "city": "Barcelona",
+    "mode": "offline",
+    "technologies": [
+      "Software",
+      "AI",
+      "Open innovation"
+    ],
+    "eligibility": "Developers, AI builders, students and first-timers welcome; age, residency and full eligibility rules not published.",
+    "team_size": "Solo or team; maximum not stated",
+    "prize": {
+      "amount": 10000,
+      "currency": "EUR",
+      "label": "€10,000+ advertised guaranteed prizes; cash breakdown unconfirmed"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://www.barcelonahackathon.com/",
+    "source_urls": [
+      "https://www.barcelonahackathon.com/",
+      "https://www.barcelonahackathon.com/#join",
+      "https://www.barcelonahackathon.com/es/"
+    ],
+    "last_verified": "2026-12-24",
+    "featured": false,
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "In-person in Barcelona; no published citizenship or residency criteria. Interest list is not a confirmed ticket."
+    }
   }
 ]
