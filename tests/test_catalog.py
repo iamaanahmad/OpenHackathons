@@ -59,6 +59,17 @@ class CatalogTests(unittest.TestCase):
                 hybrid['registration_status'] = 'closed'
                 self.assertEqual(render(events, datetime(2026, 12, 14, tzinfo=timezone.utc)), (0, 1))
 
+    def test_sponsor_card_survives_catalog_generation(self):
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            with patch('scripts.catalog.ROOT', root), patch('scripts.catalog.SITE', root / 'site'):
+                render([], datetime(2026, 12, 24, tzinfo=timezone.utc))
+                page = (root / 'site/index.html').read_text()
+                self.assertEqual(page.count('https://github.com/sponsors/iamaanahmad'), 1)
+                self.assertIn('aria-labelledby="sponsor-title"', page)
+                self.assertIn('Support OpenHackathons', page)
+                self.assertLess(page.index('class="sponsor-card'), page.index('id="explore"'))
+
     def test_metadata_validation(self):
         for field, value in [('verification_status', 'verified-by-bot'), ('registration_status', 'maybe'), ('geographic_eligibility', {})]:
             events = copy.deepcopy(self.events[:1])

@@ -41,6 +41,12 @@ p { line-height:1.6 }
 .hero-feature h2 a:hover { text-decoration:underline; text-underline-offset:3px }
 .feature-meta { color:var(--muted); font-size:13px }
 .feature-link { display:inline-block; color:var(--accent); font-size:13px; font-weight:720; margin-top:10px; text-decoration:none }
+.sponsor-card { display:grid; grid-template-columns:auto minmax(0,1fr) auto; align-items:center; gap:12px; margin-block-start:18px; padding:12px 14px; border:1px solid var(--line); border-radius:6px; background:var(--surface) }
+.sponsor-icon { display:grid; place-items:center; width:40px; height:40px; background:var(--accent-soft); border-radius:4px; color:var(--accent) }
+.sponsor-copy h2 { font-size:15px; font-weight:740; letter-spacing:-.02em; line-height:1.3 }
+.sponsor-copy p { color:var(--muted); font-size:13px; line-height:1.5; margin-top:3px }
+.sponsor-link { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:44px; padding:9px 12px; border:1px solid var(--accent); border-radius:4px; text-decoration:none; color:var(--accent); font-size:13px; font-weight:680; white-space:nowrap }
+.sponsor-link:hover { background:var(--accent-soft) }
 .explore { padding-block:29px 52px; scroll-margin-top:12px }
 .section-head { display:flex; justify-content:space-between; align-items:baseline; gap:10px; margin-bottom:12px }
 .section-head h2,.method h2 { font-size:clamp(23px,3vw,33px); line-height:1.1; font-weight:750; letter-spacing:-.045em }
@@ -107,6 +113,9 @@ footer { border-top:1px solid var(--line) }
   .hero-feature h2 { font-size:18px; margin:2px 0 }
   .feature-date { margin-top:3px }
   .feature-link { display:none }
+  .sponsor-card { grid-template-columns:auto minmax(0,1fr); margin-block-start:12px; gap:9px; padding:10px }
+  .sponsor-icon { width:34px; height:34px; align-self:start }
+  .sponsor-link { grid-column:2; justify-self:start; white-space:normal }
   .explore { padding-block:19px 34px }
   .filter-panel { padding:10px }
   .search { grid-column:1 / -1 }
