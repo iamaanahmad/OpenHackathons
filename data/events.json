@@ -433,7 +433,7 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
     ],
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-16",
@@ -498,11 +498,11 @@
     "id": "africoders-ai-build-2027",
     "name": "Africoders AI Build Challenge",
     "organizer": "Africoders Network",
-    "description": "Free online AI hackathon for adult builders across Nigeria. Request to join on Luma; host approval is required. Registration cutoff has not been announced.",
-    "start_date": "2027-01-15",
-    "end_date": "2027-01-17",
-    "deadline": "2027-01-17",
-    "deadline_label": "Project submissions scheduled 17 Jan 2027 (time TBA)",
+    "description": "Rescheduled to 18–20 Jan. Free virtual AI hackathon for adult builders across Nigeria; request to join on Luma, subject to host approval. Registration cutoff and exact submission time not announced.",
+    "start_date": "2027-01-18",
+    "end_date": "2027-01-20",
+    "deadline": "2027-01-20",
+    "deadline_label": "Project submissions scheduled 20 Jan 2027 (time TBA)",
     "region": "Africa",
     "country": "Nigeria",
     "city": null,
@@ -531,10 +531,10 @@
     "source_urls": [
       "https://africoders.com/challenges/december-ai-build-challenge-38"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -751,7 +751,7 @@
     "id": "callin-voice-ai-2027",
     "name": "Callin.io Hackathon: January Edition",
     "organizer": "Callin.io",
-    "description": "Build an AI phone agent, integration or developer tool on the Callin.io platform during a 48-hour online build.",
+    "description": "Build a reliable phone agent or developer tool using Callin.io during the 48-hour build; declare reused code and AI tooling. Use consented test numbers only and disclose the AI. Submit repo, up-to-3-minute video and one-page summary by Jan 10, 6 PM Rome time.",
     "start_date": "2027-01-08",
     "end_date": "2027-01-10",
     "deadline": "2027-01-07T23:59:00+01:00",
@@ -775,18 +775,20 @@
     "travel_sponsorship": null,
     "fee": "Free",
     "tracks": [
-      "Voice agents",
-      "Integrations",
-      "Developer tools"
+      "Testing and simulation",
+      "Natural conversation",
+      "Safe actions",
+      "Human handoff",
+      "Open track"
     ],
     "official_url": "https://callin.io/hackathon",
     "source_urls": [
       "https://callin.io/hackathon"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -801,7 +803,7 @@
     "id": "aicd-global-app-agent-2027",
     "name": "AICD Global Hackathon 2027: App + Agent",
     "organizer": "AI Community Days",
-    "description": "Apply with an idea for an app and an AI agent. Selected teams start building after kickoff and can advance from country or continental rounds to the global final.",
+    "description": "Apply with an app and AI-agent idea. Start building at Jan 16 kickoff; submit by Feb 7, 11:59 PM Paris time. Use only public or synthetic data; no real-world actions in demo. Country and continental winners advance toward Apr 24 global final. Trophy, certificates and recognition; no cash prize confirmed.",
     "start_date": "2027-01-16",
     "end_date": "2027-04-24",
     "deadline": "2027-01-05T23:59:00+01:00",
@@ -814,22 +816,24 @@
       "AI agents",
       "Apps"
     ],
-    "eligibility": "Teams apply with an idea; countries without a dedicated round have a continental open round.",
+    "eligibility": "Students and professionals, teams of 2–5; team represents the country where most members live (tie: team lead’s country). Judges, local leads and mentors cannot enter their round.",
     "team_size": "2–5",
     "prize": null,
     "travel_sponsorship": null,
-    "fee": null,
+    "fee": "Free",
     "tracks": [
       "App + Agent"
     ],
     "official_url": "https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027",
     "source_urls": [
-      "https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027"
+      "https://www.aicommunitydays.ai/cfp/aicd-global-hackathon-2027",
+      "https://aicommunitydays.ai/hackathon",
+      "https://aicommunitydays.ai/hackathon/rules"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -867,7 +871,7 @@
     "source_urls": [
       "https://luma.com/mistral-jqs5"
     ],
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-18",
@@ -982,11 +986,11 @@
     "id": "hack-on-line-2027",
     "name": "Hack On-Line 2027",
     "organizer": "Hack On-Line",
-    "description": "Free 24-hour online hackathon. Build during the event and submit a public deployment and a short screencast.",
+    "description": "Register and submit one-page team/stack PDF on Unstop. Its registration cutoff is 12:59 PM IST while the organizer lists 11:59 PM; use the earlier time. Code commits must start after Feb 27, 9 AM IST; submit a live deployment and 2-minute unedited video by Feb 28, 9 AM IST.",
     "start_date": "2027-02-27",
     "end_date": "2027-02-28",
-    "deadline": "2027-01-30T23:59:00+05:30",
-    "deadline_label": "Register by 30 Jan 2027, 11:59 p.m. IST",
+    "deadline": "2027-01-30T12:59:00+05:30",
+    "deadline_label": "Register by 30 Jan 2027, 12:59 PM IST (Unstop)",
     "region": "Global",
     "country": null,
     "city": null,
@@ -1003,16 +1007,23 @@
     },
     "travel_sponsorship": null,
     "fee": "Free",
-    "tracks": [],
+    "tracks": [
+      "Agriculture",
+      "Healthcare",
+      "Space",
+      "Crypto and privacy",
+      "Clean and green tech"
+    ],
     "official_url": "https://www.hackon-line.co.in/",
     "source_urls": [
       "https://www.hackon-line.co.in/",
-      "https://www.hackon-line.co.in/terms"
+      "https://www.hackon-line.co.in/terms",
+      "https://api.unstop.com/hackathons/hack-on-line-hack-on-line-1859718"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-24",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1332,7 +1343,7 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
     ],
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-22",
@@ -1376,7 +1387,7 @@
       "https://hax.baby/clone",
       "https://api.unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-17",
@@ -1934,7 +1945,7 @@
     }
   },
   {
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-24",
     "featured": false,
     "added_at": "2026-12-21",
     "updated_at": "2026-12-21",
@@ -2314,6 +2325,261 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Worldwide where lawful, except U.S.-sanctioned countries/regions and other local legal restrictions."
+    }
+  },
+  {
+    "last_verified": "2026-12-24",
+    "featured": false,
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": false,
+    "id": "india-ai-fest-corporate-hackathon-2027",
+    "name": "India AI Fest 2027 – Corporate AI Hackathon",
+    "organizer": "Internet and Mobile Association of India (IAMAI)",
+    "description": "Choose one of seven challenges listed on the event site and submit a 2–3 slide proposal; existing early products/prototypes may be refined. Unstop shows Jan 2 registration; organizer site lists Jan 20 application deadline and Jan 8 AMA. Use earlier cutoff. Prototype due Feb 10; finalists present at Bengaluru on Feb 17 at their own expense. Prizes not announced; pilots or adoption are possible, not guaranteed.",
+    "start_date": "2026-12-21",
+    "end_date": "2027-02-17",
+    "deadline": "2027-01-02T23:59:00+05:30",
+    "deadline_label": "Register by 2 Jan 2027, 11:59 PM IST (Unstop)",
+    "region": "Asia",
+    "country": "India",
+    "city": "Bengaluru",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "AI agents",
+      "LLM evaluation",
+      "Security"
+    ],
+    "eligibility": "AI startups, companies, students, independent developers, researchers and technology professionals. Residency rule not stated. Finalists must be available in person.",
+    "team_size": "1–2 shown on Unstop; final requirements pending",
+    "prize": null,
+    "fee": "Free registration; self-funded travel and development costs",
+    "tracks": [
+      "Deepfake detection",
+      "Indic moderation",
+      "Regional dubbing",
+      "Small-business AI",
+      "Supply-demand matching",
+      "Model security",
+      "Inference monitoring"
+    ],
+    "official_url": "https://www.indiaaifest.com/ai-hackathon",
+    "source_urls": [
+      "https://www.indiaaifest.com/ai-hackathon",
+      "https://api.unstop.com/hackathons/crp-india-ai-fest-2027-ai-hackathon-internet-and-mobile-association-of-india-1814354"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "National event, residency restriction not verified. Final showcase is in Bengaluru; travel, lodging and development costs not reimbursed."
+    }
+  },
+  {
+    "last_verified": "2026-12-24",
+    "featured": false,
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "coderrr-hackathon-001-2027",
+    "name": "CODERRR Hackathon 001",
+    "organizer": "CODERRR / Vishwakarma Institute of Information Technology (Pune)",
+    "description": "Capacity 150 participants; registrations subject to verification. Unstop structured deadline is Jan 6 at 12:00 AM IST, earlier than organizer text of 11:59 PM. Challenge released Jan 11; PPT due Jan 12, 11:59 PM IST. Shortlisted teams build Jan 14–17, submit Jan 18, 11:59 PM IST; top ten advance to final. Team-size fields conflict: use 2–4 per written rules.",
+    "start_date": "2027-01-07",
+    "end_date": "2027-01-20",
+    "deadline": "2027-01-06T00:00:00+05:30",
+    "deadline_label": "Register by 6 Jan 2027, midnight IST (start of day; Unstop)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "Open innovation"
+    ],
+    "eligibility": "Students and working professionals worldwide; capacity and registration verification apply.",
+    "team_size": "2–4 per written rules; confirm solo eligibility",
+    "prize": {
+      "amount": 30000,
+      "currency": "INR",
+      "label": "₹30,000 cash pool"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Organizer challenge (revealed Jan 11)"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/coderrr-hackathon-001-rs30000-cash-prize-pool-vishwakarma-institute-of-information-technology-viit-pune-mahar-1874821"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide participation per organizer's written rules."
+    }
+  },
+  {
+    "last_verified": "2026-12-24",
+    "featured": false,
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "k-innovation-paraguay-2027",
+    "name": "K-Innovation Hackathon 2027",
+    "organizer": "FP-UNA Centro de Innovación TIC / KOICA",
+    "description": "Submit an application ZIP with a proposal of up to six pages and evidence of a local community problem by Feb 7 (time not published). Selected teams develop an MVP with mentoring over about eight weeks, then demo in person at UNA San Lorenzo Apr 16–17 (tentative). Awards are technology equipment, not cash.",
+    "start_date": "2026-12-18",
+    "end_date": "2027-04-17",
+    "deadline": "2027-02-07",
+    "deadline_label": "Proposal due 7 Feb 2027 (time not stated)",
+    "region": "Latin America",
+    "country": "Paraguay",
+    "city": "San Lorenzo",
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "ICT"
+    ],
+    "eligibility": "Undergraduate students enrolled at public or private universities in Paraguay, any nationality. Cross-university teams allowed; postgraduates/alumni/staff may mentor but cannot compete.",
+    "team_size": "3–5; solo proposal allowed, team required within 7 days if selected",
+    "prize": {
+      "amount": 5000,
+      "currency": "USD",
+      "label": "$5,000 equivalent in technology equipment; no cash"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Education",
+      "Health",
+      "Transport",
+      "Environment",
+      "Agriculture",
+      "GovTech",
+      "Energy"
+    ],
+    "official_url": "https://cit.pol.una.py/hackathon27/",
+    "source_urls": [
+      "https://cit.pol.una.py/hackathon27/",
+      "https://cit.pol.una.py/bases-y-condiciones-k-innovation-hackathon-2027/"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "Paraguay"
+      ],
+      "excluded_countries": [],
+      "notes": "Eligibility tied to university enrollment in Paraguay, not nationality. Main event at UNA San Lorenzo."
+    }
+  },
+  {
+    "last_verified": "2026-12-24",
+    "featured": false,
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "solana-latam-hackathon-2027",
+    "name": "Solana Latam Hackathon 2027",
+    "organizer": "WayLearn / Solana Engineering Track",
+    "description": "Every participant registers separately on Luma with their own email. Build Jan 22–25, including demonstrable new work if extending an existing project. Working Solana Devnet integration, public GitHub repo, and demo video of up to 5 minutes required. Project deadline Jan 25 at 23:59 (organizer does not state time zone). Winners Jan 28.",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-25",
+    "deadline": "2027-01-21",
+    "deadline_label": "Register by 21 Jan 2027 (time zone and hour not stated)",
+    "region": "Latin America",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Solana",
+      "Web3",
+      "AI"
+    ],
+    "eligibility": "Developers, students and builders in Latin America; organizer does not specify exact residency, nationality or age restrictions.",
+    "team_size": "1–3",
+    "prize": {
+      "amount": 5000,
+      "currency": "USDC",
+      "label": "5,000 USDC prize pool"
+    },
+    "fee": null,
+    "tracks": [
+      "Open innovation",
+      "Payments and commerce",
+      "User/community apps",
+      "AI on Solana"
+    ],
+    "official_url": "https://luma.com/0297qcl0?locale=es",
+    "source_urls": [
+      "https://luma.com/0297qcl0?locale=es"
+    ],
+    "geographic_eligibility": {
+      "scope": "regional",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Latin America-focused participation; exact country list and eligibility outside the region not stated. Confirm with host."
+    }
+  },
+  {
+    "last_verified": "2026-12-24",
+    "featured": false,
+    "added_at": "2026-12-24",
+    "updated_at": "2026-12-24",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "hackcelerate-srm-chennai-2027",
+    "name": "Hackcelerate ’27",
+    "organizer": "DSC and Department of Cloud Computing & Big Data Analytics, SRM IST Ramapuram",
+    "description": "Submit one PPT using official template; demo/repo optional. Unstop's registration field and PPT round close Jan 20, 11:59 PM IST, earlier than the organizer text of Jan 24. Finalists build a working prototype on campus Jan 29–30; disclose reused code, no substantially prebuilt projects. Food and Wi-Fi provided.",
+    "start_date": "2026-12-19",
+    "end_date": "2027-01-30",
+    "deadline": "2027-01-20T23:59:00+05:30",
+    "deadline_label": "Register and submit PPT by 20 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Chennai",
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "Web3",
+      "IoT",
+      "AI"
+    ],
+    "eligibility": "Students, graduates, researchers, professionals and innovators across India; any academic discipline; finalists must attend in-person.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 100000,
+      "currency": "INR",
+      "label": "₹1 lakh advertised prize pool"
+    },
+    "fee": "₹200 per team",
+    "tracks": [
+      "Web3",
+      "Healthcare",
+      "Hardware and IoT",
+      "Environment",
+      "Fintech",
+      "Open innovation"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/hackcelerate-27-national-level-24-hour-innovation-hackathon-srm-university-ramapuram-chennai-1876816"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Teams from across India welcome; residency rule not separately verified. Finale at SRM IST Ramapuram, Chennai."
     }
   }
 ]
