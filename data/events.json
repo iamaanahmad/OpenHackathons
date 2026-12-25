@@ -2928,5 +2928,71 @@
     "updated_at": "2026-12-25",
     "verification_status": "verified",
     "registration_status": "open"
+  },
+  {
+    "id": "fly-hackmas-2026",
+    "name": "Fly.io Hack-mas 2026",
+    "organizer": "Fly.io",
+    "description": "Build one personal agent during December 26–January 1. It must run on a Fly Sprite and use at least one Sprites connector. Submit public code, a demo, and a short description. Also post a short demo on X, Bluesky, LinkedIn, or Reddit and tag @flydotio. Fly awards three cash prizes; Box advertises a separate partner prize.",
+    "start_date": "2026-12-26",
+    "end_date": "2027-01-01",
+    "deadline": "2027-01-01T23:59:00-08:00",
+    "deadline_label": "Submit before midnight PST on 1 Jan 2027",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI agents",
+      "Fly Sprites",
+      "Connectors"
+    ],
+    "eligibility": "Developers worldwide may enter once, except residents and submissions from the jurisdictions excluded in the official rules. A Fly.io account is required. The project must be built during Hack-mas.",
+    "team_size": "One entry per developer; team rules not stated",
+    "prize": {
+      "amount": 5000,
+      "currency": "USD",
+      "label": "$5,000 across three Fly cash prizes; separate partner prizes"
+    },
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "Personal agents"
+    ],
+    "official_url": "https://fly.io/hackmas/",
+    "source_urls": [
+      "https://fly.io/hackmas/"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [
+        "Cuba",
+        "Iran",
+        "North Korea",
+        "Syria",
+        "Russia",
+        "Belarus",
+        "Venezuela",
+        "Afghanistan",
+        "Iraq",
+        "Libya",
+        "Somalia",
+        "Sudan",
+        "South Sudan",
+        "Yemen",
+        "Central African Republic",
+        "Mali",
+        "Nicaragua",
+        "Myanmar"
+      ],
+      "notes": "See the official rules for excluded Ukrainian regions and possible additional compliance exclusions."
+    },
+    "last_verified": "2026-12-25",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "verification_status": "verified",
+    "registration_status": "unknown"
   }
 ]
