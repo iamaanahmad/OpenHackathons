@@ -433,12 +433,12 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/openverse-26-campus-code-1821473"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-25",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "country",
       "allowed_countries": [
@@ -701,7 +701,7 @@
     "id": "pico-space-program-2027",
     "name": "Build with AI: PICO Space Program",
     "organizer": "XR Bootcamp",
-    "description": "Build a spatial app, game or developer tool using AI and the PICO tools. Read the official rules for eligible representatives and prize recipients.",
+    "description": "Build or port a spatial app using Android/Kotlin SDK or Unity-compatible engine. Emulator sufficient for most prizes; public GitHub repo required only for headset categories. Submit APK and demo video. Existing versus new projects qualify for different awards; selected eligible finalists may receive travel support, not general participant funding.",
     "start_date": "2026-11-18",
     "end_date": "2027-02-01",
     "deadline": "2027-02-01T12:00:00-08:00",
@@ -715,15 +715,15 @@
       "XR",
       "Spatial computing"
     ],
-    "eligibility": "Individual entrants and team representatives must be 18+, of local age of majority, and resident in a listed jurisdiction. Teams can include other members, but they cannot receive prizes.",
+    "eligibility": "Individual entrants and team representatives must be 18+, local age of majority and resident in listed jurisdictions. Outside-country team contributors cannot receive prizes or finale travel.",
     "team_size": "Individuals, teams or eligible organizations; cap not verified",
     "prize": {
-      "amount": 51000,
+      "amount": 66000,
       "currency": "USD",
-      "label": "$51,000 total prize value"
+      "label": "$66,000 cash plus separate conditional program perks"
     },
     "travel_sponsorship": null,
-    "fee": null,
+    "fee": "Free entry",
     "tracks": [
       "Spatial design",
       "Spatial development"
@@ -733,17 +733,17 @@
       "https://pico-space-program.devpost.com/",
       "https://pico-space-program.devpost.com/rules"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-25",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
       "scope": "regional",
-      "notes": "Eligible individual entrants and team representatives: US, Canada except Québec, EU/EEA, UK, Switzerland, Türkiye and additional listed jurisdictions. Do not assume worldwide prize eligibility.",
       "allowed_countries": [],
-      "excluded_countries": []
+      "excluded_countries": [],
+      "notes": "US, Canada except Québec, EU/EEA, UK, Switzerland, Türkiye and other jurisdictions in official rules. India residents may contribute only under an eligible team representative; no prizes or finale travel."
     },
     "adult_minimum": "18-plus"
   },
@@ -871,12 +871,12 @@
     "source_urls": [
       "https://luma.com/mistral-jqs5"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-25",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "unknown",
       "notes": "In-person attendance in Paris required; no entrant residency rule verified.",
@@ -1037,7 +1037,7 @@
     "id": "yai-singapore-university-2027",
     "name": "YAI Singapore: University Division",
     "organizer": "Youth and Children Education Society (YCESS)",
-    "description": "Build online from any eligible location. Finalists outside Singapore can present remotely; the local final is in Singapore.",
+    "description": "Build during the season and submit by 9 Jan with at least five dated process-log entries, a clear test method and known limits. Overseas finalists can present remotely; Demo Weekend 30–31 Jan. University division prize value S$18,500, not guaranteed cash.",
     "start_date": "2026-10-19",
     "end_date": "2027-01-31",
     "deadline": "2027-01-02T23:59:00+08:00",
@@ -1051,19 +1051,28 @@
     ],
     "eligibility": "Born 2002–2008; eligible full-time students and specified school-leaver, starting-student or national-service exceptions. University graduates and postgraduate students are excluded.",
     "team_size": "1–4",
-    "prize": null,
+    "prize": {
+      "amount": 18500,
+      "currency": "SGD",
+      "label": "S$18,500 division prize value; sponsor determines form"
+    },
     "travel_sponsorship": null,
     "fee": "S$68 per student; fee waivers available",
-    "tracks": [],
+    "tracks": [
+      "AI art",
+      "AI robotics and smart devices",
+      "AI for good",
+      "AI agents"
+    ],
     "official_url": "https://yai.sg/university/",
     "source_urls": [
       "https://yai.sg/university/",
       "https://yai.sg/rules/"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-25",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1149,7 +1158,7 @@
     "official_url": "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1312,8 +1321,8 @@
     "description": "Submit an idea deck online. Shortlisted teams build a fresh prototype in person at BIT Patna. The listing gives a 14 Jan reporting date and a 15–17 Jan event window; confirm the exact final schedule before booking travel.",
     "start_date": "2027-01-14",
     "end_date": "2027-01-17",
-    "deadline": "2026-12-25T23:59:00+05:30",
-    "deadline_label": "Register by 25 Dec 2026, 11:59 PM IST (extended)",
+    "deadline": "2026-12-26T23:59:00+05:30",
+    "deadline_label": "Register by 26 Dec 2026, 11:59 PM IST (extended)",
     "region": "Asia",
     "country": "India",
     "city": "Patna",
@@ -1343,10 +1352,10 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-17",
-    "updated_at": "2026-12-22",
+    "updated_at": "2026-12-25",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1483,7 +1492,7 @@
     "source_urls": [
       "https://spaces.geekroom.co.in/hackathons/graft-hacks"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-17",
@@ -1498,7 +1507,7 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-18",
     "updated_at": "2026-12-18",
@@ -1945,22 +1954,22 @@
     }
   },
   {
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-25",
     "featured": false,
     "added_at": "2026-12-21",
-    "updated_at": "2026-12-21",
+    "updated_at": "2026-12-25",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "travel_sponsorship": null,
     "fee": "Free",
     "id": "defy-vit-chennai-2027",
     "name": "DeFy’27",
     "organizer": "The DAO Community and Business Innovation Community, VIT Chennai",
-    "description": "Register the full team on Unstop and complete individual check-in and online idea submission. Unstop displays a 6:29 PM IST registration cutoff on 24 Dec even though organizer copy lists 11:59 PM for registration and ideas. Use the earlier deadline. Shortlisted teams build their proposal at VIT Chennai on 9–10 Jan.",
+    "description": "Registration closed on Unstop; its structured registration deadline moved to 25 Dec at 11 AM IST, while written Round 1 guidance still gave 24 Dec, 11:59 PM. Shortlisted teams build their proposal on 9–10 Jan at VIT Chennai.",
     "start_date": "2027-01-09",
     "end_date": "2027-01-10",
-    "deadline": "2026-12-24T18:29:00+05:30",
-    "deadline_label": "Register by 24 Dec 2026, 6:29 PM IST (Unstop)",
+    "deadline": "2026-12-25T11:00:00+05:30",
+    "deadline_label": "Registration closed 25 Dec 2026, 11 AM IST (Unstop)",
     "region": "Asia",
     "country": "India",
     "city": "Chennai",
@@ -2628,5 +2637,296 @@
       "excluded_countries": [],
       "notes": "In-person in Barcelona; no published citizenship or residency criteria. Interest list is not a confirmed ticket."
     }
+  },
+  {
+    "id": "bombay-hacks-2027",
+    "name": "Bombay Hacks",
+    "organizer": "Geek Room × ICIT India",
+    "description": "Register solo or in a team, complete the 23 Jan online round, then build and demo at BLA Business Park, Goregaon East, Mumbai on 4 Feb from 9 AM IST. Problem statements and submission details TBA. Meals and Wi-Fi provided; prize amount is unconfirmed because the prize block and FAQ conflict.",
+    "start_date": "2027-01-23",
+    "end_date": "2027-02-04",
+    "deadline": "2027-01-10T23:59:00+05:30",
+    "deadline_label": "Register by 10 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Mumbai",
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "Open innovation"
+    ],
+    "eligibility": "Students and working professionals, including developers, designers, product builders and founders.",
+    "team_size": "1–4",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://spaces.geekroom.co.in/hackathons/bombay-hacks",
+    "source_urls": [
+      "https://spaces.geekroom.co.in/hackathons/bombay-hacks"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Applicants need not live in Mumbai; residency rule unspecified. Final requires Mumbai attendance."
+    },
+    "last_verified": "2026-12-25",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "verification_status": "verified",
+    "registration_status": "open"
+  },
+  {
+    "id": "techacks-5-rajpura-2027",
+    "name": "TecHacks 5.0",
+    "organizer": "TecHacks",
+    "description": "24-hour in-person MLH member hackathon at Chitkara University, Punjab. Problem statements unlock at kickoff; food and rest provided, travel not covered. The Devfolio schedule closes 31 Dec at 11:59 PM IST, earlier than the 10 Jan date in organizer text; use the earlier date until confirmed.",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-16",
+    "deadline": "2026-12-31T23:59:00+05:30",
+    "deadline_label": "Register by 31 Dec 2026, 11:59 PM IST (schedule)",
+    "region": "Asia",
+    "country": "India",
+    "city": "Rajpura",
+    "mode": "offline",
+    "technologies": [
+      "AI agents",
+      "IoT",
+      "Cybersecurity",
+      "Software"
+    ],
+    "eligibility": "Students and working professionals aged 18+; valid ID required.",
+    "team_size": "2–4; solo applicants can find a team",
+    "prize": {
+      "amount": 600000,
+      "currency": "INR",
+      "label": "₹6 lakh advertised prize value; cash breakdown not stated"
+    },
+    "travel_sponsorship": false,
+    "fee": "Free",
+    "tracks": [
+      "GovTech",
+      "Robotics and IoT",
+      "AI agents",
+      "Healthcare",
+      "Agriculture and sustainability",
+      "Cybersecurity",
+      "Open innovation"
+    ],
+    "official_url": "https://techacks05.devfolio.co/overview",
+    "source_urls": [
+      "https://techacks05.devfolio.co/overview",
+      "https://techacks05.devfolio.co/schedule",
+      "https://techacks05.devfolio.co/prizes"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer welcomes anyone aged 18+; no explicit residency rule, must attend in Rajpura."
+    },
+    "adult_minimum": "18-plus",
+    "last_verified": "2026-12-25",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "verification_status": "verified",
+    "registration_status": "open"
+  },
+  {
+    "id": "hackground-india-2-2027",
+    "name": "HackGround India 2.0",
+    "organizer": "TechHybr",
+    "description": "Submit an idea PDF by the first-round cutoff; top 100 advance to online presentation on 25–31 Jan, top 30–40 teams attend the 13 Feb Delhi NCR finale. Prior codebases prohibited; build during competition. The organizer lists Jan 15 and Unstop specifies 3 PM IST.",
+    "start_date": "2026-12-03",
+    "end_date": "2027-02-13",
+    "deadline": "2027-01-15T15:00:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 3 PM IST (Unstop)",
+    "region": "Asia",
+    "country": "India",
+    "city": "Delhi NCR",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "IoT",
+      "Web3",
+      "Cybersecurity"
+    ],
+    "eligibility": "UG and PG students across India; inter-college and inter-specialization teams allowed.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 50000,
+      "currency": "INR",
+      "label": "₹50,000 cash across top three teams"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "AI and IoT",
+      "Greentech",
+      "Cybersecurity and digital trust",
+      "Web3 and blockchain",
+      "Open innovation"
+    ],
+    "official_url": "https://techhybr.com/hackathon.html",
+    "source_urls": [
+      "https://techhybr.com/hackathon.html",
+      "https://api.unstop.com/hackathons/hackground-india-20-techhybr-1839990"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "Students across India; final venue Delhi NCR, exact site not confirmed."
+    },
+    "last_verified": "2026-12-25",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "verification_status": "verified",
+    "registration_status": "open"
+  },
+  {
+    "id": "cloudfest-hackathon-2027",
+    "name": "CloudFest Hackathon 2027",
+    "organizer": "CloudFest",
+    "description": "Apply as an individual experienced contributor for a three-day open-source build at Europa-Park in Rust, Germany. Accepted attendees receive two hotel nights (12–14 Mar), meals and a CloudFest Global pass; transport and post-hackathon lodging are self-funded. No team cash prizes; sponsored awards fund charity. Teams form on site and admission is competitive.",
+    "start_date": "2027-03-12",
+    "end_date": "2027-03-14",
+    "deadline": "2027-01-10",
+    "deadline_label": "Apply by 10 Jan 2027 (time not stated)",
+    "region": "Europe",
+    "country": "Germany",
+    "city": "Rust",
+    "mode": "offline",
+    "technologies": [
+      "Open source",
+      "Cloud",
+      "AI"
+    ],
+    "eligibility": "Individual contributors with demonstrable experience in technical or nontechnical disciplines, collaborative shipping and AI tool fluency. Applicant selection and confirmation required.",
+    "team_size": "Apply individually; teams form on site",
+    "prize": null,
+    "travel_sponsorship": false,
+    "fee": "Free for accepted attendees; two nights and meals included",
+    "tracks": [
+      "Open-source software",
+      "Cloud infrastructure",
+      "Web technologies"
+    ],
+    "official_url": "https://hackathon.cloudfest.com/attendee-info-registration/",
+    "source_urls": [
+      "https://hackathon.cloudfest.com/attendee-info-registration/",
+      "https://hackathon.cloudfest.com/faq-hackathon/"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Application welcomes experienced contributors from across open source; no explicit residency criteria verified. Travel to Germany at own expense."
+    },
+    "last_verified": "2026-12-25",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "verification_status": "verified",
+    "registration_status": "open"
+  },
+  {
+    "id": "machine-age-ai-2027",
+    "name": "MACHINE AGE: 90-Day Global AI Challenge",
+    "organizer": "Paramam",
+    "description": "Build a working AI project Jan 1–Mar 31; register and form a team during the first 15 days (hard registration cutoff not stated). Existing projects can be extended with substantial new work. Submit a working demo, 2–5 minute video, code repository, technical documentation and team roles. Three winning teams.",
+    "start_date": "2027-01-01",
+    "end_date": "2027-03-31",
+    "deadline": "2027-03-31T17:00:00-04:00",
+    "deadline_label": "Submit by 31 Mar 2027, 5 PM EDT; join during opening phase",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Multi-agent systems",
+      "AI infrastructure"
+    ],
+    "eligibility": "Organizer text welcomes all backgrounds, but Devpost eligibility restricts to students above local age of majority and excludes companies/professional organizations. Use the stricter platform conditions pending clarification.",
+    "team_size": "1–5",
+    "prize": {
+      "amount": 10000,
+      "currency": "USD",
+      "label": "$10,000 advertised cash"
+    },
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "Open AI innovation"
+    ],
+    "official_url": "https://machineage.devpost.com/",
+    "source_urls": [
+      "https://machineage.devpost.com/",
+      "https://machineage.devpost.com/rules",
+      "https://machineage.devpost.com/details/dates"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide subject to Devpost standard exceptions and local law; check platform eligibility."
+    },
+    "adult_minimum": "majority",
+    "last_verified": "2026-12-25",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "verification_status": "verified",
+    "registration_status": "open"
+  },
+  {
+    "id": "ai-hackathon-greece-2027",
+    "name": "AI Hackathon Greece 2027",
+    "organizer": "ACE incubator and accelerator",
+    "description": "Apply solo to be matched with a team or apply as an existing startup/developer team. Selected participants confirm their place and spend three days building an AI solution in Athens. Current sponsor challenges, team cap, prize details and fee not established; organizer has an open track.",
+    "start_date": "2027-03-19",
+    "end_date": "2027-03-21",
+    "deadline": "2027-02-07",
+    "deadline_label": "Apply by 7 Feb 2027 (time not stated)",
+    "region": "Europe",
+    "country": "Greece",
+    "city": "Athens",
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "Software"
+    ],
+    "eligibility": "Individual AI builders and startup/developer teams; specific age and country restrictions not published on the event homepage.",
+    "team_size": "Solo application or team; maximum not stated",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "AI sponsor challenges",
+      "Open innovation"
+    ],
+    "official_url": "https://hackathongreece.ai/",
+    "source_urls": [
+      "https://hackathongreece.ai/"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer welcomes AI enthusiasts from around the world, but formal residency rules and travel support are unconfirmed."
+    },
+    "last_verified": "2026-12-25",
+    "featured": false,
+    "added_at": "2026-12-25",
+    "updated_at": "2026-12-25",
+    "verification_status": "verified",
+    "registration_status": "open"
   }
 ]
