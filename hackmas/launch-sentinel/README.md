@@ -16,6 +16,7 @@ Launch Sentinel is a read-only Fly fleet agent built for [Fly Hack-mas 2026](htt
 3. Check the result history. Both modes keep their latest result after a reload.
 
 The live account currently has no apps, so its result cannot prove detection against a real failing Machine. The synthetic fleet demonstrates that rule behavior. Incomplete app or Machine inventories now produce a review finding instead of an all-clear result.
+If a later live read fails, the latest saved result shows an inventory failure instead of leaving an older result as the current check. The public result does not include connector paths or app names.
 
 ## Run locally
 

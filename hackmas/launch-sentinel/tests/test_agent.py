@@ -83,16 +83,27 @@ class AgentTests(unittest.TestCase):
         self.assertNotIn(private_name, str(failure.exception))
 
     def test_public_error_hides_connector_request_path(self):
-        handler = object.__new__(agent.Handler)
-        handler.path = '/api/live/check'
-        private_url = 'http://sprite.internal/v1/apps/private-account-name/machines'
-        with patch.object(agent, 'run_check', side_effect=urllib.error.URLError(private_url)):
-            with patch.object(handler, 'send_json') as send:
-                handler.do_POST()
-        status, body = send.call_args.args
-        self.assertEqual(status, 503)
-        self.assertNotIn('private-account-name', str(body))
-        self.assertNotIn('sprite.internal', str(body))
+        old_db = agent.DB
+        try:
+            with tempfile.TemporaryDirectory() as folder:
+                agent.DB = pathlib.Path(folder) / 'checks.sqlite3'
+                agent.record(agent.assess([], {}, 'live'))
+                handler = object.__new__(agent.Handler)
+                handler.path = '/api/live/check'
+                private_url = 'http://sprite.internal/v1/apps/private-account-name/machines'
+                with patch.object(agent, 'run_check', side_effect=urllib.error.URLError(private_url)):
+                    with patch.object(handler, 'send_json') as send:
+                        handler.do_POST()
+                status, body = send.call_args.args
+                self.assertEqual(status, 503)
+                self.assertNotIn('private-account-name', str(body))
+                self.assertNotIn('sprite.internal', str(body))
+                latest = agent.recent('live', 1)[0]
+                self.assertEqual(latest['status'], 'attention')
+                self.assertEqual(latest['findings'][0]['kind'], 'inventory_unavailable')
+                self.assertNotIn('private-account-name', str(latest))
+        finally:
+            agent.DB = old_db
 
 
 if __name__ == '__main__':

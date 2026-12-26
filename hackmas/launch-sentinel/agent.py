@@ -182,6 +182,20 @@ def record(result: dict, error: str | None = None) -> dict:
     return result
 
 
+def record_inventory_failure() -> dict:
+    """Make a failed live read visible without exposing connector details."""
+    return record({
+        "at": now(), "source": "live", "apps": 0, "machines": 0,
+        "findings": [{
+            "severity": "review", "kind": "inventory_unavailable", "app": "Fleet",
+            "title": "Inventory check failed",
+            "detail": "The latest live check could not read the Fly inventory.",
+            "next": "Check connector access, then run the live check again.",
+        }],
+        "status": "attention",
+    }, error="inventory_unavailable")
+
+
 def run_check(source: str) -> dict:
     if source not in {"live", "demo"}:
         raise ValueError("Unknown source")
@@ -256,9 +270,14 @@ class Handler(BaseHTTPRequestHandler):
         source = "live" if path.startswith("/api/live") else "demo"
         try:
             result = run_check(source)
-        except (urllib.error.URLError, ValueError, RuntimeError):
+        except (urllib.error.URLError, ValueError):
             # URL errors can include the requested path, including a private app name.
+            if source == "live":
+                record_inventory_failure()
             self.send_json(503, {"error": "The check could not read the inventory. Try again shortly."})
+            return
+        except RuntimeError:
+            self.send_json(503, {"error": "A check is already running. Try again shortly."})
             return
         self.send_json(200, result)
 
@@ -271,8 +290,11 @@ def background_checks() -> None:
         try:
             if not recent("live") or (datetime.now(timezone.utc) - datetime.fromisoformat(recent("live", 1)[0]["at"])).total_seconds() >= INTERVAL:
                 run_check("live")
-        except (urllib.error.URLError, ValueError, RuntimeError) as exc:
-            sys.stderr.write(f"{now()} check failed: {exc}\n")
+        except (urllib.error.URLError, ValueError):
+            record_inventory_failure()
+            sys.stderr.write(f"{now()} live inventory check failed\n")
+        except RuntimeError:
+            pass
         time.sleep(INTERVAL)
 
 
