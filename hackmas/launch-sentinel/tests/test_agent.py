@@ -24,9 +24,9 @@ class AgentTests(unittest.TestCase):
         self.assertNotIn('secret-worker', str(result))
         self.assertEqual(result['findings'][0]['app'], 'App 1')
 
-    def test_empty_live_account_is_clear(self):
+    def test_empty_live_account_does_not_claim_all_clear(self):
         result = agent.assess([], {}, 'live')
-        self.assertEqual(result['status'], 'clear')
+        self.assertEqual(result['status'], 'no_inventory')
         self.assertEqual(result['findings'], [])
 
     def test_live_app_with_no_machines_needs_attention(self):

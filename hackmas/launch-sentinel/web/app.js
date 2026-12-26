@@ -23,7 +23,7 @@ function clearFindings(message) {
 function render(data) {
   if (!data) { text('apps', '—'); text('machines', '—'); text('findings-count', '—'); text('status', 'READY'); text('checked-at', 'Awaiting first check'); clearFindings('Run a check to see a prioritized report.'); return; }
   text('apps', data.apps); text('machines', data.machines); text('findings-count', data.findings.length);
-  text('status', data.status === 'clear' ? 'ALL CLEAR' : 'ATTENTION');
+  text('status', data.status === 'no_inventory' ? 'NO APPS' : data.status === 'clear' ? 'ALL CLEAR' : 'ATTENTION');
   text('checked-at', `Checked ${new Date(data.at).toLocaleString()}`);
   if (!data.findings.length) { clearFindings(data.apps ? 'No flagged machines in this check.' : 'No apps found in this Fly organization.'); return; }
   $('findings').replaceChildren(...data.findings.map(item => {

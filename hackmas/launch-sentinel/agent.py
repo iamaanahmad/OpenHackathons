@@ -158,7 +158,8 @@ def assess(apps: list[dict], machines: dict[str, list[dict]], source: str) -> di
     findings.sort(key=lambda f: (order[f["severity"]], f["app"], f["kind"]))
     return {
         "at": now(), "source": source, "apps": len(apps), "machines": count,
-        "findings": findings, "status": "attention" if findings else "clear",
+        "findings": findings,
+        "status": "attention" if findings else ("no_inventory" if source == "live" and not apps else "clear"),
     }
 
 

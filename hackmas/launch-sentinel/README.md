@@ -7,6 +7,7 @@ Launch Sentinel is a read-only Fly fleet agent built for [Fly Hack-mas 2026](htt
 - Public demo: https://http--helm-hackmas-2026--default--amaan-ahmad-831.sprites.app/
 - Select **Demo**, then **Run check** to assess a synthetic two-app fleet.
 - Select **Live**, then **Run check** to check this account through its connector. The account currently has zero apps. Live app and Machine names are not exposed on the public page.
+- When the live account has no apps, the report says **No apps**. It does not call an empty inventory all clear.
 
 ## Run locally
 
