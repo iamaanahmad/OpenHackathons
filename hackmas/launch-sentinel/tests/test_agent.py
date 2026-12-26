@@ -2,6 +2,7 @@ import importlib.util
 import pathlib
 import tempfile
 import unittest
+import urllib.error
 from unittest.mock import patch
 
 root = pathlib.Path(__file__).resolve().parents[1]
@@ -80,6 +81,18 @@ class AgentTests(unittest.TestCase):
             with self.assertRaises(ValueError) as failure:
                 agent.live_inventory()
         self.assertNotIn(private_name, str(failure.exception))
+
+    def test_public_error_hides_connector_request_path(self):
+        handler = object.__new__(agent.Handler)
+        handler.path = '/api/live/check'
+        private_url = 'http://sprite.internal/v1/apps/private-account-name/machines'
+        with patch.object(agent, 'run_check', side_effect=urllib.error.URLError(private_url)):
+            with patch.object(handler, 'send_json') as send:
+                handler.do_POST()
+        status, body = send.call_args.args
+        self.assertEqual(status, 503)
+        self.assertNotIn('private-account-name', str(body))
+        self.assertNotIn('sprite.internal', str(body))
 
 
 if __name__ == '__main__':

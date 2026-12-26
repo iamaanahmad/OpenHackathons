@@ -256,8 +256,9 @@ class Handler(BaseHTTPRequestHandler):
         source = "live" if path.startswith("/api/live") else "demo"
         try:
             result = run_check(source)
-        except (urllib.error.URLError, ValueError, RuntimeError) as exc:
-            self.send_json(503, {"error": str(exc)[:180]})
+        except (urllib.error.URLError, ValueError, RuntimeError):
+            # URL errors can include the requested path, including a private app name.
+            self.send_json(503, {"error": "The check could not read the inventory. Try again shortly."})
             return
         self.send_json(200, result)
 
