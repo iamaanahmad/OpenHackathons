@@ -82,7 +82,7 @@ def live_inventory() -> tuple[list[dict], dict[str, list[dict]]]:
         safe_name = urllib.parse.quote(name, safe="")
         data = gateway_get(f"/v1/apps/{safe_name}/machines")
         if not isinstance(data, list):
-            raise ValueError(f"Unexpected machines response for {name}")
+            raise ValueError("Unexpected machines response from connector")
         machines[name] = data
     return apps, machines
 

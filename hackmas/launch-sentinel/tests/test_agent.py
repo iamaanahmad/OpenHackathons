@@ -2,6 +2,7 @@ import importlib.util
 import pathlib
 import tempfile
 import unittest
+from unittest.mock import patch
 
 root = pathlib.Path(__file__).resolve().parents[1]
 spec = importlib.util.spec_from_file_location('sentinel', root / 'agent.py')
@@ -70,6 +71,15 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result['status'], 'attention')
         self.assertEqual(result['findings'][0]['kind'], 'app_inventory_unavailable')
         self.assertNotIn('private-account', str(result))
+
+    def test_malformed_connector_response_does_not_expose_app_name(self):
+        private_name = 'private-account-name'
+        with patch.object(agent, 'gateway_get', side_effect=[
+            {'apps': [{'name': private_name}]}, {'unexpected': 'response'}
+        ]):
+            with self.assertRaises(ValueError) as failure:
+                agent.live_inventory()
+        self.assertNotIn(private_name, str(failure.exception))
 
 
 if __name__ == '__main__':
