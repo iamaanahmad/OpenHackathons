@@ -82,6 +82,21 @@ class AgentTests(unittest.TestCase):
                 agent.live_inventory()
         self.assertNotIn(private_name, str(failure.exception))
 
+    def test_unusable_app_record_fails_instead_of_skipping_it(self):
+        for app in ({'machine_count': 1}, None):
+            with self.subTest(app=app):
+                with patch.object(agent, 'gateway_get', return_value={'apps': [app]}):
+                    with self.assertRaises(ValueError):
+                        agent.live_inventory()
+
+    def test_unusable_machine_record_fails_instead_of_claiming_clear(self):
+        with patch.object(agent, 'gateway_get', side_effect=[
+            {'apps': [{'name': 'private-account'}]}, [None]
+        ]):
+            with self.assertRaises(ValueError) as failure:
+                agent.live_inventory()
+        self.assertNotIn('private-account', str(failure.exception))
+
     def test_public_error_hides_connector_request_path(self):
         old_db = agent.DB
         try:

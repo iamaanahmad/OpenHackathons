@@ -76,12 +76,14 @@ def live_inventory() -> tuple[list[dict], dict[str, list[dict]]]:
     apps = result["apps"]
     machines = {}
     for app in apps[:50]:
+        if not isinstance(app, dict):
+            raise ValueError("Unexpected app record from connector")
         name = app.get("name")
         if not isinstance(name, str) or not name:
-            continue
+            raise ValueError("App record has no usable name")
         safe_name = urllib.parse.quote(name, safe="")
         data = gateway_get(f"/v1/apps/{safe_name}/machines")
-        if not isinstance(data, list):
+        if not isinstance(data, list) or any(not isinstance(machine, dict) for machine in data):
             raise ValueError("Unexpected machines response from connector")
         machines[name] = data
     return apps, machines
