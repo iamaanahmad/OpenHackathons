@@ -1,5 +1,6 @@
 import importlib.util
 import pathlib
+import tempfile
 import unittest
 
 root = pathlib.Path(__file__).resolve().parents[1]
@@ -28,6 +29,16 @@ class AgentTests(unittest.TestCase):
         result = agent.assess([], {}, 'live')
         self.assertEqual(result['status'], 'no_inventory')
         self.assertEqual(result['findings'], [])
+
+    def test_saved_empty_live_check_keeps_no_inventory_status(self):
+        old_db = agent.DB
+        try:
+            with tempfile.TemporaryDirectory() as folder:
+                agent.DB = pathlib.Path(folder) / 'checks.sqlite3'
+                agent.record(agent.assess([], {}, 'live'))
+                self.assertEqual(agent.recent('live', 1)[0]['status'], 'no_inventory')
+        finally:
+            agent.DB = old_db
 
     def test_live_app_with_no_machines_needs_attention(self):
         apps = [{'name': 'private-account', 'machine_count': 0}]

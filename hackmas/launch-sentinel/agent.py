@@ -192,8 +192,17 @@ def recent(source: str, limit: int = 12) -> list[dict]:
             "SELECT id,at,apps,machines,findings,error FROM checks WHERE source=? ORDER BY id DESC LIMIT ?",
             (source, limit),
         ).fetchall()
-    return [{"check_id": r[0], "at": r[1], "apps": r[2], "machines": r[3],
-             "findings": json.loads(r[4]), "error": r[5], "source": source} for r in rows]
+    results = []
+    for row in rows:
+        findings = json.loads(row[4])
+        results.append({
+            "check_id": row[0], "at": row[1], "apps": row[2], "machines": row[3],
+            "findings": findings, "error": row[5], "source": source,
+            "status": "attention" if findings or row[5] else (
+                "no_inventory" if source == "live" and row[2] == 0 else "clear"
+            ),
+        })
+    return results
 
 
 class Handler(BaseHTTPRequestHandler):
