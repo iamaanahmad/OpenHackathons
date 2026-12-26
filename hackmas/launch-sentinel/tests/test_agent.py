@@ -29,12 +29,21 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result['status'], 'clear')
         self.assertEqual(result['findings'], [])
 
+    def test_live_app_with_no_machines_needs_attention(self):
+        apps = [{'name': 'private-account', 'machine_count': 0}]
+        result = agent.assess(apps, {'private-account': []}, 'live')
+        self.assertEqual(result['status'], 'attention')
+        self.assertEqual([x['kind'] for x in result['findings']], ['no_running_machine'])
+        self.assertNotIn('private-account', str(result))
+
     def test_large_live_fleet_cannot_be_reported_clear(self):
         apps = [{'name': f'app-{i}'} for i in range(51)]
         result = agent.assess(apps, {}, 'live')
         self.assertEqual(result['status'], 'attention')
+        self.assertEqual(result['apps'], 51)
         self.assertEqual(result['findings'][0]['kind'], 'inventory_incomplete')
         self.assertEqual(result['findings'][0]['detail'], 'Checked Machines for the first 50 of 51 apps.')
+        self.assertEqual(len(result['findings']), 1)
 
     def test_missing_machine_inventory_cannot_be_reported_clear(self):
         apps = [{'name': 'private-account', 'machine_count': 2}]

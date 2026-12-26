@@ -108,7 +108,7 @@ def assess(apps: list[dict], machines: dict[str, list[dict]], source: str) -> di
             "detail": f"Checked Machines for the first 50 of {len(apps)} apps.",
             "next": "Split the fleet into smaller checks before treating this report as clear.",
         })
-    for index, app in enumerate(apps, 1):
+    for index, app in enumerate(apps[:50], 1):
         name = app.get("name", "unknown")
         display_name = name if source == "demo" else f"App {index}"
         fleet = machines.get(name, [])
@@ -122,6 +122,12 @@ def assess(apps: list[dict], machines: dict[str, list[dict]], source: str) -> di
                 "next": "Check connector access and retry before treating this app as clear.",
             })
         if not fleet:
+            if name in machines and not (isinstance(advertised, int) and advertised > 0):
+                findings.append({
+                    "severity": "urgent", "kind": "no_running_machine", "app": display_name,
+                    "title": "No running machine", "detail": "This app has no Machines in the checked inventory.",
+                    "next": "Check whether the app should be running before starting a Machine.",
+                })
             continue
         active = sum(m.get("state") == "started" for m in fleet)
         if active == 0:
