@@ -917,7 +917,7 @@
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-15",
@@ -1158,7 +1158,7 @@
     "official_url": "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1254,7 +1254,7 @@
     "official_url": "https://www.fundexglobal.vc/hackathon/register",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1352,7 +1352,7 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
     ],
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-25",
@@ -1396,7 +1396,7 @@
       "https://hax.baby/clone",
       "https://api.unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-17",
@@ -1805,7 +1805,7 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-20",
     "updated_at": "2026-12-20",
@@ -1901,7 +1901,7 @@
     }
   },
   {
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-21",
     "updated_at": "2026-12-23",
@@ -2051,7 +2051,7 @@
     }
   },
   {
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-22",
     "updated_at": "2026-12-22",
@@ -2284,7 +2284,7 @@
     "adult_minimum": "18-plus"
   },
   {
-    "last_verified": "2026-12-23",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-23",
     "updated_at": "2026-12-23",
@@ -2933,7 +2933,7 @@
     "id": "fly-hackmas-2026",
     "name": "Fly.io Hack-mas 2026",
     "organizer": "Fly.io",
-    "description": "Build one personal agent during December 26–January 1. It must run on a Fly Sprite and use at least one Sprites connector. Submit public code, a demo, and a short description. Also post a short demo on X, Bluesky, LinkedIn, or Reddit and tag @flydotio. Fly awards three cash prizes; Box advertises a separate partner prize.",
+    "description": "Build one personal agent during December 26–January 1. It must run on a Fly Sprite and use at least one Sprites connector. Submit public code, a demo, and a short description. Also share a short demo on X, Bluesky, LinkedIn, or Reddit and tag @flydotio. Fly awards three cash prizes; Box advertises a separate $1,500 partner award and other partners offer non-cash rewards.",
     "start_date": "2026-12-26",
     "end_date": "2027-01-01",
     "deadline": "2027-01-01T23:59:00-08:00",
@@ -2955,7 +2955,7 @@
       "label": "$5,000 across three Fly cash prizes; separate partner prizes"
     },
     "travel_sponsorship": null,
-    "fee": null,
+    "fee": "Free-plan compute provided; bring your own AI model subscription",
     "tracks": [
       "Personal agents"
     ],
@@ -2988,11 +2988,271 @@
       ],
       "notes": "See the official rules for excluded Ukrainian regions and possible additional compliance exclusions."
     },
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-26",
     "featured": false,
     "added_at": "2026-12-25",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-26",
     "verification_status": "verified",
     "registration_status": "unknown"
+  },
+  {
+    "last_verified": "2026-12-26",
+    "featured": false,
+    "added_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "hacksprint-3-coimbatore-2027",
+    "name": "HackSprint 3.0",
+    "organizer": "KAHE Department of CSE and Metaverse Students Association",
+    "description": "Submit a project idea PPT online before the cutoff. Shortlist announcement Jan 4; selected teams build a fresh solution in 36 hours at KAHE, Eachanari, on Feb 5–6. Disclose pre-existing components. Finalist fee includes meals; optional lodging is available for Feb 4 and 6 only.",
+    "start_date": "2027-02-05",
+    "end_date": "2027-02-06",
+    "deadline": "2026-12-28T23:59:00+05:30",
+    "deadline_label": "Register and submit idea by 28 Dec 2026, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Coimbatore",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Software",
+      "Web3"
+    ],
+    "eligibility": "Undergraduate or postgraduate students of colleges in India, any year or discipline. College ID required.",
+    "team_size": "2–5",
+    "prize": {
+      "amount": 100000,
+      "currency": "INR",
+      "label": "₹1 lakh advertised prizes and rewards; cash split TBA"
+    },
+    "fee": "Free application; ₹500/person if shortlisted; optional ₹350/person/night lodging",
+    "tracks": [
+      "AgroTech",
+      "EduTech",
+      "MedTech",
+      "Wildlife and conservation",
+      "Open innovation"
+    ],
+    "official_url": "https://hacksprint-3.devfolio.co/overview",
+    "source_urls": [
+      "https://www.hacksprint.tech/faq",
+      "https://www.hacksprint.tech/guidelines",
+      "https://hacksprint-3.devfolio.co/schedule",
+      "https://hacksprint-3.devfolio.co/overview"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "College enrollment in India required; shortlisted teams must attend Coimbatore in person."
+    }
+  },
+  {
+    "last_verified": "2026-12-26",
+    "featured": false,
+    "added_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "syntax-hacks-2026",
+    "name": "Syntax Hacks 2026",
+    "organizer": "Syntax Hacks Team",
+    "description": "Build a new software project during the competition using any technology. Submit a working live link, a public source repository with setup instructions and project description; optional three-minute demo. Disclose external code/assets and AI use. Cash prizes are not confirmed. 21 non-cash awards are listed, with grand-prize details pending.",
+    "start_date": "2026-12-14",
+    "end_date": "2027-01-17",
+    "deadline": "2027-01-17T17:00:00-05:00",
+    "deadline_label": "Submit by 17 Jan 2027, 5 PM EST",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "AI",
+      "Web",
+      "Mobile"
+    ],
+    "eligibility": "High school and college students aged 13+, not companies or professional organizations. Subject to standard Devpost geographic restrictions.",
+    "team_size": "1–4",
+    "prize": null,
+    "fee": "Free",
+    "tracks": [
+      "Open innovation",
+      "Agent-powered applications"
+    ],
+    "official_url": "https://syntax-hacks-2026.devpost.com/",
+    "source_urls": [
+      "https://syntax-hacks-2026.devpost.com/",
+      "https://syntax-hacks-2026.devpost.com/rules",
+      "https://syntax-hacks-2026.devpost.com/details/dates"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide, except standard Devpost exclusions."
+    }
+  },
+  {
+    "last_verified": "2026-12-26",
+    "featured": false,
+    "added_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "texus-hackverse-srm-2027",
+    "name": "Texus 2027: Hackverse ’27",
+    "organizer": "SRM IST Ramapuram Department of Computer Science and Engineering",
+    "description": "National student hackathon focused on developing working prototypes in person. The organizer describes a 24-hour event Jan 31–Feb 1; the platform schedule lists a shorter time window, so confirm timings and exact venue before travel.",
+    "start_date": "2027-01-31",
+    "end_date": "2027-02-01",
+    "deadline": "2027-01-25T00:00:00+05:30",
+    "deadline_label": "Register by 25 Jan 2027, midnight IST (start of day)",
+    "region": "Asia",
+    "country": "India",
+    "city": "Chennai",
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "Web3",
+      "IoT",
+      "Cybersecurity"
+    ],
+    "eligibility": "Currently enrolled undergraduate or postgraduate students at recognized colleges/universities across India, subject to final eligibility rules.",
+    "team_size": "2–4",
+    "prize": null,
+    "fee": "Free registration",
+    "tracks": [
+      "AI/ML",
+      "Web3 and FinTech",
+      "Health",
+      "Education",
+      "Cybersecurity",
+      "Sustainability",
+      "Smart cities",
+      "Open innovation"
+    ],
+    "official_url": "https://texus27.devfolio.co/overview",
+    "source_urls": [
+      "https://texus27.devfolio.co/overview",
+      "https://texus27.devfolio.co/schedule"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "Organizer targets colleges and universities across India. Exact Chennai venue TBA."
+    }
+  },
+  {
+    "last_verified": "2026-12-26",
+    "featured": false,
+    "added_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "moss-inference-bengaluru-2027",
+    "name": "Moss Inference Hackathon — Bengaluru",
+    "organizer": "Moss / HiDevs",
+    "description": "Apply and submit PRD and architecture on HiDevs, then build and deploy an agent on Moss Inference. Show measured time to first token below 200 ms, functioning demo and public code. Bengaluru finale Jan 24 at AI House. Devpost submissions end Jan 19 at 5 PM IST; Unstop registration is 28 minutes later, use earlier cutoff and check HiDevs round dates.",
+    "start_date": "2026-12-24",
+    "end_date": "2027-01-24",
+    "deadline": "2027-01-19T17:00:00+05:30",
+    "deadline_label": "Devpost submission cutoff 19 Jan 2027, 5 PM IST; check HiDevs earlier rounds",
+    "region": "Asia",
+    "country": "India",
+    "city": "Bengaluru",
+    "mode": "hybrid",
+    "technologies": [
+      "AI agents",
+      "RAG",
+      "Voice AI",
+      "LLM inference"
+    ],
+    "eligibility": "Builders, students, founders or engineers above legal age of majority (Devpost), with access to Moss Inference. In-person city finale.",
+    "adult_minimum": "majority",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 50000,
+      "currency": "INR",
+      "label": "₹50,000 advertised cash and LLM credits; split unclear"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Voice AI",
+      "Personal agents",
+      "Long-horizon agents"
+    ],
+    "official_url": "https://moss-inference-hackathon-blb.devpost.com/",
+    "source_urls": [
+      "https://moss-inference-hackathon-blb.devpost.com/",
+      "https://moss-inference-hackathon-blb.devpost.com/rules",
+      "https://moss-inference-hackathon-blb.devpost.com/details/dates",
+      "https://api.unstop.com/hackathons/moss-inference-hackathon-bengaluru-edition-build-sub-200ms-ai-agents-moss-inference-hackathon-blr-hidevs-1856898",
+      "https://app.hidevs.xyz/hackathons/moss-inference-hackathon-2027"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Devpost permits all countries subject to standard exceptions; selected builders attend Bengaluru. Travel support not verified."
+    }
+  },
+  {
+    "last_verified": "2026-12-26",
+    "featured": false,
+    "added_at": "2026-12-26",
+    "updated_at": "2026-12-26",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": false,
+    "id": "harvard-hsil-hackathon-2027",
+    "name": "Harvard HSIL Hackathon 2027",
+    "organizer": "Harvard T.H. Chan School of Public Health Health Systems Innovation Lab and global hubs",
+    "description": "Apply to one local hub for a two-day health AI innovation sprint, including IIT Patna, KIIT Bhubaneswar and TIS Mumbai. Existing early ideas or ventures welcome; idea optional. Local winners can advance to a selective virtual venture program and invited Boston Demo Day on Sep 29, not guaranteed. Jan 30 is a published partner-hub deadline; confirm your chosen hub's cutoff.",
+    "start_date": "2027-04-16",
+    "end_date": "2027-04-17",
+    "deadline": "2027-01-30",
+    "deadline_label": "Partner hub cutoff 30 Jan 2027; confirm local cutoff",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "Healthcare",
+      "Software"
+    ],
+    "eligibility": "Students, clinicians, professionals, researchers, founders and other innovators. Each participant applies individually to the same hub; age criteria vary by hub. One application per person.",
+    "team_size": "Apply solo or team; 3–5 recommended",
+    "prize": null,
+    "fee": "Free; travel/accommodation self-funded unless local support confirmed",
+    "tracks": [
+      "Health systems",
+      "Healthcare AI",
+      "Public health"
+    ],
+    "official_url": "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+    "source_urls": [
+      "https://hsph.harvard.edu/research/health-systems-innovation-lab/work/hsil-hackathon-2027-building-high-value-health-systems-leveraging-ai/",
+      "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Applicant_Guide_2027_1.pdf",
+      "https://hsph.harvard.edu/wp-content/uploads/2026/11/HSIL_Hackathon_Participant_Guide_2027.pdf",
+      "https://ai4bi-cdt.ed.ac.uk/events/hsil-hackathon-2027-scotland-hub"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Participants select a worldwide hub they can attend in person. India hubs include Patna, Bhubaneswar and Mumbai. Local capacity and age restrictions apply; no central travel funding guaranteed."
+    }
   }
 ]
