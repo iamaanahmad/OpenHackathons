@@ -1,0 +1,38 @@
+# Launch Sentinel
+
+Launch Sentinel is a read-only Fly fleet agent built for [Fly Hack-mas 2026](https://fly.io/hackmas/) on December 26, 2026. It runs on a Fly Sprite and queries the Fly Machines API through a scoped Sprites custom API connector. It checks for failed Machines, apps with no running Machine, and Machines stopped for more than 72 hours. It ranks findings and suggests a next inspection step. It never starts, stops, or deletes a Machine.
+
+## Try it
+
+- Public demo: https://http--helm-hackmas-2026--default--amaan-ahmad-831.sprites.app/
+- Select **Demo**, then **Run check** to assess a synthetic two-app fleet.
+- Select **Live**, then **Run check** to check this account through its connector. The account currently has zero apps. Live app and Machine names are not exposed on the public page.
+
+## Run locally
+
+Requires Python 3.10 or later. No Python packages are needed.
+
+```sh
+python3 agent.py check demo
+python3 agent.py serve
+```
+
+Open `http://localhost:8080`. The demo works locally. Live checks require running inside a Sprite with the connector authorized. Set `FLY_ORG` and `FLY_CONNECTOR_ID` for another account. A local SQLite database records check history. Set `SENTINEL_DB` to move it.
+
+## Agent flow
+
+1. A scheduled check or the public Run check button starts a read-only pass.
+2. The Sprite calls `GET /v1/apps?org_slug=...` through `sprite.internal/v1/gateway/custom_api/<connector-id>`.
+3. It calls `GET /v1/apps/<name>/machines` for each app, up to 50 apps.
+4. Rules classify failed states as urgent, empty active fleets as urgent, and long stops as review.
+5. The result is stored in SQLite and shown with a recommended manual investigation. Live identifiers are replaced by neutral labels before storage.
+
+The demo inventory is synthetic and explicitly labeled. The live account has zero Fly apps at build time, so the demo shows the agent's finding logic while the live tab proves the connector path. Connector access is scoped to the `helm-hackmas-2026` Sprite prefix. The Sprite has a $1 hard usage limit, with a $1 account welcome credit and no card attached.
+
+## Checks
+
+```sh
+python3 -m unittest discover -s tests -v
+```
+
+The code uses only Python's standard library. The UI uses plain HTML, CSS, and JavaScript.

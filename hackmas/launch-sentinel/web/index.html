@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101a28">
+  <title>Launch Sentinel — Fly fleet checks</title>
+  <meta name="description" content="A small Fly Sprite agent that checks a fleet through a Sprites connector and explains what needs attention.">
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar"><a class="brand" href="/" aria-label="Launch Sentinel home"><span class="mark">✳</span> LAUNCH <span>SENTINEL</span></a><span class="topnote">SPRITE / AGENT 01</span></header>
+    <main>
+      <section class="intro">
+        <div class="eyebrow"><span class="pulse"></span> FLEET INTELLIGENCE, WITHOUT THE NOISE</div>
+        <h1>Know what needs<br><em>attention.</em></h1>
+        <p class="lead">A read-only agent that checks Fly Machines through a Sprites connector, ranks the findings, and tells you what to inspect next.</p>
+        <div class="actions"><button id="run-demo" class="primary">Run the demo check <span aria-hidden="true">↗</span></button><span class="hint">Synthetic fleet · safe to explore</span></div>
+      </section>
+      <section class="workspace" aria-labelledby="console-title">
+        <div class="console-head"><div><div class="overline">THE CONSOLE</div><h2 id="console-title">Fleet status</h2></div><div class="mode" role="group" aria-label="Data source"><button id="demo-tab" class="active" aria-pressed="true">Demo</button><button id="live-tab" aria-pressed="false">Live</button></div></div>
+        <div id="source-note" class="source-note">Demo uses a synthetic two-app fleet. No production data appears here.</div>
+        <div class="metrics"><div class="metric"><span>APPS SCANNED</span><strong id="apps">—</strong></div><div class="metric"><span>MACHINES</span><strong id="machines">—</strong></div><div class="metric"><span>FINDINGS</span><strong id="findings-count">—</strong></div><div class="metric status-metric"><span>CHECK STATUS</span><strong id="status">READY</strong></div></div>
+        <div class="findings-head"><h3>What the agent found</h3><span id="checked-at">Awaiting first check</span></div>
+        <div id="findings" class="findings" aria-live="polite"><div class="empty"><span class="empty-icon">⌁</span><p>Run a check to see a prioritized report.</p></div></div>
+        <div class="console-foot"><span id="run-state">Checks read inventory. They never change machines.</span><button id="run-current" class="secondary">Run check <span aria-hidden="true">↗</span></button></div>
+      </section>
+      <section class="method"><div><div class="overline">01 / OBSERVE</div><h3>Read the fleet</h3><p>A Sprite calls the Fly Machines API through its scoped connector.</p></div><div><div class="overline">02 / REASON</div><h3>Sort the signals</h3><p>The agent flags failed machines, empty active fleets, and long stops.</p></div><div><div class="overline">03 / ACT</div><h3>Take the next step</h3><p>Each finding suggests a check, with no automatic restart or deletion.</p></div></section>
+    </main>
+    <footer><span>LAUNCH SENTINEL · BUILT FOR FLY HACK-MAS 2026</span><span>READ ONLY BY DESIGN</span></footer>
+  </div>
+</body>
+</html>
