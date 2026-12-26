@@ -9,6 +9,14 @@ Launch Sentinel is a read-only Fly fleet agent built for [Fly Hack-mas 2026](htt
 - Select **Live**, then **Run check** to check this account through its connector. The account currently has zero apps. Live app and Machine names are not exposed on the public page.
 - When the live account has no apps, the report says **No apps**. It does not call an empty inventory all clear.
 
+## Judge walkthrough
+
+1. Open the public demo and run **Demo**. Its four findings use labeled sample data.
+2. Run **Live**. The read-only connector checks the linked Fly account; its empty fleet returns **No apps**.
+3. Check the result history. Both modes keep their latest result after a reload.
+
+The live account currently has no apps, so its result cannot prove detection against a real failing Machine. The synthetic fleet demonstrates that rule behavior. Incomplete app or Machine inventories now produce a review finding instead of an all-clear result.
+
 ## Run locally
 
 Requires Python 3.10 or later. No Python packages are needed.

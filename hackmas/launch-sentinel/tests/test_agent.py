@@ -49,18 +49,26 @@ class AgentTests(unittest.TestCase):
 
     def test_large_live_fleet_cannot_be_reported_clear(self):
         apps = [{'name': f'app-{i}'} for i in range(51)]
-        result = agent.assess(apps, {}, 'live')
+        machines = {f'app-{i}': [] for i in range(50)}
+        result = agent.assess(apps, machines, 'live')
         self.assertEqual(result['status'], 'attention')
         self.assertEqual(result['apps'], 51)
-        self.assertEqual(result['findings'][0]['kind'], 'inventory_incomplete')
-        self.assertEqual(result['findings'][0]['detail'], 'Checked Machines for the first 50 of 51 apps.')
-        self.assertEqual(len(result['findings']), 1)
+        incomplete = next(x for x in result['findings'] if x['kind'] == 'inventory_incomplete')
+        self.assertEqual(incomplete['detail'], 'Checked Machines for the first 50 of 51 apps.')
+        self.assertEqual(len(result['findings']), 51)
 
     def test_missing_machine_inventory_cannot_be_reported_clear(self):
         apps = [{'name': 'private-account', 'machine_count': 2}]
         result = agent.assess(apps, {'private-account': []}, 'live')
         self.assertEqual(result['status'], 'attention')
         self.assertEqual(result['findings'][0]['kind'], 'machine_inventory_incomplete')
+        self.assertNotIn('private-account', str(result))
+
+    def test_unreadable_app_inventory_cannot_be_reported_clear(self):
+        apps = [{'name': 'private-account'}]
+        result = agent.assess(apps, {}, 'live')
+        self.assertEqual(result['status'], 'attention')
+        self.assertEqual(result['findings'][0]['kind'], 'app_inventory_unavailable')
         self.assertNotIn('private-account', str(result))
 
 

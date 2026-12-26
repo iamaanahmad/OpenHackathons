@@ -111,6 +111,14 @@ def assess(apps: list[dict], machines: dict[str, list[dict]], source: str) -> di
     for index, app in enumerate(apps[:50], 1):
         name = app.get("name", "unknown")
         display_name = name if source == "demo" else f"App {index}"
+        if source == "live" and name not in machines:
+            findings.append({
+                "severity": "review", "kind": "app_inventory_unavailable", "app": display_name,
+                "title": "App inventory is unavailable",
+                "detail": "The check could not read this app's Machines.",
+                "next": "Check the app record and connector access, then retry.",
+            })
+            continue
         fleet = machines.get(name, [])
         count += len(fleet)
         advertised = app.get("machine_count")
