@@ -29,6 +29,13 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result['status'], 'clear')
         self.assertEqual(result['findings'], [])
 
+    def test_large_live_fleet_cannot_be_reported_clear(self):
+        apps = [{'name': f'app-{i}'} for i in range(51)]
+        result = agent.assess(apps, {}, 'live')
+        self.assertEqual(result['status'], 'attention')
+        self.assertEqual(result['findings'][0]['kind'], 'inventory_incomplete')
+        self.assertEqual(result['findings'][0]['detail'], 'Checked Machines for the first 50 of 51 apps.')
+
 
 if __name__ == '__main__':
     unittest.main()

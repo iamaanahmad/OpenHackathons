@@ -24,8 +24,9 @@ Open `http://localhost:8080`. The demo works locally. Live checks require runnin
 1. A scheduled check or the public Run check button starts a read-only pass.
 2. The Sprite calls `GET /v1/apps?org_slug=...` through `sprite.internal/v1/gateway/custom_api/<connector-id>`.
 3. It calls `GET /v1/apps/<name>/machines` for each app, up to 50 apps.
-4. Rules classify failed states as urgent, empty active fleets as urgent, and long stops as review.
-5. The result is stored in SQLite and shown with a recommended manual investigation. Live identifiers are replaced by neutral labels before storage.
+4. If the organization has more than 50 apps, the report flags the incomplete scan. It cannot show an all-clear result for an unchecked fleet.
+5. Rules classify failed states as urgent, empty active fleets as urgent, and long stops as review.
+6. The result is stored in SQLite and shown with a recommended manual investigation. Live identifiers are replaced by neutral labels before storage.
 
 The demo inventory is synthetic and explicitly labeled. The live account has zero Fly apps at build time, so the demo shows the agent's finding logic while the live tab proves the connector path. Connector access is scoped to the `helm-hackmas-2026` Sprite prefix. The Sprite has a $1 hard usage limit, with a $1 account welcome credit and no card attached.
 

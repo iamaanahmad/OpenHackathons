@@ -101,6 +101,13 @@ def assess(apps: list[dict], machines: dict[str, list[dict]], source: str) -> di
     reference = datetime.now(timezone.utc)
     findings = []
     count = 0
+    if source == "live" and len(apps) > 50:
+        findings.append({
+            "severity": "review", "kind": "inventory_incomplete", "app": "Fleet",
+            "title": "Inventory scan is incomplete",
+            "detail": f"Checked Machines for the first 50 of {len(apps)} apps.",
+            "next": "Split the fleet into smaller checks before treating this report as clear.",
+        })
     for index, app in enumerate(apps, 1):
         name = app.get("name", "unknown")
         display_name = name if source == "demo" else f"App {index}"
