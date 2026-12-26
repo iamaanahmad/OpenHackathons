@@ -157,13 +157,27 @@ def assess(apps: list[dict], machines: dict[str, list[dict]], source: str) -> di
                 })
             elif state == "stopped":
                 age = age_hours(machine.get("updated_at"), reference)
-                if age is not None and age >= 72:
+                if age is None and source == "live":
+                    findings.append({
+                        "severity": "review", "kind": "stop_age_unknown", "app": display_name,
+                        "title": f"{label} stop age is unknown",
+                        "detail": "The Machine has no usable update time, so its stop age cannot be checked.",
+                        "next": "Inspect the Machine timeline before treating this report as clear.",
+                    })
+                elif age is not None and age >= 72:
                     findings.append({
                         "severity": "review", "kind": "long_stopped", "app": display_name,
                         "title": f"{label} has been stopped for {int(age / 24)} days",
                         "detail": "A stopped machine remains in inventory. This may be expected.",
                         "next": "Confirm whether this machine is a standby or can be retired.",
                     })
+            elif state != "started" and source == "live":
+                findings.append({
+                    "severity": "review", "kind": "machine_state_unknown", "app": display_name,
+                    "title": f"{label} state needs review",
+                    "detail": "The Machine is not in a recognized running, stopped, or failed state.",
+                    "next": "Inspect its current state before treating this report as clear.",
+                })
     order = {"urgent": 0, "review": 1}
     findings.sort(key=lambda f: (order[f["severity"]], f["app"], f["kind"]))
     return {

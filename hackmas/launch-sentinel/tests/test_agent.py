@@ -73,6 +73,28 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result['findings'][0]['kind'], 'app_inventory_unavailable')
         self.assertNotIn('private-account', str(result))
 
+    def test_unrecognized_machine_state_cannot_be_reported_clear(self):
+        apps = [{'name': 'private-account', 'machine_count': 2}]
+        machines = {'private-account': [
+            {'name': 'healthy', 'state': 'started'},
+            {'name': 'secret-worker', 'state': 'mystery'},
+        ]}
+        result = agent.assess(apps, machines, 'live')
+        self.assertEqual(result['status'], 'attention')
+        self.assertEqual([x['kind'] for x in result['findings']], ['machine_state_unknown'])
+        self.assertNotIn('private-account', str(result))
+        self.assertNotIn('secret-worker', str(result))
+
+    def test_stopped_machine_without_usable_time_cannot_be_reported_clear(self):
+        apps = [{'name': 'private-account', 'machine_count': 2}]
+        machines = {'private-account': [
+            {'state': 'started'}, {'state': 'stopped', 'updated_at': 'not-a-time'},
+        ]}
+        result = agent.assess(apps, machines, 'live')
+        self.assertEqual(result['status'], 'attention')
+        self.assertEqual([x['kind'] for x in result['findings']], ['stop_age_unknown'])
+        self.assertNotIn('private-account', str(result))
+
     def test_malformed_connector_response_does_not_expose_app_name(self):
         private_name = 'private-account-name'
         with patch.object(agent, 'gateway_get', side_effect=[
