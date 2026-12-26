@@ -1,5 +1,53 @@
 [
   {
+    "title": "UEC BuildFest Hackathon 2027",
+    "discovery_url": "https://uec-buildfest.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-26"
+  },
+  {
+    "title": "Texus 2027",
+    "discovery_url": "https://texus27.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-26"
+  },
+  {
+    "title": "Susegad Sprint 2027",
+    "discovery_url": "https://susegad-sprint-1.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-26"
+  },
+  {
+    "title": "Incursion of Coders -Hackathon (8 Hour)",
+    "discovery_url": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-26"
+  },
+  {
+    "title": "EDUC-A-THON '27",
+    "discovery_url": "https://educathon.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-26"
+  },
+  {
+    "title": "Call For Applications: WEMA Bank Hackathon Hackaholics Program for Nigerians ( Up to ₦200m Prizes) - MSME Africa",
+    "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc0ZCbjZQdlVNZVVKNFFOeWVmV3R5bmFra1ZYbnNwQXRCN2tnd3FTa01adTloRjdINXNNQmVsNTNEODRsMm8td2lSN2ZsYjh5RWtWQkxPYzJ0TUxyWmNpNEljeU1iSlJCeHdQUjZyNHBVQ3NHcmpxX3NOdGpKSkRFX0tLby1sOEhHMFJOdGs2bTNQWFBlQlFZVUxiazlYZHJDd0t6RTZEbXVjMk1CYldmaFpZeklyZU0yOVNsamZhd2loUmFDZmtfMm9Ec3M",
+    "source": "Google News",
+    "query": "hackathon Africa 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-26"
+  },
+  {
     "title": "Solana x Bitget Hackathon Hosts Workshops to Boost Vietnam’s Blockchain Developer Community - Bitget",
     "discovery_url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4UTRtcEZBUUluVXA2aS1PTWhfUmJrenZhSjBSS1dWU3lHNFRraVZyc3ZnWVJfWlNLV1k3bmJoMW4yZFI3ZFJPaDh4c05XMTJRVTlvRTBGVnlKWnV3ZlRPRW0yaHg5RHMyWlg1RQ",
     "source": "Google News",
@@ -56,14 +104,6 @@
     "discovered_on": "2026-12-25"
   },
   {
-    "title": "Hacktonix '27",
-    "discovery_url": "https://hacktonix-27.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-24"
-  },
-  {
     "title": "HTC VIVERSE Announces \"VIVERSE Spark 2026\" Global University Hackathon with Cash Prizes - Lelezard",
     "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbGltODU3Qkg4S3ZUekZRZWp3UnMySjFVUEJNQnNGalJ3ek5QSmFqNEN1QkxSRXdOdy1zS0JBenQ1WG1ScEs4V0NPdlpzM0ZITnZ1THlfWUF0RHYzbVJrZHpGd2piOV9WazdfYXdNVVpZZkNfNkhpOEtGZXZuSktpU2dGTUsyaXhVLVBpUnpPTk1LTU9xcXZsZ0ZzU0E2bW9pTWo2aWt6MFhUUExjZGxHLU1udHdydkstU01oSEsyckZOMkJYMmJacHdWRFc",
     "source": "Google News",
@@ -74,14 +114,6 @@
   {
     "title": "Flat Hack",
     "discovery_url": "https://flat-hack.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-24"
-  },
-  {
-    "title": "CODERAVE 2.0",
-    "discovery_url": "https://coderave-2.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
@@ -1136,14 +1168,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "Electrothon 9.0",
-    "discovery_url": "https://electrothon-9.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Egypt launches AI hackathon to develop innovative government services - iAfrica.com",
     "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQjA0R09Pd0d0VU9OZERrOGdGWHMyNFd1MVdteXVfQ0tvb0FZTU1kUEp6MFVrS2RWVHhpRktsSUZ6QThBTHhUZ1RNQ0szZGdvcTR5S3JCU0FSMUFFbFdMcGstczN6U1ZJQm81VUEyUnRRT19QcWx6UVVZY092bG42Qnpya254SW5Xb2pwZm5UaXVPVEFG",
     "source": "Google News",
@@ -1704,14 +1728,6 @@
     "discovered_on": "2026-12-14"
   },
   {
-    "title": "doubleSlash 5.0",
-    "discovery_url": "https://doubleslash5.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
     "title": "Winter of Code 6.0",
     "discovery_url": "https://woc6.devfolio.co/",
     "source": "Devfolio",
@@ -1962,14 +1978,6 @@
   {
     "title": "ECLIPSE 7.0",
     "discovery_url": "https://eclipse.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "DevNexus Vidisha",
-    "discovery_url": "https://devnexus-3.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
