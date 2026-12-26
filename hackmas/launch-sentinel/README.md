@@ -24,7 +24,7 @@ Open `http://localhost:8080`. The demo works locally. Live checks require runnin
 1. A scheduled check or the public Run check button starts a read-only pass.
 2. The Sprite calls `GET /v1/apps?org_slug=...` through `sprite.internal/v1/gateway/custom_api/<connector-id>`.
 3. It calls `GET /v1/apps/<name>/machines` for each app, up to 50 apps.
-4. If the organization has more than 50 apps, the report flags the incomplete scan. It cannot show an all-clear result for an unchecked fleet.
+4. If the organization has more than 50 apps, or an app reports more Machines than the connector returns, the report flags the incomplete scan. It cannot show an all-clear result for unchecked inventory.
 5. Rules classify failed states as urgent, empty active fleets as urgent, and long stops as review.
 6. The result is stored in SQLite and shown with a recommended manual investigation. Live identifiers are replaced by neutral labels before storage.
 

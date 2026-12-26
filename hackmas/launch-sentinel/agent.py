@@ -113,6 +113,14 @@ def assess(apps: list[dict], machines: dict[str, list[dict]], source: str) -> di
         display_name = name if source == "demo" else f"App {index}"
         fleet = machines.get(name, [])
         count += len(fleet)
+        advertised = app.get("machine_count")
+        if source == "live" and isinstance(advertised, int) and advertised > len(fleet):
+            findings.append({
+                "severity": "review", "kind": "machine_inventory_incomplete", "app": display_name,
+                "title": "Machine inventory is incomplete",
+                "detail": f"The app reports {advertised} Machines, but the check received {len(fleet)}.",
+                "next": "Check connector access and retry before treating this app as clear.",
+            })
         if not fleet:
             continue
         active = sum(m.get("state") == "started" for m in fleet)

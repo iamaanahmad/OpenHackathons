@@ -36,6 +36,13 @@ class AgentTests(unittest.TestCase):
         self.assertEqual(result['findings'][0]['kind'], 'inventory_incomplete')
         self.assertEqual(result['findings'][0]['detail'], 'Checked Machines for the first 50 of 51 apps.')
 
+    def test_missing_machine_inventory_cannot_be_reported_clear(self):
+        apps = [{'name': 'private-account', 'machine_count': 2}]
+        result = agent.assess(apps, {'private-account': []}, 'live')
+        self.assertEqual(result['status'], 'attention')
+        self.assertEqual(result['findings'][0]['kind'], 'machine_inventory_incomplete')
+        self.assertNotIn('private-account', str(result))
+
 
 if __name__ == '__main__':
     unittest.main()
