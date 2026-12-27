@@ -144,7 +144,7 @@
       "https://cognizant-agenticweb.devpost.com/",
       "https://cognizant-agenticweb.devpost.com/rules"
     ],
-    "last_verified": "2026-12-21",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-21",
@@ -168,7 +168,7 @@
     "id": "cloud9-jetbrains-2026",
     "name": "Cloud9 x JetBrains: Sky's The Limit",
     "organizer": "Cloud9",
-    "description": "Build coaching tools, scouting tools, or fan games with JetBrains.",
+    "description": "Create or significantly update a VALORANT scouting tool, League of Legends draft/scouting tool, or original booth mini-game using at least one JetBrains tool. GRID data optional. Submit public open-source repo, working demo, methodology and public YouTube video under 3 minutes. Each of three category winners receives $6,000 and GDC pass, round-trip flight and up to five hotel nights for one person; visa is their responsibility. Travel is a winner award, not general sponsorship.",
     "start_date": "2026-11-17",
     "end_date": "2027-01-12",
     "deadline": "2027-01-12T19:00:00Z",
@@ -182,12 +182,12 @@
       "AI",
       "JetBrains"
     ],
-    "eligibility": "Age of majority; standard country exceptions. Check official rules.",
-    "team_size": null,
+    "eligibility": "Individuals at local age of majority, teams or legally organized entities. Standard legal, territorial and conflict-of-interest exclusions apply.",
+    "team_size": "Solo, teams or organizations; cap not stated",
     "prize": {
       "amount": 25000,
       "currency": "USD",
-      "label": "$25,000 cash"
+      "label": "$25,000 cash plus GDC travel for category winners"
     },
     "travel_sponsorship": null,
     "fee": "Free",
@@ -198,19 +198,26 @@
     ],
     "official_url": "https://cloud9.devpost.com/",
     "source_urls": [
-      "https://cloud9.devpost.com/"
+      "https://cloud9.devpost.com/",
+      "https://cloud9.devpost.com/rules"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-27",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "open",
     "geographic_eligibility": {
-      "scope": "unknown",
+      "scope": "global",
       "allowed_countries": [],
-      "excluded_countries": [],
-      "notes": "Check official rules for geographic restrictions."
+      "excluded_countries": [
+        "Brazil",
+        "Russia",
+        "Cuba",
+        "Iran",
+        "North Korea"
+      ],
+      "notes": "Quebec and Crimea also excluded; legal and sanctions restrictions apply."
     },
     "adult_minimum": "majority"
   },
@@ -593,7 +600,7 @@
     "id": "data-for-good-work-2027",
     "name": "Data for Good Work",
     "organizer": "ClickHouse, with AWS and Langfuse",
-    "description": "Online hackathon for public-interest projects using ClickHouse, AWS and Langfuse. Applications are reviewed on a rolling basis. Summit travel is a prize for selected winners, not participant sponsorship.",
+    "description": "Online hackathon for public-interest projects using ClickHouse, AWS and Langfuse. Applications reviewed on a rolling basis; apply early for credits. Four regional winners can choose regional AWS Summit travel for up to four teammates or $5,000 cash; further placing and bonus prizes listed. Travel is a winner prize, not general sponsorship.",
     "start_date": "2027-01-04",
     "end_date": "2027-02-05",
     "deadline": "2027-02-05T23:59:00-12:00",
@@ -619,10 +626,10 @@
     "source_urls": [
       "https://globalhackathon.clickhouse.com/"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-27",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -785,7 +792,7 @@
     "source_urls": [
       "https://callin.io/hackathon"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-24",
@@ -830,7 +837,7 @@
       "https://aicommunitydays.ai/hackathon",
       "https://aicommunitydays.ai/hackathon/rules"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-24",
@@ -1208,7 +1215,7 @@
     "official_url": "https://www.ey.com/en_in/techathon-7",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-16",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1352,12 +1359,12 @@
     "source_urls": [
       "https://api.unstop.com/hackathons/technika-27-birla-institute-of-technology-bit-mesra-patna-campus-1848793"
     ],
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-17",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-27",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "unknown",
       "allowed_countries": [],
@@ -1607,10 +1614,10 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-18",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-18",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-27",
     "verification_status": "verified",
     "registration_status": "open",
     "id": "developerweek-hackathon-2027",
@@ -1633,9 +1640,9 @@
     "eligibility": "Adults 18+; Devpost also lists local legal-age and standard territorial exceptions. Organizer's Devpost overview calls for Eventbrite and Devpost preregistration.",
     "team_size": "1–5",
     "prize": {
-      "amount": 11000,
+      "amount": 13000,
       "currency": "USD",
-      "label": "$11,000 advertised cash prizes, plus noncash awards"
+      "label": "$13,000 advertised sponsor cash; overall winner noncash awards"
     },
     "fee": null,
     "tracks": [
@@ -2337,7 +2344,7 @@
     }
   },
   {
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-24",
     "updated_at": "2026-12-24",
@@ -2728,7 +2735,7 @@
       "notes": "Organizer welcomes anyone aged 18+; no explicit residency rule, must attend in Rajpura."
     },
     "adult_minimum": "18-plus",
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-27",
     "featured": false,
     "added_at": "2026-12-25",
     "updated_at": "2026-12-25",
@@ -3253,6 +3260,383 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Participants select a worldwide hub they can attend in person. India hubs include Patna, Bhubaneswar and Mumbai. Local capacity and age restrictions apply; no central travel funding guaranteed."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "lnmhacks-9-jaipur-2027",
+    "name": "LNMHACKS 9.0",
+    "organizer": "Cipher, LNMIIT",
+    "description": "Apply via DoraHacks; organizers shortlist based on team profiles, not a preliminary build. Fresh projects at LNMIIT Jaipur Jan 22–24, with submission window Jan 22 noon through Jan 24 noon IST. A separate online CTF runs alongside. Meals provided; overnight details shared with accepted participants.",
+    "start_date": "2027-01-22",
+    "end_date": "2027-01-24",
+    "deadline": "2027-01-21T00:00:00+05:30",
+    "deadline_label": "Unstop cutoff 21 Jan 2027, midnight IST (start of day); confirm DoraHacks",
+    "region": "Asia",
+    "country": "India",
+    "city": "Jaipur",
+    "mode": "offline",
+    "technologies": [
+      "Web3",
+      "AI",
+      "Software"
+    ],
+    "eligibility": "Unstop specifies students with valid college ID; organizer FAQ welcomes all skill levels. Confirm edge-case eligibility and selection before travel.",
+    "team_size": "1–4 (hackathon)",
+    "prize": {
+      "amount": 15000,
+      "currency": "USD",
+      "label": "$15,000+ advertised hackathon prize pool; breakdown TBA"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Web3",
+      "Open innovation"
+    ],
+    "official_url": "https://www.lnmhacks.com/faq",
+    "source_urls": [
+      "https://www.lnmhacks.com/faq",
+      "https://www.lnmhacks.com/blog/lnmhacks-9-complete-guide",
+      "https://api.unstop.com/hackathons/lnmhacks-90-hackathon-lnm-institute-of-information-technology-lnmiit-jaipur-1883949",
+      "https://dorahacks.io/hackathon/lnmhacks9/detail"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No explicit residency criteria verified; in-person finalists must travel to Jaipur."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "convergence-1-kalyani-2027",
+    "name": "Convergence 1.0",
+    "organizer": "Coding Club JISCE",
+    "description": "Build a new project during the in-person sprint at JIS College of Engineering, Kalyani. Cross-campus teams allowed; open-source libraries and APIs permitted. Accepted participants get meals and workspace. Cash awards and sponsor bounties advertised; amounts not stated.",
+    "start_date": "2027-02-05",
+    "end_date": "2027-02-06",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Kalyani",
+    "mode": "offline",
+    "technologies": [
+      "Software",
+      "Open innovation"
+    ],
+    "eligibility": "College students, recent graduates and tech enthusiasts, across campuses and disciplines.",
+    "team_size": "2–4",
+    "prize": null,
+    "fee": "Free for accepted participants",
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://convergence2027.devfolio.co/overview",
+    "source_urls": [
+      "https://convergence2027.devfolio.co/overview",
+      "https://convergence2027.devfolio.co/schedule"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer welcomes cross-campus teams; residency restrictions not stated. Venue is Kalyani, West Bengal."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "edf-ai-vibecoding-2027",
+    "name": "EDF AI Vibecoding Hackathon 2027",
+    "organizer": "Endangered Developers Foundation / Cohortea",
+    "description": "Apply before kickoff; exact application cutoff not published. Accepted teams get a fresh repository and AI credits Feb 21. Idea record due Feb 22 and working app final commit Feb 24 at 23:59 IST; winners Feb 25. Boilerplate permitted, pre-built products prohibited. EDF advertises cash awards, matched credits and finalist credit packages; specific credit providers may change.",
+    "start_date": "2027-02-21",
+    "end_date": "2027-02-25",
+    "deadline": "2027-02-22T23:59:00+05:30",
+    "deadline_label": "Idea due 22 Feb 2027, 11:59 PM IST; apply before kickoff (exact cutoff TBA)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Software"
+    ],
+    "eligibility": "Developers, designers and builders worldwide, including students; endangered.dev account required. Each teammate applies individually; idea applications preferred.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 8000,
+      "currency": "USD",
+      "label": "$8,000 advertised cash for top three plus AI credits"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://endangered.dev/hackathon-AI-vibecoding-2027-Online",
+    "source_urls": [
+      "https://endangered.dev/hackathon-AI-vibecoding-2027-Online"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer welcomes applicants anywhere; selected teams participate remotely."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "africas-talking-lagos-2027",
+    "name": "Africa’s Talking Lagos: End-of-Year Hackathon",
+    "organizer": "Africa’s Talking Open Community | West Africa Hub",
+    "description": "One-day in-person workshop and hackathon at The Nest Innovation Technology Park, Yaba, Lagos, Jan 16 from 9 AM–6 PM WAT. Build solutions using Africa’s Talking communication APIs; technical support, meals and refreshments provided. Prizes announced without values. RSVP before the event; separate registration cutoff not published.",
+    "start_date": "2027-01-16",
+    "end_date": "2027-01-16",
+    "deadline": "2027-01-16T09:00:00+01:00",
+    "deadline_label": "RSVP before 16 Jan 2027, 9 AM WAT; separate cutoff not stated",
+    "region": "Africa",
+    "country": "Nigeria",
+    "city": "Lagos",
+    "mode": "offline",
+    "technologies": [
+      "APIs",
+      "Software",
+      "SMS",
+      "Voice"
+    ],
+    "eligibility": "Students, developers, designers, entrepreneurs, beginners and technology enthusiasts. No prior API experience needed.",
+    "team_size": null,
+    "prize": null,
+    "fee": "Free",
+    "tracks": [
+      "Communication APIs",
+      "African community solutions"
+    ],
+    "official_url": "https://community.africastalking.com/events/details/africas-talking-africas-talking-open-community-west-africa-hub-presents-africas-talking-lagos-end-of-year-hackathon/",
+    "source_urls": [
+      "https://community.africastalking.com/events/details/africas-talking-africas-talking-open-community-west-africa-hub-presents-africas-talking-lagos-end-of-year-hackathon/"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No residency rule published; attendance at Lagos venue required."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "stellar-hacks-full-orbit-2026",
+    "name": "Stellar Hacks: Full Orbit",
+    "organizer": "Stellar / DoraHacks",
+    "description": "Build a working Stellar application, using Soroban or other Stellar tooling; open theme including payments, developer tools, agents and games. Prize distributed in XLM, not cash. DoraHacks newsletter and Rise In list Dec 29; confirm exact time and full rules on DoraHacks before entering.",
+    "start_date": "2026-12-14",
+    "end_date": "2026-12-29",
+    "deadline": "2026-12-29",
+    "deadline_label": "Submit by 29 Dec 2026 (exact time confirm on DoraHacks)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Stellar",
+      "Soroban",
+      "Web3"
+    ],
+    "eligibility": "Online builder challenge; check full DoraHacks rules for exact age, residency and originality requirements.",
+    "team_size": null,
+    "prize": {
+      "amount": 10000,
+      "currency": "USD",
+      "label": "$10,000 advertised value paid in XLM across top ten"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Open innovation",
+      "Developer tooling"
+    ],
+    "official_url": "https://www.risein.com/programs/stellar-hacks-full-orbit",
+    "source_urls": [
+      "https://www.risein.com/programs/stellar-hacks-full-orbit",
+      "https://hidorahacks.medium.com/dorahacks-hackathon-newsletter-december-2026-ii-67f850a782a9",
+      "https://dorahacks.io/hackathon/stellar-hacks-full-orbit/detail"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Online event; full geographic eligibility not directly verified."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "innovate-2-pak-federation-2027",
+    "name": "Innovate 2.0 — Empowering Businesses Using AI",
+    "organizer": "Pakistan Federation / The World Federation",
+    "description": "Selected 25 teams build a functional AI business MVP and present a live demo, pitch and technical summary by Jan 17 noon PKT. Remote entry from six regional federations, or on-site in Karachi for local entrants. Community membership required.",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-17",
+    "deadline": "2027-01-01",
+    "deadline_label": "Register by 1 Jan 2027 (hour not stated)",
+    "region": "Global",
+    "country": "Pakistan",
+    "city": "Karachi",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Software"
+    ],
+    "eligibility": "Members of a Jamaat under the World Federation, aged 15–35 on Jan 15. All-male or all-female teams; team lead registers. Six regional federations including India; not open to the general public.",
+    "team_size": "2–5",
+    "prize": {
+      "amount": 3000,
+      "currency": "USD",
+      "label": "$3,000 advertised prize pool; check award breakdown"
+    },
+    "fee": null,
+    "tracks": [
+      "AI business innovation"
+    ],
+    "official_url": "https://innovate.pak-federation.org/",
+    "source_urls": [
+      "https://innovate.pak-federation.org/"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Restricted to eligible community members across the six World Federation regions. Remote or Karachi; confirm all team members qualify."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "skyvex-27-bhopal-2027",
+    "name": "SKYVEX ’27",
+    "organizer": "Technocrats Institute of Technology",
+    "description": "Submit a startup idea pitch (PPTX/PDF) through Unstop, choosing one of five tracks. Unstop describes a shortlisted 24-hour in-person final while Devfolio labels the event online; confirm exact finale dates and venue. Platform team-size limits differ (Unstop 3–4; Devfolio 2–4), so use stricter size.",
+    "start_date": "2026-12-15",
+    "end_date": "2027-01-10",
+    "deadline": "2027-01-09T23:59:00+05:30",
+    "deadline_label": "Register by 9 Jan 2027, 11:59 PM IST (Devfolio; Unstop midnight)",
+    "region": "Asia",
+    "country": "India",
+    "city": null,
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "AI"
+    ],
+    "eligibility": "Unstop lists eligibility as all; check organizer's attendance and team requirements.",
+    "team_size": "3–4 (Unstop; Devfolio lists 2–4)",
+    "prize": {
+      "amount": 100000,
+      "currency": "INR",
+      "label": "₹1 lakh advertised prize value"
+    },
+    "fee": "Free",
+    "tracks": [
+      "HealthTech",
+      "Agriculture and rural enterprise",
+      "ClimateTech",
+      "Digital trust and finance",
+      "Education and inclusive commerce"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/skyvex26-technocrats-institute-of-technology-1839159",
+      "https://skyvex.devfolio.co/overview",
+      "https://skyvex.devfolio.co/schedule"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Residency not stated; Unstop describes an in-person finalist round."
+    }
+  },
+  {
+    "last_verified": "2026-12-27",
+    "featured": false,
+    "added_at": "2026-12-27",
+    "updated_at": "2026-12-27",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "id": "qvac-visionpsy-2027",
+    "name": "QVAC VisionPsy Hackathon: Build Agents That See",
+    "organizer": "QVAC / DoraHacks",
+    "description": "Create an application using QVAC VisionPsy2 that understands photos, documents or screenshots. DoraHacks' official event announcement confirms online access and registration through Jan 17; check full rules on DoraHacks for exact cutoff, submission requirements and prizes.",
+    "start_date": "2027-01-11",
+    "end_date": "2027-01-18",
+    "deadline": "2027-01-17",
+    "deadline_label": "Register by 17 Jan 2027 (exact hour confirm on DoraHacks)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Computer vision",
+      "AI agents",
+      "QVAC VisionPsy2"
+    ],
+    "eligibility": "Online builders; full age, geography and team rules not independently verified.",
+    "team_size": null,
+    "prize": null,
+    "fee": null,
+    "tracks": [
+      "Vision applications"
+    ],
+    "official_url": "https://www.eventbrite.com/e/visionpsy-hackathon-build-agents-that-see-tickets-2007330841583",
+    "source_urls": [
+      "https://www.eventbrite.com/e/visionpsy-hackathon-build-agents-that-see-tickets-2007330841583",
+      "https://dorahacks.io/hackathon/visionpsy/detail"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Online; verify residency restrictions in full DoraHacks rules."
     }
   }
 ]
