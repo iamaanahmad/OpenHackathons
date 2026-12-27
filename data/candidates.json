@@ -1,5 +1,61 @@
 [
   {
+    "title": "doubleSlash 5.0",
+    "discovery_url": "https://doubleslash5.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-27"
+  },
+  {
+    "title": "Registration open for TROY Hackathon set for Oct. 31 - Troy University",
+    "discovery_url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPN296T0VnQnMyY1Nac3VKU3NVc2NfSUxhVFBqZWZxaU42ZWhHQWRtMEREU2I5MV9BLTdORUlBRkZEQkhzY0tYOTFMZ1YyZTJYa0dTOEkwWDFENVloOXBJem9VQmlZQ1FHdkczeWVnTDQtSi1iQ3FyZzJqb09jLXVveThYS0cxREU",
+    "source": "Google News",
+    "query": "university hackathon 2026 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-27"
+  },
+  {
+    "title": "HorizonFest 2027",
+    "discovery_url": "https://horizonfest2027.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-27"
+  },
+  {
+    "title": "Hacktonix'27",
+    "discovery_url": "https://hacktonix-27.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-27"
+  },
+  {
+    "title": "DevNexus Vidisha",
+    "discovery_url": "https://devnexus-3.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-27"
+  },
+  {
+    "title": "DICT opens pre-registration for eGov Hackathon 2026 - YugaTech",
+    "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX05pVjJ1NHN1YXVITkhKWnN1YjJuV0sxeUZaWGd0aTBwd0g4dHExd19VXzlhMEg2NkpoTGo5SkJxR3RqQ2hObjVfUGdNYkVGOHRoNEJ4c0NzczNaeGlmLXdMRjZPcFVEMDIzc0NXUU51T2o1S1l5Y2tPRHN3QzBxYmlCNUlBZw",
+    "source": "Google News",
+    "query": "X hackathon 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-27"
+  },
+  {
+    "title": "CODERAVE 2.0",
+    "discovery_url": "https://coderave-2.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-27"
+  },
+  {
     "title": "UEC BuildFest Hackathon 2027",
     "discovery_url": "https://uec-buildfest.devfolio.co/",
     "source": "Devfolio",
@@ -8,32 +64,8 @@
     "discovered_on": "2026-12-26"
   },
   {
-    "title": "Texus 2027",
-    "discovery_url": "https://texus27.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-26"
-  },
-  {
-    "title": "Susegad Sprint 2027",
-    "discovery_url": "https://susegad-sprint-1.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-26"
-  },
-  {
     "title": "Incursion of Coders -Hackathon (8 Hour)",
     "discovery_url": "https://incursion-of-coders-hackathon-hour.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-26"
-  },
-  {
-    "title": "EDUC-A-THON '27",
-    "discovery_url": "https://educathon.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
@@ -276,22 +308,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdGxrVWprQ1R0UnN4bmIyS184YU1uSXV1UlJmYS1oZkRwd0cyQUFIcE9LYjE2UVZjWGNYejZOYVZfOVR2TGc4amt5VkFJaEM2MUloUU5IMm5KTGJUNC1QU2c4bUgyVnczandfTXdfcXc2N3I1ZHlVN1U1NVB1V1BRRlhJZDVnUDROUzVvdjIzOXhkRkFELV96SVMxNVIzNHlZcXhjN3NwVmcxWDYzSFNmWUV5OXpjS3gyTEVDMQ",
     "source": "Google News",
     "query": "hackathon North America 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-20"
-  },
-  {
-    "title": "Off The Way",
-    "discovery_url": "https://off-the-way.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-20"
-  },
-  {
-    "title": "Minefesto 2K27",
-    "discovery_url": "https://minefesto2k27.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-20"
   },
