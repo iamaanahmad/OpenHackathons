@@ -1,11 +1,27 @@
 [
   {
-    "title": "doubleSlash 5.0",
-    "discovery_url": "https://doubleslash5.devfolio.co/",
+    "title": "Minefesto 2K27",
+    "discovery_url": "https://minefesto2k27.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
-    "discovered_on": "2026-12-27"
+    "discovered_on": "2026-12-28"
+  },
+  {
+    "title": "DUHacks 6.0",
+    "discovery_url": "https://duhacks6.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-28"
+  },
+  {
+    "title": "Call for Applications: WEMA Bank Hackaholics Hackathon 7.0 for African Startups, Innovators - MSME Africa",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNbE5wcjhuUzRudndlUVIxM0RTNE1kQTRzd3hLdlYtSk4weXFSQ3ZldzRTWF9YVHhxNmdRb25WcXNOZFYweDk3ZnRtbFoxZHB4SWpIMlM5ZDhzWUMybUt6MGw0c1RtSnNkS2tpVHdjaVU3VXpSdFp2bmUydzFYdEZDRlgxUDI2UVZhQnF6RkRaNS1SVXh2akVSYWVIREJKX3QzaVlVYzRWbWVRQnNJYUdudzNhUVZsYzdneVE4",
+    "source": "Google News",
+    "query": "hackathon Africa 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2026-12-28"
   },
   {
     "title": "Registration open for TROY Hackathon set for Oct. 31 - Troy University",
@@ -1940,14 +1956,6 @@
     "discovery_url": "https://hackcanada.org/",
     "source": "MLH",
     "query": "https://www.mlh.com/seasons/2027/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "HACK WITH GDG S4",
-    "discovery_url": "https://hack-with-gdg-s4.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-14"
   },
