@@ -36,7 +36,7 @@
       "https://qnx.devpost.com/",
       "https://qnx.devpost.com/rules"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-28",
     "featured": true,
     "added_at": "2026-12-14",
     "updated_at": "2026-12-14",
@@ -303,12 +303,12 @@
     "source_urls": [
       "https://luma.com/gpm4s6w7"
     ],
-    "last_verified": "2026-12-14",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-14",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-28",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "unknown",
       "allowed_countries": [],
@@ -626,7 +626,7 @@
     "source_urls": [
       "https://globalhackathon.clickhouse.com/"
     ],
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-27",
@@ -924,7 +924,7 @@
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-15",
@@ -1165,7 +1165,7 @@
     "official_url": "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1403,7 +1403,7 @@
       "https://hax.baby/clone",
       "https://api.unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
     ],
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-17",
@@ -1514,10 +1514,10 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-18",
-    "updated_at": "2026-12-18",
+    "updated_at": "2026-12-28",
     "verification_status": "verified",
     "registration_status": "open",
     "id": "acm-codenite-gwalior-2027",
@@ -1542,7 +1542,7 @@
     "prize": {
       "amount": 50000,
       "currency": "INR",
-      "label": "₹50,000+ advertised prize value; includes cash awards"
+      "label": "₹50,000+ advertised prize value; cash prizes up to ₹15,000"
     },
     "fee": "Free",
     "tracks": [
@@ -1812,7 +1812,7 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-20",
     "updated_at": "2026-12-20",
@@ -1908,7 +1908,7 @@
     }
   },
   {
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-21",
     "updated_at": "2026-12-23",
@@ -2291,7 +2291,7 @@
     "adult_minimum": "18-plus"
   },
   {
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-23",
     "updated_at": "2026-12-23",
@@ -2940,7 +2940,7 @@
     "id": "fly-hackmas-2026",
     "name": "Fly.io Hack-mas 2026",
     "organizer": "Fly.io",
-    "description": "Build one personal agent during December 26–January 1. It must run on a Fly Sprite and use at least one Sprites connector. Submit public code, a demo, and a short description. Also share a short demo on X, Bluesky, LinkedIn, or Reddit and tag @flydotio. Fly awards three cash prizes; Box advertises a separate $1,500 partner award and other partners offer non-cash rewards.",
+    "description": "Build a personal agent during December 26–January 1 on a Fly Sprite with at least one Sprites connector. Submit a public GitHub repository, public demo URL, tagged social post and short description. Multiple projects per developer permitted; submit separately. Fly awards three cash prizes; Box offers a separate $1,500 award and other partners provide non-cash rewards.",
     "start_date": "2026-12-26",
     "end_date": "2027-01-01",
     "deadline": "2027-01-01T23:59:00-08:00",
@@ -2954,8 +2954,8 @@
       "Fly Sprites",
       "Connectors"
     ],
-    "eligibility": "Developers worldwide may enter once, except residents and submissions from the jurisdictions excluded in the official rules. A Fly.io account is required. The project must be built during Hack-mas.",
-    "team_size": "One entry per developer; team rules not stated",
+    "eligibility": "Developers worldwide except residents and submissions from jurisdictions excluded in the official rules; a Fly.io account is required. Projects must be built during Hack-mas.",
+    "team_size": "Multiple entries allowed; team rules not stated",
     "prize": {
       "amount": 5000,
       "currency": "USD",
@@ -2968,7 +2968,8 @@
     ],
     "official_url": "https://fly.io/hackmas/",
     "source_urls": [
-      "https://fly.io/hackmas/"
+      "https://fly.io/hackmas/",
+      "https://docs.google.com/forms/d/e/1FAIpQLSfyfa0GMCBakU0rt54H54aFKYaVroS7R0yL96fNtbItREuRxg/viewform"
     ],
     "geographic_eligibility": {
       "scope": "global",
@@ -2995,15 +2996,15 @@
       ],
       "notes": "See the official rules for excluded Ukrainian regions and possible additional compliance exclusions."
     },
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-25",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-28",
     "verification_status": "verified",
-    "registration_status": "unknown"
+    "registration_status": "open"
   },
   {
-    "last_verified": "2026-12-26",
+    "last_verified": "2026-12-28",
     "featured": false,
     "added_at": "2026-12-26",
     "updated_at": "2026-12-26",
@@ -3637,6 +3638,406 @@
       "allowed_countries": [],
       "excluded_countries": [],
       "notes": "Online; verify residency restrictions in full DoraHacks rules."
+    }
+  },
+  {
+    "last_verified": "2026-12-28",
+    "featured": false,
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "country": null,
+    "city": null,
+    "prize": {
+      "amount": 2000,
+      "currency": "USD",
+      "label": "$2,000 confirmed cash across 16 awards; separate partner perks"
+    },
+    "fee": "Free",
+    "id": "speed-demon-ii-2027",
+    "name": "Speed Demon II: Golden Gate Grand Prix",
+    "organizer": "Hackathon Raptors",
+    "description": "Improve program performance using any of 36 supported interpreted languages and the specified stock runtimes. GitHub pushes determine speed in a simulated race. AI coding tools allowed. Set up a separate contest repository early; write race code only after the Jan 29, 15:00 UTC kickoff. Register before kickoff for full qualifying; race runs Jan 30–Feb 1, ending 15:00 UTC.",
+    "start_date": "2027-01-29",
+    "end_date": "2027-02-01",
+    "deadline": "2027-01-30T15:00:00Z",
+    "deadline_label": "Register by 30 Jan 2027, 15:00 UTC; qualifying starts 29 Jan",
+    "region": "Global",
+    "mode": "online",
+    "technologies": [
+      "Performance engineering",
+      "Algorithms",
+      "AI coding"
+    ],
+    "eligibility": "Participants aged 18+ worldwide, including students, professionals and company teams. One team per person; payments subject to applicable law.",
+    "adult_minimum": "18-plus",
+    "team_size": "1–4",
+    "tracks": [
+      "Log processing",
+      "Text search",
+      "CSV processing",
+      "Graph algorithms"
+    ],
+    "official_url": "https://speeddemon.dev/2027/",
+    "source_urls": [
+      "https://speeddemon.dev/2027/",
+      "https://speeddemon.dev/2027/online-hackathon/",
+      "https://speeddemon.dev/2027/cash-prizes/",
+      "https://speeddemon.dev/2027/register/"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer welcomes participants worldwide where prizes can lawfully be paid."
+    }
+  },
+  {
+    "last_verified": "2026-12-28",
+    "featured": false,
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "country": "India",
+    "city": "Bidhannagar",
+    "prize": {
+      "amount": 1000,
+      "currency": "USD",
+      "label": "$1,000 advertised prize pool; cash breakdown not stated"
+    },
+    "fee": "Free",
+    "id": "doubleslash-5-kolkata-2027",
+    "name": "doubleSlash 5.0",
+    "organizer": "IEEE Jadavpur University Student Branch",
+    "description": "24-hour campus hackathon in Bidhannagar, Kolkata. Registration is free; Devfolio lists an advertised prize total but does not specify a cash breakdown. Confirm team eligibility and detailed build rules with the organizer.",
+    "start_date": "2027-02-27",
+    "end_date": "2027-02-28",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "mode": "offline",
+    "technologies": [
+      "Software"
+    ],
+    "eligibility": "Organizer welcomes beginner and experienced developers; specific student, age, residency and cross-college rules not verified.",
+    "team_size": "3–4",
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://doubleslash5.devfolio.co/overview",
+    "source_urls": [
+      "https://doubleslash5.devfolio.co/overview",
+      "https://doubleslash5.devfolio.co/schedule",
+      "https://doubleslash5.devfolio.co/prizes"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No formal geographic participation rule published; in-person event in Bidhannagar."
+    }
+  },
+  {
+    "last_verified": "2026-12-28",
+    "featured": false,
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "country": "India",
+    "city": "Vidisha",
+    "prize": {
+      "amount": 500,
+      "currency": "USD",
+      "label": "$500 advertised grand prize; payment type not stated"
+    },
+    "fee": "Free",
+    "id": "devnexus-vidisha-2027",
+    "name": "DevNexus Vidisha",
+    "organizer": "SATI Coding Club",
+    "description": "Short in-person building event for university students in Vidisha. The organizer describes a six-hour hackathon; Devfolio schedules 10 AM–5 PM IST. Confirm precise build hours and detailed rules before travel.",
+    "start_date": "2027-01-24",
+    "end_date": "2027-01-24",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "mode": "offline",
+    "technologies": [
+      "Software"
+    ],
+    "eligibility": "Primarily university students across academic backgrounds; formal campus, age and residency requirements not stated.",
+    "team_size": "1–4",
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://devnexus-3.devfolio.co/overview",
+    "source_urls": [
+      "https://devnexus-3.devfolio.co/overview",
+      "https://devnexus-3.devfolio.co/schedule",
+      "https://devnexus-3.devfolio.co/prizes"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No confirmed country-specific eligibility; event takes place in Vidisha."
+    }
+  },
+  {
+    "last_verified": "2026-12-28",
+    "featured": false,
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "country": null,
+    "city": null,
+    "prize": null,
+    "fee": "Free",
+    "id": "project-zero-codeanova-2027",
+    "name": "Project Zero 2027",
+    "organizer": "Code-A-Nova",
+    "description": "36-hour international online build competition with an idea PDF round and open innovation theme. Teams may create prototypes in any software domain; no investment, funding or guaranteed incubation is offered. Prize details are pending.",
+    "start_date": "2027-02-20",
+    "end_date": "2027-02-21",
+    "deadline": "2027-01-10T00:00:00+05:30",
+    "deadline_label": "Register before 10 Jan 2027, 12:00 AM IST",
+    "region": "Global",
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "AI",
+      "Web",
+      "Apps"
+    ],
+    "eligibility": "Organizer welcomes international entrants; one official Unstop listing says all, while a second lists UG/PG student categories. Non-students should confirm eligibility.",
+    "team_size": "1–4",
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-code-a-nova-1870719",
+      "https://api.unstop.com/hackathons/project-zero-2027-international-36-hour-online-hackathon-from-zero-to-startup-code-a-nova-1846518"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer describes the event as international; no specific country exclusions stated."
+    }
+  },
+  {
+    "last_verified": "2026-12-28",
+    "featured": false,
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "country": "India",
+    "city": "Pune",
+    "prize": {
+      "amount": 170000,
+      "currency": "INR",
+      "label": "₹1.7 lakh cash advertised in event-specific brochure"
+    },
+    "fee": "₹499/team early bird through 30 Dec; ₹699 thereafter",
+    "id": "ignisia-agentic-ai-pune-2027",
+    "name": "Ignisia 2027: Agentic AI Hackathon",
+    "organizer": "MIT-WPU Department of Polytechnic and Skill Development / Ignisia Club",
+    "description": "Online PPT qualifier Jan 9–13, then selected teams build fresh AI agents for assigned problems at MIT-WPU Pune from Feb 26 noon to Feb 27 noon. Live GitHub commits, jury feedback and working demo required. Finalist meals and campus stay on Feb 25 and 27 for outstation teams are included; travel is not funded. Visa invitation letters available for international finalists.",
+    "start_date": "2027-01-09",
+    "end_date": "2027-02-27",
+    "deadline": "2027-01-04T23:59:00+05:30",
+    "deadline_label": "Register by 4 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Agents"
+    ],
+    "eligibility": "Diploma, undergraduate and postgraduate students of any branch worldwide; cross-college teams allowed. College and government ID required for finalists.",
+    "team_size": "1–4",
+    "tracks": [
+      "Healthcare",
+      "Education",
+      "Agriculture",
+      "FinTech",
+      "Small business tools",
+      "Sustainability",
+      "Open innovation"
+    ],
+    "official_url": "https://ignisia.tech/events/ai-hackathon",
+    "source_urls": [
+      "https://ignisia.tech/events/ai-hackathon",
+      "https://ignisia.tech/assets/docs/Ignisia-2027-Participant-Brochure.pdf?v=8b1ee0483f",
+      "https://api.unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "International student participation confirmed; finalists must attend in Pune."
+    }
+  },
+  {
+    "last_verified": "2026-12-28",
+    "featured": false,
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "country": null,
+    "city": null,
+    "prize": {
+      "amount": 10200,
+      "currency": "USD",
+      "label": "$10,200 cash in awards; paid by check"
+    },
+    "fee": "Free",
+    "id": "ai-for-human-impact-2027",
+    "name": "AI for Human Impact",
+    "organizer": "Network for K-12 Neurodiversity Education and Advocacy (NNEA)",
+    "description": "Build an AI-powered prototype with input from at least one consenting intended user during Feb 6–12. Public GitHub, English write-up, demo video up to 3 minutes and disclosure of existing components required. Submit by end of Feb 12 Pacific Time; winners announced Feb 20.",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-12",
+    "deadline": "2027-01-16",
+    "deadline_label": "All team members register by 16 Jan 2027 (PT; hour unstated)",
+    "region": "Global",
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Accessibility"
+    ],
+    "eligibility": "High school students in grades 9–12 from anywhere; official school-issued email required; under-18 participants need guardian permission.",
+    "team_size": "2–4",
+    "tracks": [
+      "Health",
+      "Education",
+      "Accessibility and inclusion",
+      "Sustainability and community"
+    ],
+    "official_url": "https://aiforhumanimpact.devpost.com/",
+    "source_urls": [
+      "https://aiforhumanimpact.devpost.com/",
+      "https://aiforhumanimpact.devpost.com/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer welcomes high school students from any school anywhere in the world."
+    }
+  },
+  {
+    "last_verified": "2026-12-28",
+    "featured": false,
+    "added_at": "2026-12-28",
+    "updated_at": "2026-12-28",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "country": "South Africa",
+    "city": "Cape Town",
+    "prize": null,
+    "fee": "Free",
+    "id": "africa-digital-id-hackathon-2027",
+    "name": "Africa Digital ID Hackathon 2027",
+    "organizer": "Carnegie Mellon University Africa Upanzi Network / MicroSave Consulting",
+    "description": "Complete the digital ID course and submit the supplied idea template as a PDF by Feb 1. Shortlisted teams prototype Feb 20–Apr 4, then pitch regionally. Top two teams from each region earn a conditional expense-paid trip to the Cape Town continental finals in mid-June; check final dates and travel terms before planning. Other awards are conditional pre-incubation and paid-internship opportunities, not a cash pool.",
+    "start_date": "2026-12-21",
+    "end_date": "2027-06-18",
+    "deadline": "2027-02-01T23:59:00Z",
+    "deadline_label": "Submit idea by 1 Feb 2027, 11:59 PM UTC",
+    "region": "Africa",
+    "mode": "hybrid",
+    "technologies": [
+      "Digital identity",
+      "Civic technology",
+      "Software"
+    ],
+    "eligibility": "University undergraduates, graduate or doctoral students 18+ residing and enrolled in eligible African countries; refugees/asylum-seekers enrolled there may apply. At least one active female team member required.",
+    "adult_minimum": "18-plus",
+    "team_size": "2–5",
+    "tracks": [
+      "Digital identity",
+      "Healthcare",
+      "Education",
+      "Agriculture",
+      "Public services"
+    ],
+    "official_url": "https://africadigitalidhackathon2027.devpost.com/",
+    "source_urls": [
+      "https://africadigitalidhackathon2027.devpost.com/",
+      "https://africadigitalidhackathon2027.devpost.com/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "regional",
+      "allowed_countries": [
+        "Algeria",
+        "Angola",
+        "Benin",
+        "Botswana",
+        "Burkina Faso",
+        "Burundi",
+        "Cameroon",
+        "Cape Verde",
+        "Central African Republic",
+        "Chad",
+        "Comoros",
+        "Republic of the Congo",
+        "Democratic Republic of the Congo",
+        "Côte d'Ivoire",
+        "Djibouti",
+        "Egypt",
+        "Equatorial Guinea",
+        "Eritrea",
+        "Ethiopia",
+        "Gabon",
+        "Gambia",
+        "Ghana",
+        "Guinea",
+        "Guinea-Bissau",
+        "Kenya",
+        "Lesotho",
+        "Liberia",
+        "Libya",
+        "Madagascar",
+        "Malawi",
+        "Mali",
+        "Mauritania",
+        "Mauritius",
+        "Morocco",
+        "Mozambique",
+        "Namibia",
+        "Niger",
+        "Nigeria",
+        "Rwanda",
+        "São Tomé and Príncipe",
+        "Senegal",
+        "Seychelles",
+        "Sierra Leone",
+        "Somalia",
+        "South Africa",
+        "Sudan",
+        "Eswatini",
+        "Tanzania",
+        "Togo",
+        "Tunisia",
+        "Uganda",
+        "Zambia",
+        "Zimbabwe"
+      ],
+      "excluded_countries": [],
+      "notes": "Residence and university enrollment in the listed African countries are required; citizenship and refugee exceptions described in rules. Travel award limited to selected regional finalists."
     }
   }
 ]
