@@ -1,11 +1,14 @@
 import copy
 import json
+import re
+from html import unescape
+from urllib.parse import parse_qs, urlsplit
 import unittest
 from datetime import date, datetime, timezone
 from pathlib import Path
 from tempfile import TemporaryDirectory
 from unittest.mock import patch
-from scripts.catalog import ROOT, deadline_value, render, validate
+from scripts.catalog import ROOT, PAGES_URL, REPO_URL, deadline_value, render, tracked_url, validate
 
 
 class CatalogTests(unittest.TestCase):
@@ -69,6 +72,46 @@ class CatalogTests(unittest.TestCase):
                 self.assertIn('aria-labelledby="sponsor-title"', page)
                 self.assertIn('Support OpenHackathons', page)
                 self.assertLess(page.index('class="sponsor-card'), page.index('id="explore"'))
+
+    def test_utm_preserves_existing_query_and_fragment(self):
+        old = "https://example.com/events?locale=es&value=a%20b&value=c&UTM_SOURCE=old#join"
+        new = tracked_url(old)
+        self.assertTrue(new.startswith("https://example.com/events?locale=es&value=a%20b&value=c&"))
+        self.assertEqual(urlsplit(new).fragment, "join")
+        query = parse_qs(urlsplit(new).query)
+        self.assertEqual(query["value"], ["a b", "c"])
+        self.assertEqual(query["utm_source"], ["openhackathons"])
+        self.assertEqual(query["utm_medium"], ["referral"])
+        self.assertEqual(query["utm_campaign"], ["event_directory"])
+        self.assertEqual(query["utm_content"], [PAGES_URL])
+        self.assertNotIn("UTM_SOURCE", query)
+        self.assertEqual(tracked_url(new), new)
+        self.assertEqual(tracked_url("https://example.com"), tracked_url(tracked_url("https://example.com")))
+
+    def test_all_generated_event_links_are_tagged_without_polluting_canonicals(self):
+        event = copy.deepcopy(self.events[0])
+        official = "https://example.com/event?locale=es#join"
+        evidence = "https://example.com/rules?v=123"
+        event.update(official_url=official, source_urls=[official, evidence],
+                     deadline="2027-01-02", registration_status="open")
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            with patch("scripts.catalog.ROOT", root), patch("scripts.catalog.SITE", root / "site"):
+                render([event], datetime(2026, 12, 29, tzinfo=timezone.utc))
+                detail = (root / "site/events" / (event["id"] + ".html")).read_text()
+                links = [unescape(x) for x in re.findall(r'href="([^"]+)"', detail)]
+                self.assertEqual(links.count(tracked_url(official)), 2)
+                self.assertIn(tracked_url(evidence), links)
+                self.assertIn('"url": "' + official + '"', detail)
+                self.assertIn(f'rel="canonical" href="{PAGES_URL}events/{event["id"]}.html"', detail)
+                self.assertNotIn("utm_", (root / "site/sitemap.xml").read_text())
+                self.assertNotIn("utm_", (root / "site/index.html").read_text())
+                readme = (root / "README.md").read_text()
+                self.assertIn(tracked_url(official, REPO_URL), readme)
+                self.assertNotIn(f"]({official})", readme)
+                render([event], datetime(2027, 1, 3, tzinfo=timezone.utc))
+                self.assertIn(tracked_url(official, REPO_URL), (root / "README.md").read_text())
+                self.assertFalse((root / "site/events" / (event["id"] + ".html")).exists())
 
     def test_metadata_validation(self):
         for field, value in [('verification_status', 'verified-by-bot'), ('registration_status', 'maybe'), ('geographic_eligibility', {})]:
