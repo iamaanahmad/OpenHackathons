@@ -4492,5 +4492,56 @@
       "excluded_countries": [],
       "notes": "Hybrid event with a Goa finale; organizer does not state geographic restrictions."
     }
+  },
+  {
+    "id": "genesis-winter-2027",
+    "name": "SMARTSNG: GENESIS Winter 2027",
+    "organizer": "International Association of Software Developers",
+    "description": "Join a free solo or team challenge. Register by Jan 2 at noon UTC+3. Partner tasks arrive Jan 3, and results are due Jan 7 at 18:00 UTC+3. The exact task and upload format appear in the entrant dashboard at release.",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-12",
+    "deadline": "2027-01-02T12:00:00+03:00",
+    "deadline_label": "Register by 2 Jan 2027, noon UTC+3",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "AI",
+      "Product design"
+    ],
+    "eligibility": "Digital professionals worldwide may enter solo or in teams of 1–5. Organizer, jury, and relevant partner affiliates cannot compete; see official rules.",
+    "team_size": "1–5",
+    "prize": {
+      "amount": 4000,
+      "currency": "USD",
+      "label": "$4,000 cash pool across four tracks; $800 first place per track"
+    },
+    "travel_sponsorship": false,
+    "fee": "Free",
+    "tracks": [
+      "Development & Engineering",
+      "Product & Design",
+      "Data & AI",
+      "Entrepreneurship & Innovation"
+    ],
+    "official_url": "https://genesis.smartsng.dev/en",
+    "source_urls": [
+      "https://genesis.smartsng.dev/en",
+      "https://genesis.smartsng.dev/en/rules"
+    ],
+    "last_verified": "2026-12-29",
+    "featured": false,
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Official rules accept participants from any country, subject to role and partner conflicts."
+    }
   }
 ]
