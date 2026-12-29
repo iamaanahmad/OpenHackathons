@@ -131,7 +131,11 @@ def render(events, as_of):
     readme += ["## Recently added", "", ", ".join(f'[{e["name"]}]({tracked_url(e["official_url"], REPO_URL)})' for e in active if e["added_at"] >= (today - timedelta(days=7)).isoformat()) or "No entries this week.", "", "## Closing soon", "", ", ".join(f'[{e["name"]}]({tracked_url(e["official_url"], REPO_URL)})' for e in active if deadline_value(e["deadline"]) <= as_of + timedelta(days=7)) or "No deadlines within seven days.", "", "## High prize", "", ", ".join(f'[{e["name"]}]({tracked_url(e["official_url"], REPO_URL)})' for e in active if e["prize"] and e["prize"]["currency"] == "USD" and e["prize"]["amount"] >= 25000) or "No verified high-prize entries.", "", "## Travel sponsored", "", ", ".join(f'[{e["name"]}]({tracked_url(e["official_url"], REPO_URL)})' for e in active if e["travel_sponsorship"] is True) or "No verified travel offers yet.", "", "## Contribute", "", "Add or correct an event in [`data/events.json`](data/events.json). Include an official source. See [CONTRIBUTING.md](CONTRIBUTING.md).", "", "## Data and license", "", "Event links include OpenHackathons referral UTM tags; catalog data and canonical links stay untagged. The repository code and original text use the MIT License. See [LICENSE](LICENSE).", ""]
     readme += ["## Build evidence", "", "[Five finished builds and dated link checks](https://with.md/s/ooxjrl5a). Four of eight original proof links worked on 19 December 2026; check the index's status notes for older links.", ""]
     if expired:
-        readme += ["## Archive", "", ", ".join(f'[{e["name"]}]({tracked_url(e["official_url"], REPO_URL)})' for e in expired), ""]
+        readme += ["## Past events", "", "These listings have passed their recorded entry deadlines or closed registration.", ""]
+        readme += ["| Recorded deadline | Hackathon | Official source |", "|---|---|---|"]
+        for e in expired:
+            readme.append(f'| {e["deadline"][:10]} | {e["name"]} | [Organizer]({tracked_url(e["official_url"], REPO_URL)}) |')
+        readme.append("")
     (ROOT / "README.md").write_text("\n".join(readme), encoding="utf-8")
     SITE.mkdir(exist_ok=True)
     app_version = hashlib.sha256((Path(__file__).resolve().parents[1] / "site" / "app.js").read_bytes()).hexdigest()[:12]
