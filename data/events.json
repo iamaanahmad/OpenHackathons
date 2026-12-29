@@ -4441,5 +4441,56 @@
     "verification_status": "verified",
     "registration_status": "open",
     "travel_sponsorship": null
+  },
+  {
+    "id": "susegad-sprint-goa-2027",
+    "name": "Susegad Sprint 2027",
+    "organizer": "Diecaste",
+    "description": "Hybrid sprint with an online build phase and an in-person Goa finale. Themes include Smart Tourism, Nomad OS, and Eco-Innovation. Registration opens January 1; the organizer lists swag and AI credits, not a confirmed cash prize.",
+    "start_date": "2027-04-22",
+    "end_date": "2027-05-14",
+    "deadline": "2027-04-21T23:59:00+05:30",
+    "deadline_label": "Register by 21 Apr 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": null,
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "AI",
+      "Tourism"
+    ],
+    "eligibility": "Team size 1–4. Detailed age, student, and residency rules are not published.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 1000,
+      "currency": "USD",
+      "label": "$1,000 listed as swag and AI credits; cash not confirmed"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Smart Tourism",
+      "Nomad OS",
+      "Eco-Innovation"
+    ],
+    "official_url": "https://susegad-sprint-1.devfolio.co/",
+    "source_urls": [
+      "https://susegad-sprint-1.devfolio.co/",
+      "https://susegad-sprint-1.devfolio.co/schedule",
+      "https://susegad-sprint-1.devfolio.co/prizes"
+    ],
+    "last_verified": "2026-12-29",
+    "featured": false,
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Hybrid event with a Goa finale; organizer does not state geographic restrictions."
+    }
   }
 ]
