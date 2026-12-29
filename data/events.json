@@ -924,7 +924,7 @@
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-15",
@@ -1093,7 +1093,7 @@
     "id": "govtech-match-ai-2027",
     "name": "GovTech Match AI Hackathon",
     "organizer": "Red de Innovación Local (RIL)",
-    "description": "Build a Kaggle-hosted agent with open models and anonymized data to help Latin American local governments find relevant GovTech solutions.",
+    "description": "Build a Kaggle-hosted agent with open models and anonymized data to help Latin American local governments find relevant GovTech solutions. Top three projects presented to local governments, promoted by RIL and receive Google.org swag; no cash prizes.",
     "start_date": "2026-12-09",
     "end_date": "2027-01-31",
     "deadline": "2027-01-31",
@@ -1121,10 +1121,10 @@
       "https://www.kaggle.com/competitions/gov-tech-match-ai-hackaton",
       "https://govtechconnect.org/en/novedades/we-launched-the-govtech-match-ai-hackathon-a-challenge-to-build-an-ai-agent-that-connects-local-governments-with-govtech-solutions"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-29",
     "verification_status": "verified",
     "registration_status": "unknown",
     "geographic_eligibility": {
@@ -1165,12 +1165,12 @@
     "official_url": "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-16",
-    "updated_at": "2026-12-16",
+    "updated_at": "2026-12-29",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "source_urls": [
       "https://api.unstop.com/hackathons/buildwithbold-india-2026-national-hackathon-buildx-1832178"
     ],
@@ -1304,7 +1304,7 @@
     "official_url": "https://sunnyhacks-jan-2027.devpost.com/",
     "city": null,
     "travel_sponsorship": null,
-    "last_verified": "2026-12-20",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-16",
     "updated_at": "2026-12-16",
@@ -1403,7 +1403,7 @@
       "https://hax.baby/clone",
       "https://api.unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
     ],
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-17",
@@ -1908,7 +1908,7 @@
     }
   },
   {
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-21",
     "updated_at": "2026-12-23",
@@ -2735,7 +2735,7 @@
       "notes": "Organizer welcomes anyone aged 18+; no explicit residency rule, must attend in Rajpura."
     },
     "adult_minimum": "18-plus",
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-25",
     "updated_at": "2026-12-25",
@@ -3004,21 +3004,21 @@
     "registration_status": "open"
   },
   {
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-26",
-    "updated_at": "2026-12-26",
+    "updated_at": "2026-12-29",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "unknown",
     "travel_sponsorship": null,
     "id": "hacksprint-3-coimbatore-2027",
     "name": "HackSprint 3.0",
     "organizer": "KAHE Department of CSE and Metaverse Students Association",
-    "description": "Submit a project idea PPT online before the cutoff. Shortlist announcement Jan 4; selected teams build a fresh solution in 36 hours at KAHE, Eachanari, on Feb 5–6. Disclose pre-existing components. Finalist fee includes meals; optional lodging is available for Feb 4 and 6 only.",
+    "description": "Devfolio now lists a Dec 29 registration cutoff; organizer FAQ still says Dec 28 for registration and idea submission. Confirm availability before applying. Shortlist announcement Jan 4; selected teams build a fresh solution in 36 hours at KAHE, Eachanari, on Feb 5–6. Finalist fee includes meals; optional lodging is available for Feb 4 and 6 only.",
     "start_date": "2027-02-05",
     "end_date": "2027-02-06",
-    "deadline": "2026-12-28T23:59:00+05:30",
-    "deadline_label": "Register and submit idea by 28 Dec 2026, 11:59 PM IST",
+    "deadline": "2026-12-29T23:59:00+05:30",
+    "deadline_label": "Devfolio lists 29 Dec 2026, 11:59 PM IST; organizer FAQ still says 28 Dec",
     "region": "Asia",
     "country": "India",
     "city": "Coimbatore",
@@ -3449,7 +3449,7 @@
     }
   },
   {
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-29",
     "featured": false,
     "added_at": "2026-12-27",
     "updated_at": "2026-12-27",
@@ -4039,5 +4039,407 @@
       "excluded_countries": [],
       "notes": "Residence and university enrollment in the listed African countries are required; citizenship and refugee exceptions described in rules. Travel award limited to selected regional finalists."
     }
+  },
+  {
+    "id": "iaai-agriculture-ai-2027",
+    "name": "IAAI Agriculture AI Hackathon",
+    "organizer": "Institute of Agriculture and Artificial Intelligence, MBZUAI",
+    "description": "Develop AI that helps smallholders act on advice: specialized agricultural skills, tools supporting women farmers, or checks that catch unsafe or impractical AI guidance. Build Jan 27–28; submit demo, README and farmer-impact summary. Top three teams invited to Abu Dhabi with up to $3,000/$3,000/$2,000 travel and participation support for March conference; eligible members considered for internships.",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-28",
+    "deadline": "2027-01-19T23:59:00+04:00",
+    "deadline_label": "Register team by 19 Jan 2027, 11:59 PM GST (UTC+4)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "AI agents",
+      "Responsible AI",
+      "Agriculture"
+    ],
+    "eligibility": "Students, professionals, developers, researchers and domain experts interested in helping farmers. No age or residency restriction stated. In-person attendance not required for hackathon.",
+    "team_size": "2–5",
+    "prize": {
+      "amount": 11500,
+      "currency": "USD",
+      "label": "$11,500 advertised prize pool; winner travel support separately stated"
+    },
+    "fee": null,
+    "tracks": [
+      "Agents in action",
+      "She leads the field",
+      "Safeguard in the field"
+    ],
+    "official_url": "https://mbzuai.ac.ae/research/our-institutes-centers/institute-agriculture-artificial-intelligence/iaai-hackathon",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizers welcome everyone; primarily online. Confirm any form-specific restrictions."
+    },
+    "source_urls": [
+      "https://mbzuai.ac.ae/research/our-institutes-centers/institute-agriculture-artificial-intelligence/iaai-hackathon"
+    ],
+    "last_verified": "2026-12-29",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null
+  },
+  {
+    "id": "spacebridge-youth-space-2027",
+    "name": "SpaceBridge 2026/27 Global Youth Space Innovation Hackathon",
+    "organizer": "SpaceBridge / Meta-Create / Starburst Aerospace",
+    "description": "Apply individually; online preliminary Jan 16–17, mentoring through early February, selected crews must attend Singapore final Feb 22–24 and may present at Space Summit Feb 25–26. Finalists receive partial travel and accommodation subsidies; amounts communicated after selection. Check application availability in account.",
+    "start_date": "2027-01-16",
+    "end_date": "2027-02-26",
+    "deadline": "2026-12-30T23:00:00+08:00",
+    "deadline_label": "Apply by 30 Dec 2026, 11 PM SGT",
+    "region": "Asia",
+    "country": "Singapore",
+    "city": "Singapore",
+    "mode": "hybrid",
+    "technologies": [
+      "Space technology",
+      "Innovation"
+    ],
+    "eligibility": "18+ currently enrolled in tertiary education in Singapore or elsewhere in Asia. Any major; individual applications. Crews of 5 may include at most 3 of one nationality, crews of 6 at most 4.",
+    "adult_minimum": "18-plus",
+    "team_size": "5–6; apply solo or with friends",
+    "prize": null,
+    "fee": "Free",
+    "tracks": [
+      "Space innovation",
+      "Entrepreneurship"
+    ],
+    "official_url": "https://www.spacebridge-sg.com/",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "regional",
+      "allowed_countries": [
+        "Afghanistan",
+        "Armenia",
+        "Azerbaijan",
+        "Bahrain",
+        "Bangladesh",
+        "Bhutan",
+        "Brunei",
+        "Cambodia",
+        "China",
+        "Cyprus",
+        "Georgia",
+        "India",
+        "Indonesia",
+        "Iran",
+        "Iraq",
+        "Israel",
+        "Japan",
+        "Jordan",
+        "Kazakhstan",
+        "Kuwait",
+        "Kyrgyzstan",
+        "Laos",
+        "Lebanon",
+        "Malaysia",
+        "Maldives",
+        "Mongolia",
+        "Myanmar",
+        "Nepal",
+        "North Korea",
+        "Oman",
+        "Pakistan",
+        "Palestine",
+        "Philippines",
+        "Qatar",
+        "Saudi Arabia",
+        "Singapore",
+        "South Korea",
+        "Sri Lanka",
+        "Syria",
+        "Taiwan",
+        "Tajikistan",
+        "Thailand",
+        "Timor-Leste",
+        "Turkmenistan",
+        "Türkiye",
+        "United Arab Emirates",
+        "Uzbekistan",
+        "Vietnam",
+        "Yemen"
+      ],
+      "excluded_countries": [],
+      "notes": "Any tertiary institution in Asia qualifies, based on study location rather than citizenship; country list is not exhaustive. Finalists must travel to Singapore."
+    },
+    "source_urls": [
+      "https://www.spacebridge-sg.com/"
+    ],
+    "last_verified": "2026-12-29",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "verification_status": "verified",
+    "travel_sponsorship": null
+  },
+  {
+    "id": "ukraine-ai-govtech-tallinn-2027",
+    "name": "AI/GovTech Hackathon for Ukraine",
+    "organizer": "Civitta / Estonian Centre for International Development",
+    "description": "Build tools for Ukrainian public institutions with mentors and need owners in Tallinn. Selected two solutions receive a 90-day follow-up mentoring and implementation plan, not a guaranteed pilot. Travel, lodging and insurance support for 20 participants from Ukraine only.",
+    "start_date": "2027-01-27",
+    "end_date": "2027-01-29",
+    "deadline": "2027-01-13",
+    "deadline_label": "Apply by 13 Jan 2027 (time unstated)",
+    "region": "Europe",
+    "country": "Estonia",
+    "city": "Tallinn",
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "GovTech",
+      "Public services"
+    ],
+    "eligibility": "Students, early-career specialists, technical experts, company and public-sector representatives; organizers prioritize Estonia, Ukraine and Nordic-Baltic / Digital Nations states, and mention other countries. Apply individually.",
+    "team_size": "4–6, assigned; at least one Ukrainian participant",
+    "prize": null,
+    "fee": null,
+    "tracks": [
+      "GovTech",
+      "Public-sector AI"
+    ],
+    "official_url": "https://www.justdigi.ee/en/aigovtech-hackathon-ukraine",
+    "geographic_eligibility": {
+      "scope": "regional",
+      "allowed_countries": [
+        "Estonia",
+        "Ukraine",
+        "Denmark",
+        "Finland",
+        "Iceland",
+        "Latvia",
+        "Lithuania",
+        "Norway",
+        "Sweden"
+      ],
+      "excluded_countries": [],
+      "notes": "Organizer targets Estonia, Ukraine, Nordic-Baltic and Digital Nations countries; other countries mentioned without precise scope. Confirm eligibility outside named countries."
+    },
+    "source_urls": [
+      "https://www.justdigi.ee/en/aigovtech-hackathon-ukraine"
+    ],
+    "last_verified": "2026-12-29",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null
+  },
+  {
+    "id": "bittensor-global-hackathon-2026",
+    "name": "2026 Bittensor Global Hackathon",
+    "organizer": "Federation",
+    "description": "Build decentralized AI subnets, Bittensor developer tooling or applications using subnet inference. Submit open-source repo, working prototype, demo and short pitch; subnet track requires live testnet NetUID. Disclosed prior work is allowed, but only substantial new work is judged. USDC payouts subject to KYC and sanctions checks; incubation consideration is conditional.",
+    "start_date": "2026-11-27",
+    "end_date": "2027-01-19",
+    "deadline": "2027-01-19T23:59:00+08:00",
+    "deadline_label": "Register and submit by 19 Jan 2027, 11:59 PM UTC+8",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Bittensor",
+      "Decentralized AI",
+      "Web3",
+      "Developer tools"
+    ],
+    "eligibility": "Worldwide builders 18+, subject to applicable laws and sanctions. One team and project per person; organizer, judge and host staff prize restrictions apply.",
+    "adult_minimum": "18-plus",
+    "team_size": "1–5",
+    "prize": {
+      "amount": 17000,
+      "currency": "USD",
+      "label": "$17,000 prize value paid in USDC; conditional incubation consideration"
+    },
+    "fee": null,
+    "tracks": [
+      "Build a Subnet",
+      "Developer Tools & Infrastructure",
+      "Build with Bittensor Subnets"
+    ],
+    "official_url": "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide subject to applicable laws and sanctions; check payout eligibility."
+    },
+    "source_urls": [
+      "https://www.hackquest.io/hackathons/2026-Bittensor-Global-Hackathon"
+    ],
+    "last_verified": "2026-12-29",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null
+  },
+  {
+    "id": "bnb-privacy-hackathon-2027",
+    "name": "BNB Chain Privacy Hackathon",
+    "organizer": "BNB Chain",
+    "description": "Build user-centered confidentiality features for BNB Chain across nine partner tracks. Submit codebase, app website, product-introduction X post and video pitch; each partner has specific SDK, demo and eligibility requirements. Prize forms differ by track, including cUSDT, and base prize allocations may depend on entry quality.",
+    "start_date": "2026-12-15",
+    "end_date": "2027-01-15",
+    "deadline": "2027-01-15T23:59:00Z",
+    "deadline_label": "Submit by 15 Jan 2027, 11:59 PM UTC; check track-specific rules",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "BNB Chain",
+      "Solidity",
+      "Privacy",
+      "Web3"
+    ],
+    "eligibility": "Public online builder challenge; age, country and team-size constraints not stated centrally. Check selected partner track and local rules.",
+    "team_size": null,
+    "prize": {
+      "amount": 65000,
+      "currency": "USD",
+      "label": "$65,000 advertised base prize value across nine partner tracks; payout forms vary"
+    },
+    "fee": null,
+    "tracks": [
+      "Confidential intents",
+      "Confidential finance",
+      "Private payments",
+      "Wallet and network privacy",
+      "Privacy-preserving token launches"
+    ],
+    "official_url": "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+    "source_urls": [
+      "https://www.hackquest.io/hackathons/BNB-Privacy-Hackathon",
+      "https://www.bnbchain.org/en/blog/introducing-the-bnb-chain-privacy-hackathon-with-65-000-in-base-prizes"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Online globally advertised; formal eligible countries and payout restrictions not verified."
+    },
+    "last_verified": "2026-12-29",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null
+  },
+  {
+    "id": "gnec-winter-hackathon-2027",
+    "name": "GNEC Hackathon 2027 Winter",
+    "organizer": "Global NGO Executive Committee",
+    "description": "Build a new project around SDG 13 Climate Action. Submit a public 2–5-minute video and source-code ZIP or product/business-plan PDF. Open-source licensing required; cross-submissions, resubmissions, prior work and advertising existing businesses prohibited. Winners may receive NGO internship opportunities; not guaranteed UN employment.",
+    "start_date": "2027-01-26",
+    "end_date": "2027-03-26",
+    "deadline": "2027-03-26T12:00:00-04:00",
+    "deadline_label": "Submit by 26 Mar 2027, noon EDT; separate registration cutoff unstated",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "Software",
+      "Data",
+      "Climate technology"
+    ],
+    "eligibility": "Devpost lists students aged 13+, no companies or professional organizations. Organizer rules are broader; follow the stricter platform restrictions.",
+    "team_size": "Up to 5",
+    "prize": {
+      "amount": 700,
+      "currency": "USD",
+      "label": "$700 cash plus conditional NGO internship opportunities"
+    },
+    "fee": null,
+    "tracks": [
+      "Climate Action",
+      "Sustainability",
+      "Social impact"
+    ],
+    "official_url": "https://gnec-hackathon-2027-winter.devpost.com/",
+    "source_urls": [
+      "https://gnec-hackathon-2027-winter.devpost.com/",
+      "https://gnec-hackathon-2027-winter.devpost.com/rules",
+      "https://gnec-hackathon-2027-winter.devpost.com/details/dates"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "All countries/territories except Devpost standard exceptions; check platform terms."
+    },
+    "last_verified": "2026-12-29",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null
+  },
+  {
+    "id": "csaic-hack-ai-thon-2027",
+    "name": "CSAIC Hack-AI-Thon",
+    "organizer": "CSAIC",
+    "description": "Five-day school-student AI hackathon. Create a new AI/ML solution for education, environment or society; submit Devpost write-up, short demo and public code repository. Existing libraries and APIs allowed with disclosure. Noncash awards include Amazon.in gift cards and AI credits.",
+    "start_date": "2027-01-20",
+    "end_date": "2027-01-24",
+    "deadline": "2027-01-24T23:59:00+05:30",
+    "deadline_label": "Submit by 24 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AI",
+      "Machine learning"
+    ],
+    "eligibility": "School students in India, grades 8–12 and ages 13–18 per Devpost. Guardian permission required if under 18.",
+    "team_size": "1–3",
+    "prize": null,
+    "fee": null,
+    "tracks": [
+      "AI for Education",
+      "AI for Environment",
+      "AI for Society"
+    ],
+    "official_url": "https://csaic-hackaithon.devpost.com/",
+    "source_urls": [
+      "https://csaic-hackaithon.devpost.com/",
+      "https://csaic-hackaithon.devpost.com/rules",
+      "https://csaic-hackaithon.devpost.com/details/dates",
+      "https://csaic-hack-ai-thon.vercel.app/"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "Indian school students only per organizer."
+    },
+    "last_verified": "2026-12-29",
+    "added_at": "2026-12-29",
+    "updated_at": "2026-12-29",
+    "featured": false,
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null
   }
 ]
