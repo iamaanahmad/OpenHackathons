@@ -810,7 +810,7 @@
     "id": "aicd-global-app-agent-2027",
     "name": "AICD Global Hackathon 2027: App + Agent",
     "organizer": "AI Community Days",
-    "description": "Apply with an app and AI-agent idea. Start building at Jan 16 kickoff; submit by Feb 7, 11:59 PM Paris time. Use only public or synthetic data; no real-world actions in demo. Country and continental winners advance toward Apr 24 global final. Trophy, certificates and recognition; no cash prize confirmed.",
+    "description": "Apply with an app and AI-agent idea. Start building at Jan 16 kickoff; submit by Feb 7, 11:59 PM Paris time. Use only public or synthetic data and keep a person in control. April 24 global final. Trophy, certificates, recognition and optional Adaption partner prize ($1,000 credits per winning team member plus access and swag); no cash prize confirmed.",
     "start_date": "2027-01-16",
     "end_date": "2027-04-24",
     "deadline": "2027-01-05T23:59:00+01:00",
@@ -837,10 +837,10 @@
       "https://aicommunitydays.ai/hackathon",
       "https://aicommunitydays.ai/hackathon/rules"
     ],
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-30",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -924,7 +924,7 @@
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-15",
@@ -1403,7 +1403,7 @@
       "https://hax.baby/clone",
       "https://api.unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
     ],
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-17",
     "updated_at": "2026-12-17",
@@ -1514,7 +1514,7 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-18",
     "updated_at": "2026-12-28",
@@ -1908,7 +1908,7 @@
     }
   },
   {
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-21",
     "updated_at": "2026-12-23",
@@ -2104,7 +2104,7 @@
     }
   },
   {
-    "last_verified": "2026-12-22",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-22",
     "updated_at": "2026-12-22",
@@ -2344,21 +2344,21 @@
     }
   },
   {
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-24",
-    "updated_at": "2026-12-24",
+    "updated_at": "2026-12-30",
     "verification_status": "verified",
     "registration_status": "open",
     "travel_sponsorship": false,
     "id": "india-ai-fest-corporate-hackathon-2027",
     "name": "India AI Fest 2027 – Corporate AI Hackathon",
     "organizer": "Internet and Mobile Association of India (IAMAI)",
-    "description": "Choose one of seven challenges listed on the event site and submit a 2–3 slide proposal; existing early products/prototypes may be refined. Unstop shows Jan 2 registration; organizer site lists Jan 20 application deadline and Jan 8 AMA. Use earlier cutoff. Prototype due Feb 10; finalists present at Bengaluru on Feb 17 at their own expense. Prizes not announced; pilots or adoption are possible, not guaranteed.",
+    "description": "Choose a corporate challenge and submit a 2–3 slide proposal; existing early products or prototypes may be refined. Unstop now shows Jan 9 registration and Jan 10 idea submission (both 11:59 PM IST); organizer still lists Jan 20 application deadline and Jan 8 AMA. Use earlier portal dates. Organizer lists nine challenges; Unstop inconsistently refers to nine or eleven. Prototype due Feb 10; finalists present in Bengaluru Feb 17 at their own expense. No confirmed cash prizes; pilots are possible, not guaranteed.",
     "start_date": "2026-12-21",
     "end_date": "2027-02-17",
-    "deadline": "2027-01-02T23:59:00+05:30",
-    "deadline_label": "Register by 2 Jan 2027, 11:59 PM IST (Unstop)",
+    "deadline": "2027-01-09T23:59:00+05:30",
+    "deadline_label": "Register by 9 Jan 2027, 11:59 PM IST (Unstop); deck due 10 Jan",
     "region": "Asia",
     "country": "India",
     "city": "Bengaluru",
@@ -2379,6 +2379,8 @@
       "Regional dubbing",
       "Small-business AI",
       "Supply-demand matching",
+      "Commerce agent promise assurance",
+      "Commerce exception resolution",
       "Model security",
       "Inference monitoring"
     ],
@@ -2735,7 +2737,7 @@
       "notes": "Organizer welcomes anyone aged 18+; no explicit residency rule, must attend in Rajpura."
     },
     "adult_minimum": "18-plus",
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-25",
     "updated_at": "2026-12-25",
@@ -3004,17 +3006,17 @@
     "registration_status": "open"
   },
   {
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-26",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "closed",
     "travel_sponsorship": null,
     "id": "hacksprint-3-coimbatore-2027",
     "name": "HackSprint 3.0",
     "organizer": "KAHE Department of CSE and Metaverse Students Association",
-    "description": "Devfolio now lists a Dec 29 registration cutoff; organizer FAQ still says Dec 28 for registration and idea submission. Confirm availability before applying. Shortlist announcement Jan 4; selected teams build a fresh solution in 36 hours at KAHE, Eachanari, on Feb 5–6. Finalist fee includes meals; optional lodging is available for Feb 4 and 6 only.",
+    "description": "Devfolio registration ended Dec 29, with organizer FAQ listing Dec 28 for registration and idea submission. Shortlist announcement Jan 4; selected teams build a fresh solution in 36 hours at KAHE, Eachanari, Feb 5–6. Finalist fee includes meals; optional lodging is available for Feb 4 and 6 only.",
     "start_date": "2027-02-05",
     "end_date": "2027-02-06",
     "deadline": "2026-12-29T23:59:00+05:30",
@@ -3449,17 +3451,17 @@
     }
   },
   {
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-27",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-30",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "unknown",
     "travel_sponsorship": null,
     "id": "stellar-hacks-full-orbit-2026",
     "name": "Stellar Hacks: Full Orbit",
     "organizer": "Stellar / DoraHacks",
-    "description": "Build a working Stellar application, using Soroban or other Stellar tooling; open theme including payments, developer tools, agents and games. Prize distributed in XLM, not cash. DoraHacks newsletter and Rise In list Dec 29; confirm exact time and full rules on DoraHacks before entering.",
+    "description": "Build on Stellar using Soroban or other Stellar tooling; open themes include payments, developer tools, agents and games. Rise In and DoraHacks newsletter list Dec 29, but Rise In still displays an application button and exact cutoff is not confirmed; listed date has passed. Prize distributed in XLM, not cash.",
     "start_date": "2026-12-14",
     "end_date": "2026-12-29",
     "deadline": "2026-12-29",
@@ -3834,10 +3836,10 @@
     }
   },
   {
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-30",
     "featured": false,
     "added_at": "2026-12-28",
-    "updated_at": "2026-12-28",
+    "updated_at": "2026-12-30",
     "verification_status": "verified",
     "registration_status": "open",
     "travel_sponsorship": null,
@@ -3848,15 +3850,15 @@
       "currency": "INR",
       "label": "₹1.7 lakh cash advertised in event-specific brochure"
     },
-    "fee": "₹499/team early bird through 30 Dec; ₹699 thereafter",
+    "fee": "Organizer advertises ₹499/team through 2 Jan, ₹699 thereafter; Unstop currently shows ₹699; check checkout",
     "id": "ignisia-agentic-ai-pune-2027",
     "name": "Ignisia 2027: Agentic AI Hackathon",
     "organizer": "MIT-WPU Department of Polytechnic and Skill Development / Ignisia Club",
-    "description": "Online PPT qualifier Jan 9–13, then selected teams build fresh AI agents for assigned problems at MIT-WPU Pune from Feb 26 noon to Feb 27 noon. Live GitHub commits, jury feedback and working demo required. Finalist meals and campus stay on Feb 25 and 27 for outstation teams are included; travel is not funded. Visa invitation letters available for international finalists.",
-    "start_date": "2027-01-09",
+    "description": "Problems released Jan 3, online PPT qualifier Jan 14–19, results Jan 20 per organizer. Unstop still closes Jan 4, earlier than website Jan 6; use earlier cutoff. Finalists build fresh agents in Pune Feb 26 noon–Feb 27 noon, with live GitHub commits, jury feedback and demo. Meals and campus stay for outstation finalists included; travel is not funded. Visa invitation letters available for international finalists.",
+    "start_date": "2027-01-14",
     "end_date": "2027-02-27",
     "deadline": "2027-01-04T23:59:00+05:30",
-    "deadline_label": "Register by 4 Jan 2027, 11:59 PM IST",
+    "deadline_label": "Register by 4 Jan 2027, 11:59 PM IST (Unstop); site says 6 Jan",
     "region": "Asia",
     "mode": "hybrid",
     "technologies": [
@@ -3878,7 +3880,8 @@
     "source_urls": [
       "https://ignisia.tech/events/ai-hackathon",
       "https://ignisia.tech/assets/docs/Ignisia-2027-Participant-Brochure.pdf?v=8b1ee0483f",
-      "https://api.unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169"
+      "https://api.unstop.com/hackathons/agentic-ai-hackathon-ignisia27-mit-wpu-international-tech-fest-ignisia-international-tech-fest-mit-world-peac-1882169",
+      "https://ignisia.tech/"
     ],
     "geographic_eligibility": {
       "scope": "global",
@@ -4044,7 +4047,7 @@
     "id": "iaai-agriculture-ai-2027",
     "name": "IAAI Agriculture AI Hackathon",
     "organizer": "Institute of Agriculture and Artificial Intelligence, MBZUAI",
-    "description": "Develop AI that helps smallholders act on advice: specialized agricultural skills, tools supporting women farmers, or checks that catch unsafe or impractical AI guidance. Build Jan 27–28; submit demo, README and farmer-impact summary. Top three teams invited to Abu Dhabi with up to $3,000/$3,000/$2,000 travel and participation support for March conference; eligible members considered for internships.",
+    "description": "Develop AI that helps smallholders act on advice: specialized agricultural skills, tools supporting women farmers, or checks that catch unsafe or impractical AI guidance. Register via the linked form; confirm individual teammate registration there. Build Jan 27–28; submit demo, README and farmer-impact summary. Top three teams invited to Abu Dhabi with up to $3,000/$3,000/$2,000 travel and participation support for March conference; eligible members considered for internships.",
     "start_date": "2027-01-27",
     "end_date": "2027-01-28",
     "deadline": "2027-01-19T23:59:00+04:00",
@@ -4080,11 +4083,12 @@
       "notes": "Organizers welcome everyone; primarily online. Confirm any form-specific restrictions."
     },
     "source_urls": [
-      "https://mbzuai.ac.ae/research/our-institutes-centers/institute-agriculture-artificial-intelligence/iaai-hackathon"
+      "https://mbzuai.ac.ae/research/our-institutes-centers/institute-agriculture-artificial-intelligence/iaai-hackathon",
+      "https://forms.cloud.microsoft/r/kXMDDc0v2U"
     ],
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "added_at": "2026-12-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-30",
     "featured": false,
     "verification_status": "verified",
     "registration_status": "open",
@@ -4177,7 +4181,7 @@
     "source_urls": [
       "https://www.spacebridge-sg.com/"
     ],
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-30",
     "added_at": "2026-12-29",
     "updated_at": "2026-12-29",
     "featured": false,
@@ -4543,5 +4547,218 @@
       "excluded_countries": [],
       "notes": "Official rules accept participants from any country, subject to role and partner conflicts."
     }
+  },
+  {
+    "id": "foss-hack-india-2027",
+    "name": "FOSS Hack 2027",
+    "organizer": "FOSS United",
+    "description": "Registrations open Jan 15; each member registers by Feb 15. Participate online or at optional local venues. Start a new open project, improve an existing project (including your own), or contribute to a partner problem. Only February work counts; keep verifiable history, use an open license, and submit by Feb 28 at 6 PM IST with documentation and a demo of up to five minutes. AI assistance requires disclosure and prompt logs; read AI policy.",
+    "start_date": "2027-02-01",
+    "end_date": "2027-02-28",
+    "deadline": "2027-02-15",
+    "deadline_label": "Registration opens 15 Jan; register by 15 Feb 2027 (time not stated)",
+    "region": "Asia",
+    "country": "India",
+    "city": null,
+    "mode": "hybrid",
+    "technologies": [
+      "Open source",
+      "Software",
+      "Open hardware",
+      "Design",
+      "Open data"
+    ],
+    "eligibility": "Indian nationals with valid bank account and PAN; all disciplines welcome. Mentors and judges may participate but are ineligible for prizes.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 500000,
+      "currency": "INR",
+      "label": "₹5 lakh cash pool across tracks; individual amounts TBA"
+    },
+    "fee": null,
+    "travel_sponsorship": null,
+    "tracks": [
+      "Open Software",
+      "Open Hardware",
+      "Design",
+      "Open Knowledge and Commons",
+      "Other"
+    ],
+    "official_url": "https://fossunited.org/fosshack/2027",
+    "source_urls": [
+      "https://fossunited.org/fosshack/2027",
+      "https://fossunited.org/fosshack/rules",
+      "https://docs.fossunited.org/fosshack-ai-usage/",
+      "https://forum.fossunited.org/t/foss-hack-2027-is-coming-in-february-2027/9757"
+    ],
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "Indian nationality, bank account and PAN required; remote participation is allowed. Registration begins Jan 15."
+    },
+    "last_verified": "2026-12-30",
+    "added_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "featured": false,
+    "verification_status": "verified"
+  },
+  {
+    "id": "ieee-ies-generative-ai-challenge-2027",
+    "name": "IEEE IES Generative AI Challenge 2027",
+    "organizer": "IEEE Industrial Electronics Society",
+    "description": "Submit an initial GenAI idea by Jan 31; selected teams work with optional mentors from Feb 15 to June 30, developing experiments and an original IEEE-format research paper (up to six pages). Provisional milestones Mar 22, May 10 and Jun 30. Papers are peer-reviewed for IRAI 2027 in Colombo Nov 17–20; publication is sponsored for accepted hackathon papers, not guaranteed. Minimum six winning teams receive travel reimbursement grants ($2,000 each for top three; $1,000 each for next three), generally one representative per team. Author registration is not covered and at least one member must join IEEE to process grant reimbursement.",
+    "start_date": "2027-02-15",
+    "end_date": "2027-11-20",
+    "deadline": "2027-01-31",
+    "deadline_label": "Register and submit proposal by 31 Jan 2027 (time not stated)",
+    "region": "Global",
+    "country": "Sri Lanka",
+    "city": "Colombo",
+    "mode": "hybrid",
+    "technologies": [
+      "Generative AI",
+      "IoT",
+      "Responsible AI",
+      "AI agents"
+    ],
+    "eligibility": "Anyone 18+ worldwide, students or professionals. IEEE membership not needed to enter. Original work addressing industrial/IoT challenges; shortlisted teams commit to February–June development.",
+    "team_size": "1–5",
+    "prize": {
+      "amount": 9000,
+      "currency": "USD",
+      "label": "At least $9,000 total conditional travel grants across six teams; not cash prizes"
+    },
+    "fee": "Free participation; conference author registration paid by authors",
+    "travel_sponsorship": true,
+    "tracks": [
+      "Industrial GenAI",
+      "Human-machine collaboration",
+      "Quality and anomaly detection",
+      "Energy",
+      "Predictive maintenance",
+      "Responsible AI"
+    ],
+    "official_url": "https://ai.ieee-ies.org/",
+    "source_urls": [
+      "https://ai.ieee-ies.org/",
+      "https://ai.ieee-ies.org/rules-and-guidelines/index.html",
+      "https://ai.ieee-ies.org/timeline/index.html",
+      "https://ai.ieee-ies.org/qa/index.html"
+    ],
+    "adult_minimum": "18-plus",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide research challenge; conference presentation options follow IRAI guidelines. Travel grants are conditional."
+    },
+    "last_verified": "2026-12-30",
+    "added_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "featured": false,
+    "verification_status": "verified"
+  },
+  {
+    "id": "aiconometrics-bocconi-2027",
+    "name": "The AI.conometrics Challenge",
+    "organizer": "Bocconi University AISS and Undergraduate School",
+    "description": "Create an original empirical economics paper in a 48-hour remote slot between Jan 16 and Feb 17, with AI only as permitted by the rulebook. Ten finalists advance to a new research challenge in Milan Apr 15–17. Finalists receive two hotel nights and specified meals; travel and visa expenses are self-funded. Prize includes a monetary component, possible journal publication and other benefits.",
+    "start_date": "2027-01-16",
+    "end_date": "2027-04-17",
+    "deadline": "2027-01-15T23:59:00+01:00",
+    "deadline_label": "Register by 15 Jan 2027, 11:59 PM CET",
+    "region": "Europe",
+    "country": "Italy",
+    "city": "Milan",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "Data science",
+      "Econometrics"
+    ],
+    "eligibility": "Exactly three students from the same higher education institution located in a Council of Europe member state. Third year of three-year bachelor degree, third or fourth year of four-year bachelor degree, or master students. PhD students ineligible.",
+    "team_size": "3",
+    "prize": {
+      "amount": 5000,
+      "currency": "EUR",
+      "label": "€5,000 advertised combined value; cash component not specified"
+    },
+    "fee": "Free",
+    "travel_sponsorship": false,
+    "tracks": [
+      "Applied economics",
+      "Responsible AI",
+      "Empirical research"
+    ],
+    "official_url": "https://economics.unibocconi.eu/aiconometrics-challenge",
+    "source_urls": [
+      "https://economics.unibocconi.eu/aiconometrics-challenge",
+      "https://economics.unibocconi.eu/sites/default/files/media/files/AI.conometricsBocconi_GeneralRegulations.pdf",
+      "https://www.coe.int/en/web/portal/members-states"
+    ],
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "regional",
+      "allowed_countries": [
+        "Albania",
+        "Andorra",
+        "Armenia",
+        "Austria",
+        "Azerbaijan",
+        "Belgium",
+        "Bosnia and Herzegovina",
+        "Bulgaria",
+        "Croatia",
+        "Cyprus",
+        "Czechia",
+        "Denmark",
+        "Estonia",
+        "Finland",
+        "France",
+        "Georgia",
+        "Germany",
+        "Greece",
+        "Hungary",
+        "Iceland",
+        "Ireland",
+        "Italy",
+        "Latvia",
+        "Liechtenstein",
+        "Lithuania",
+        "Luxembourg",
+        "Malta",
+        "Moldova",
+        "Monaco",
+        "Montenegro",
+        "Netherlands",
+        "North Macedonia",
+        "Norway",
+        "Poland",
+        "Portugal",
+        "Romania",
+        "San Marino",
+        "Serbia",
+        "Slovakia",
+        "Slovenia",
+        "Spain",
+        "Sweden",
+        "Switzerland",
+        "Türkiye",
+        "Ukraine",
+        "United Kingdom"
+      ],
+      "excluded_countries": [],
+      "notes": "Eligibility is based on university location (not citizenship); same institution required. Finalists attend in Milan and pay their own transport."
+    },
+    "last_verified": "2026-12-30",
+    "added_at": "2026-12-30",
+    "updated_at": "2026-12-30",
+    "featured": false,
+    "verification_status": "verified"
   }
 ]
