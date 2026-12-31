@@ -5089,5 +5089,95 @@
     "updated_at": "2026-12-30",
     "featured": false,
     "verification_status": "verified"
+  },
+  {
+    "id": "uec-buildfest-ujjain-2027",
+    "name": "UEC BuildFest Hackathon 2027",
+    "organizer": "GDG on Campus, Ujjain Engineering College",
+    "description": "Online screening requires a presentation deck, working MVP or prototype link, and YouTube demo by 3 January. The Devfolio calendar runs online through 15 January; the organizer overview separately names an in-person finale at UEC, Ujjain on 16–17 January. Shortlisted teams build new solutions at the finale.",
+    "start_date": "2026-12-25",
+    "end_date": "2027-01-17",
+    "deadline": "2027-01-03T23:59:00+05:30",
+    "deadline_label": "Apply and submit screening materials by 3 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Ujjain",
+    "mode": "hybrid",
+    "technologies": [
+      "Software"
+    ],
+    "eligibility": "Undergraduate and postgraduate college students. Teams need 2–4 members and at least one female member; cross-college and cross-year teams allowed. Geographic restrictions are not stated.",
+    "team_size": "2–4",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://uec-buildfest.devfolio.co/",
+    "source_urls": [
+      "https://uec-buildfest.devfolio.co/",
+      "https://uec-buildfest.devfolio.co/schedule"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No geographic rule is published; shortlisted teams attend the finale in Ujjain."
+    }
+  },
+  {
+    "id": "minefesto-2k27-kolkata-2027",
+    "name": "Minefesto 2K27",
+    "organizer": "Minefesto",
+    "description": "Student-led hackathon with AI/ML, Web3, game development and open innovation tracks. Devfolio lists Kolkata on 20–21 February and requires a project presentation. The linked organizer website still says venue and dates are to be announced; confirm before travel. Devfolio lists teams of 1–4, while the organizer website says 2–4 with matching for solo applicants.",
+    "start_date": "2027-02-20",
+    "end_date": "2027-02-21",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Apply by 15 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Kolkata",
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "Web3",
+      "Game development"
+    ],
+    "eligibility": "Organizer website says undergraduate and postgraduate college students with valid ID. Team-size guidance conflicts between Devfolio and organizer website; confirm before applying. Geographic restrictions are not stated.",
+    "team_size": "1–4 on Devfolio; 2–4 on organizer site",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "AI/ML",
+      "Web3",
+      "Game development",
+      "Open innovation"
+    ],
+    "official_url": "https://minefesto2k27.devfolio.co/",
+    "source_urls": [
+      "https://minefesto2k27.devfolio.co/",
+      "https://minefesto2k27.devfolio.co/schedule",
+      "https://minefesto.tech/"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No geographic restriction published; event is listed in Kolkata, India."
+    }
   }
 ]
