@@ -1,5 +1,227 @@
 [
   {
+    "id": "water4future-students-2027",
+    "name": "Water4Future Students Hackathon 2027",
+    "organizer": "UNESCO ICIREWARD International Centre, University of Montpellier",
+    "description": "Participate online via Teams or in Montpellier, in French or English. Teams develop a practical freshwater innovation during slightly more than 48 hours, with workshops, coaching and an expert jury pitch. Team registration extended to Jan 4; intake form status and award details not independently verified.",
+    "start_date": "2027-02-10",
+    "end_date": "2027-02-12",
+    "deadline": "2027-01-04",
+    "deadline_label": "Register by 4 Jan 2027 (time not stated)",
+    "region": "Europe",
+    "country": "France",
+    "city": "Montpellier",
+    "mode": "hybrid",
+    "technologies": [
+      "Water technology",
+      "Sustainability",
+      "Open innovation"
+    ],
+    "eligibility": "Students of all disciplines internationally; form a team of five to seven. Full-event attendance required.",
+    "team_size": "5–7",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "Freshwater innovation"
+    ],
+    "official_url": "https://en.unesco-montpellier.org/water4future-students",
+    "source_urls": [
+      "https://en.unesco-montpellier.org/water4future-students",
+      "https://en.unesco-montpellier.org/events?date=2027-02-10"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "International students can participate online or at Montpellier. Current-year fee and travel support not stated."
+    }
+  },
+  {
+    "id": "refract-1-kolkata-2027",
+    "name": "REFRACT 1.0",
+    "organizer": "SPIE OPTICA Student Chapter, University of Engineering and Management Kolkata / UEMK Space Observatory",
+    "description": "Register and upload the idea deck as PDF (max 50 MB) on Unstop by Jan 9. Shortlist announced Jan 14. Selected teams attend a 30-hour onsite finale Jan 30–31 in New Town, Kolkata. Previously completed work cannot be misrepresented as new.",
+    "start_date": "2027-01-30",
+    "end_date": "2027-01-31",
+    "deadline": "2027-01-09T23:59:00+05:30",
+    "deadline_label": "Register and submit idea by 9 Jan 2027, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Kolkata",
+    "mode": "hybrid",
+    "technologies": [
+      "AI",
+      "IoT",
+      "Robotics",
+      "App development",
+      "Optics"
+    ],
+    "eligibility": "UG/PG students from varied fields and aspiring innovators; cross-institution teams permitted. Organizer calls it national but describes registration as global; confirm eligibility if outside India.",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 45000,
+      "currency": "INR",
+      "label": "₹45,000 confirmed cash across top three; other awards separate"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Photonics",
+      "AI and intelligent systems",
+      "Robotics and IoT",
+      "App and game development",
+      "Space technology",
+      "Open innovation"
+    ],
+    "official_url": "https://refractindia.tech/",
+    "source_urls": [
+      "https://refractindia.tech/",
+      "https://api.unstop.com/hackathons/refract-10-hackathon-university-of-engineering-and-management-kolkata-1817240"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "National Indian competition; no definitive residency rule; finalists attend Kolkata."
+    }
+  },
+  {
+    "id": "coderave-2-longowal-2027",
+    "name": "CODERAVE 2.0",
+    "organizer": "Internwell SLIET Club",
+    "description": "Devfolio registration opens Jan 1 at noon IST and closes Jan 15, 11:59 PM IST with proposal PPT. Shortlisted teams pitch Feb 13; top five online teams build remotely in a 24-hour event Feb 13–14. Core work must be fresh; disclose existing work. Devfolio also mentions a campus track for SLIET students, while the event site emphasizes online entry; confirm local arrangements.",
+    "start_date": "2027-02-13",
+    "end_date": "2027-02-14",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "Registration opens 1 Jan, noon IST; proposal due 15 Jan, 11:59 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Longowal",
+    "mode": "hybrid",
+    "technologies": [
+      "Software",
+      "Open innovation"
+    ],
+    "eligibility": "Active undergraduate or diploma students at recognized institutions across India. Teams must include at least one and at most three female members. Campus track only for SLIET students per Devfolio.",
+    "team_size": "3–6",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": null,
+    "tracks": [
+      "Open innovation"
+    ],
+    "official_url": "https://coderave.in/",
+    "source_urls": [
+      "https://coderave.in/",
+      "https://coderave-2.devfolio.co/",
+      "https://coderave-2.devfolio.co/schedule"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "Remote national track for eligible students across India; only SLIET students in campus track per Devfolio."
+    }
+  },
+  {
+    "id": "aws-partner-automation-2027",
+    "name": "AWS Partnerships re:Imagined — Agents and Automations Hackathon",
+    "organizer": "Amazon Web Services",
+    "description": "Build a working partner workflow using AWS Partner Central agents via its MCP server and/or APIs. Community Connector entries need public open-source GitHub code. Submit a demo, architecture and business process diagrams. Devpost dates close Jan 20 at 10 AM PST, earlier than official rules (2 PM PST); use the earlier time. Not open to the general public.",
+    "start_date": "2026-11-18",
+    "end_date": "2027-01-20",
+    "deadline": "2027-01-20T10:00:00-08:00",
+    "deadline_label": "Submit by 20 Jan 2027, 10 AM PST (Devpost; rules list 2 PM)",
+    "region": "Global",
+    "country": null,
+    "city": null,
+    "mode": "online",
+    "technologies": [
+      "AWS",
+      "AI agents",
+      "MCP",
+      "Automation"
+    ],
+    "eligibility": "Adults at legal age of majority who work for or are authorized by an AWS Partner with current paid APN membership in good standing; eligible same-partner teams or organizations. Active Partner Central account and corporate APN email required.",
+    "team_size": "Solo or same-partner teams; no size cap stated",
+    "prize": {
+      "amount": 40000,
+      "currency": "USD",
+      "label": "$40,000 cash across four tracks, ten winners"
+    },
+    "travel_sponsorship": null,
+    "fee": "APN annual fee paid required; no separate contest fee stated",
+    "tracks": [
+      "Partner lead activation",
+      "Co-sell acceleration",
+      "Partnership orchestration",
+      "Community connectors"
+    ],
+    "official_url": "https://awspartnerautomation.devpost.com/",
+    "source_urls": [
+      "https://awspartnerautomation.devpost.com/",
+      "https://awspartnerautomation.devpost.com/rules",
+      "https://awspartnerautomation.devpost.com/details/dates"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [
+        "Argentina",
+        "Australia",
+        "Belarus",
+        "Brazil",
+        "Colombia",
+        "Croatia",
+        "Cuba",
+        "Hong Kong",
+        "Indonesia",
+        "Iran",
+        "Italy",
+        "Malta",
+        "North Korea",
+        "Norway",
+        "Philippines",
+        "Qatar",
+        "Russia",
+        "Saudi Arabia",
+        "Singapore",
+        "Syria",
+        "United Arab Emirates",
+        "Uruguay",
+        "Vietnam"
+      ],
+      "notes": "Eligible partners only. Quebec and specified Ukrainian regions also excluded; see rules for additional legal restrictions."
+    }
+  },
+  {
     "id": "hackjnu-5-new-delhi-2027",
     "name": "HackJNU 5.0",
     "organizer": "School of Engineering, Jawaharlal Nehru University",
@@ -992,11 +1214,11 @@
     "id": "innerve-11-ait-pune-2027",
     "name": "Innerve 11.0",
     "organizer": "AIT Open Source Software Club",
-    "description": "Free student hackathon with an idea-pitching stage and a 24-hour finale at the Army Institute of Technology in Pune.",
+    "description": "Devfolio extended registration from Dec 30 to Jan 2 at 11:59 PM IST. Idea pitching runs through Jan 8; selected undergraduate teams attend the 24-hour finale at AIT Pune on Jan 29–30.",
     "start_date": "2026-12-15",
     "end_date": "2027-01-30",
-    "deadline": "2026-12-30T23:59:00+05:30",
-    "deadline_label": "Register by 30 Dec 2026, 11:59 p.m. IST",
+    "deadline": "2027-01-02T23:59:00+05:30",
+    "deadline_label": "Extended: register by 2 Jan 2027, 11:59 PM IST",
     "region": "Asia",
     "country": "India",
     "city": "Pune",
@@ -1005,7 +1227,7 @@
       "Software",
       "AI"
     ],
-    "eligibility": "Student teams; check organizer rules for campus and team eligibility.",
+    "eligibility": "Undergraduate student teams; check organiser rules for institutional and team eligibility.",
     "team_size": "2–4",
     "prize": {
       "amount": 1200000,
@@ -1014,17 +1236,27 @@
     },
     "travel_sponsorship": null,
     "fee": "Free",
-    "tracks": [],
+    "tracks": [
+      "Health",
+      "AR/VR",
+      "Education",
+      "Games",
+      "Fintech",
+      "Cybersecurity",
+      "Blockchain",
+      "Logistics",
+      "Defence"
+    ],
     "official_url": "https://innerve-11.devfolio.co/",
     "source_urls": [
       "https://innerve-11.devfolio.co/",
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2026-12-31",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1124,7 +1356,7 @@
       "https://www.hackon-line.co.in/terms",
       "https://api.unstop.com/hackathons/hack-on-line-hack-on-line-1859718"
     ],
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-24",
@@ -1141,7 +1373,7 @@
     "id": "yai-singapore-university-2027",
     "name": "YAI Singapore: University Division",
     "organizer": "Youth and Children Education Society (YCESS)",
-    "description": "Build during the season and submit by 9 Jan with at least five dated process-log entries, a clear test method and known limits. Overseas finalists can present remotely; Demo Weekend 30–31 Jan. University division prize value S$18,500, not guaranteed cash.",
+    "description": "Build during the season (Oct 19–Jan 9). Submit by Jan 9 with five dated process-log entries and a clear test method. Work submitted to another competition or built for an employer/client is not eligible. Overseas finalists can present remotely; Demo Weekend Jan 30–31. University division prize value S$18,500, not guaranteed cash.",
     "start_date": "2026-10-19",
     "end_date": "2027-01-31",
     "deadline": "2027-01-02T23:59:00+08:00",
@@ -1173,10 +1405,10 @@
       "https://yai.sg/university/",
       "https://yai.sg/rules/"
     ],
-    "last_verified": "2026-12-25",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-31",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1473,11 +1705,11 @@
     "id": "hax-baby-clone-2027",
     "name": "Clone Hackathon",
     "organizer": "haX.baby",
-    "description": "Pitch a software rebuild and show shipped work. Finalists have 72 hours to recreate the same surprise app from scratch. Apply on haX.baby; Unstop lists an earlier registration cutoff of 30 Dec at 12:00 AM IST.",
+    "description": "Round 1 closed Dec 30. Only shortlisted teams can confirm Round 2 in their dashboard before 3 Jan, 5:17 PM IST; ₹199 fee per squad. Finalists recreate the sealed app from scratch by Jan 6, 5:17 PM IST; disclose AI tool use.",
     "start_date": "2027-01-03",
     "end_date": "2027-01-06",
     "deadline": "2026-12-30T23:59:00+05:30",
-    "deadline_label": "haX.baby proposal: 30 Dec 2026, 11:59 PM IST",
+    "deadline_label": "Round 1 closed 30 Dec 2026; shortlisted teams confirm by 3 Jan kickoff",
     "region": "Global",
     "country": null,
     "city": null,
@@ -1491,7 +1723,7 @@
     "team_size": "1–3",
     "prize": null,
     "travel_sponsorship": null,
-    "fee": "Round 1 free; check finale terms",
+    "fee": "Round 1 free; shortlisted Round 2 ₹199 per squad",
     "tracks": [
       "Software replication"
     ],
@@ -1500,12 +1732,12 @@
       "https://hax.baby/clone",
       "https://api.unstop.com/hackathons/clone-hackathon-hax-baby-1838869"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-17",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-31",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "global",
       "allowed_countries": [],
@@ -1611,7 +1843,7 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-18",
     "updated_at": "2026-12-28",
@@ -1711,10 +1943,10 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-18",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-31",
     "verification_status": "verified",
     "registration_status": "open",
     "id": "developerweek-hackathon-2027",
@@ -1737,9 +1969,9 @@
     "eligibility": "Adults 18+; Devpost also lists local legal-age and standard territorial exceptions. Organizer's Devpost overview calls for Eventbrite and Devpost preregistration.",
     "team_size": "1–5",
     "prize": {
-      "amount": 13000,
+      "amount": 15000,
       "currency": "USD",
-      "label": "$13,000 advertised sponsor cash; overall winner noncash awards"
+      "label": "$15,000 advertised cash; additional prizes and overall noncash awards"
     },
     "fee": null,
     "tracks": [
@@ -1909,7 +2141,7 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-20",
     "updated_at": "2026-12-20",
@@ -2005,10 +2237,10 @@
     }
   },
   {
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-21",
-    "updated_at": "2026-12-23",
+    "updated_at": "2026-12-31",
     "verification_status": "verified",
     "registration_status": "open",
     "travel_sponsorship": null,
@@ -2016,7 +2248,7 @@
     "id": "future-agi-hacks-2027",
     "name": "Future AGI Hacks",
     "organizer": "Geek Room × Future AGI",
-    "description": "Build and demo a working AI agent. Submit a public repository and 2–3 minute demo by 7 Jan, 11:59 PM IST. The event FAQ requires a Future AGI integration; the guide awards bonus points for showing tracing and evaluation.",
+    "description": "Build and demonstrate a working AI agent using Future AGI to evaluate, guard, or observe. Public runnable repository and 2–3 minute demo due Jan 7, 11:59 PM IST. Declare work built before Dec 15. Pick a problem statement and one of five reliability tracks.",
     "start_date": "2026-12-15",
     "end_date": "2027-01-16",
     "deadline": "2026-12-31T23:59:00+05:30",
@@ -2038,12 +2270,11 @@
       "label": "$5,000 cash prize pool"
     },
     "tracks": [
-      "Business",
-      "Engineering",
-      "Hiring",
-      "Customer support",
-      "Research",
-      "Open innovation"
+      "Real job agent",
+      "Agent memory",
+      "Improve starter agent",
+      "Trace analysis (TrajectDB)",
+      "RL environment"
     ],
     "official_url": "https://spaces.geekroom.co.in/hackathons/future-agi-hacks",
     "source_urls": [
@@ -2388,7 +2619,7 @@
     "adult_minimum": "18-plus"
   },
   {
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-23",
     "updated_at": "2026-12-23",
@@ -2645,7 +2876,7 @@
     }
   },
   {
-    "last_verified": "2026-12-24",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-24",
     "updated_at": "2026-12-24",
@@ -3096,7 +3327,7 @@
       ],
       "notes": "See the official rules for excluded Ukrainian regions and possible additional compliance exclusions."
     },
-    "last_verified": "2026-12-28",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-25",
     "updated_at": "2026-12-28",
@@ -3599,7 +3830,7 @@
     }
   },
   {
-    "last_verified": "2026-12-27",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-27",
     "updated_at": "2026-12-27",
@@ -4196,7 +4427,7 @@
     "id": "spacebridge-youth-space-2027",
     "name": "SpaceBridge 2026/27 Global Youth Space Innovation Hackathon",
     "organizer": "SpaceBridge / Meta-Create / Starburst Aerospace",
-    "description": "Apply individually; online preliminary Jan 16–17, mentoring through early February, selected crews must attend Singapore final Feb 22–24 and may present at Space Summit Feb 25–26. Finalists receive partial travel and accommodation subsidies; amounts communicated after selection. Check application availability in account.",
+    "description": "Published application deadline passed Dec 30; organizer now directs applicants to check availability in their account. Online preliminary Jan 16–17, mentoring through early February, selected crews attend Singapore final Feb 22–24 and may present Feb 25–26. Partial travel and accommodation subsidies for finalists; amounts communicated after selection.",
     "start_date": "2027-01-16",
     "end_date": "2027-02-26",
     "deadline": "2026-12-30T23:00:00+08:00",
@@ -4279,9 +4510,9 @@
     "source_urls": [
       "https://www.spacebridge-sg.com/"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "added_at": "2026-12-29",
-    "updated_at": "2026-12-29",
+    "updated_at": "2026-12-31",
     "featured": false,
     "verification_status": "verified",
     "travel_sponsorship": null
@@ -4633,7 +4864,7 @@
       "https://genesis.smartsng.dev/en",
       "https://genesis.smartsng.dev/en/rules"
     ],
-    "last_verified": "2026-12-29",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-29",
     "updated_at": "2026-12-29",
