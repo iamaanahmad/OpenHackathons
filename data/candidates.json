@@ -1,5 +1,13 @@
 [
   {
+    "title": "HackJNU5.0",
+    "discovery_url": "https://hackjnu5.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2026-12-31"
+  },
+  {
     "title": "HackTU 8.0",
     "discovery_url": "https://hacktu-8.devfolio.co/",
     "source": "Devfolio",
@@ -204,14 +212,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbGltODU3Qkg4S3ZUekZRZWp3UnMySjFVUEJNQnNGalJ3ek5QSmFqNEN1QkxSRXdOdy1zS0JBenQ1WG1ScEs4V0NPdlpzM0ZITnZ1THlfWUF0RHYzbVJrZHpGd2piOV9WazdfYXdNVVpZZkNfNkhpOEtGZXZuSktpU2dGTUsyaXhVLVBpUnpPTk1LTU9xcXZsZ0ZzU0E2bW9pTWo2aWt6MFhUUExjZGxHLU1udHdydkstU01oSEsyckZOMkJYMmJacHdWRFc",
     "source": "Google News",
     "query": "LinkedIn hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-24"
-  },
-  {
-    "title": "Flat Hack",
-    "discovery_url": "https://flat-hack.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-24"
   },

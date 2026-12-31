@@ -1,5 +1,102 @@
 [
   {
+    "id": "hackjnu-5-new-delhi-2027",
+    "name": "HackJNU 5.0",
+    "organizer": "School of Engineering, Jawaharlal Nehru University",
+    "description": "Student teams submit an idea deck first. Selected teams build on site at JNU in New Delhi on 29–30 January.",
+    "start_date": "2027-01-29",
+    "end_date": "2027-01-30",
+    "deadline": "2027-01-19T23:55:00+05:30",
+    "deadline_label": "Apply and submit idea by 19 Jan 2027, 11:55 PM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "New Delhi",
+    "mode": "offline",
+    "technologies": [
+      "Software",
+      "Innovation"
+    ],
+    "eligibility": "Currently enrolled undergraduate students in a regular course at a recognised institution in India.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 50000,
+      "currency": "INR",
+      "label": "₹50,000 cash pool"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://hackjnu5.devfolio.co/",
+    "source_urls": [
+      "https://hackjnu5.devfolio.co/"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "Undergraduate students at recognised institutions in India."
+    }
+  },
+  {
+    "id": "hacktu-8-patiala-2027",
+    "name": "HackTU 8.0",
+    "organizer": "Creative Computing Society, Thapar Institute",
+    "description": "Student teams submit an idea presentation for selection. The on-site hackathon runs in Patiala on 6–7 February. Organizer pages disagree on team size.",
+    "start_date": "2027-02-06",
+    "end_date": "2027-02-07",
+    "deadline": "2027-01-18",
+    "deadline_label": "Idea submission due 18 Jan 2027; time not stated",
+    "region": "Asia",
+    "country": "India",
+    "city": "Patiala",
+    "mode": "offline",
+    "technologies": [
+      "AI",
+      "Cybersecurity",
+      "Web3",
+      "Sustainability"
+    ],
+    "eligibility": "College students; organizer pages give conflicting team sizes of 2–4 and 3–5.",
+    "team_size": "Check organizer: 2–4 or 3–5 stated",
+    "prize": {
+      "amount": 165000,
+      "currency": "INR",
+      "label": "₹1.65 lakh event prizes on Devfolio; partner prizes separate"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [
+      "Defence tech",
+      "Life tech",
+      "Sustainability"
+    ],
+    "official_url": "https://hacktu-8.devfolio.co/",
+    "source_urls": [
+      "https://hacktu-8.devfolio.co/",
+      "https://hacktu.ccstiet.com/"
+    ],
+    "last_verified": "2026-12-31",
+    "featured": false,
+    "added_at": "2026-12-31",
+    "updated_at": "2026-12-31",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "College students; must attend in Patiala. Residency limits not stated."
+    }
+  },
+  {
     "id": "qnx-global-2026",
     "name": "QNX Global Hackathon",
     "organizer": "QNX",
@@ -2709,9 +2806,9 @@
     "eligibility": "Students and working professionals aged 18+; valid ID required.",
     "team_size": "2–4; solo applicants can find a team",
     "prize": {
-      "amount": 600000,
+      "amount": 60000,
       "currency": "INR",
-      "label": "₹6 lakh advertised prize value; cash breakdown not stated"
+      "label": "₹60,000 headline; listed cash awards total ₹1.65 lakh (conflict)"
     },
     "travel_sponsorship": false,
     "fee": "Free",
@@ -2728,7 +2825,8 @@
     "source_urls": [
       "https://techacks05.devfolio.co/overview",
       "https://techacks05.devfolio.co/schedule",
-      "https://techacks05.devfolio.co/prizes"
+      "https://techacks05.devfolio.co/prizes",
+      "https://www.techacks.tech/"
     ],
     "geographic_eligibility": {
       "scope": "unknown",
@@ -2737,10 +2835,10 @@
       "notes": "Organizer welcomes anyone aged 18+; no explicit residency rule, must attend in Rajpura."
     },
     "adult_minimum": "18-plus",
-    "last_verified": "2026-12-30",
+    "last_verified": "2026-12-31",
     "featured": false,
     "added_at": "2026-12-25",
-    "updated_at": "2026-12-25",
+    "updated_at": "2026-12-31",
     "verification_status": "verified",
     "registration_status": "open"
   },
