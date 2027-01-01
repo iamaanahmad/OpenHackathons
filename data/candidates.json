@@ -1,5 +1,53 @@
 [
   {
+    "title": "Hacktonix'27",
+    "discovery_url": "https://hacktonix-27.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2027-01-01"
+  },
+  {
+    "title": "HACK2027",
+    "discovery_url": "https://hack2027.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2027-01-01"
+  },
+  {
+    "title": "DAY ZERO 2027",
+    "discovery_url": "https://day-zero27.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2027-01-01"
+  },
+  {
+    "title": "CUREX 2K27 National-Level Hackathon",
+    "discovery_url": "https://curex-2k27.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2027-01-01"
+  },
+  {
+    "title": "CODERAVE 2.0",
+    "discovery_url": "https://coderave-2.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2027-01-01"
+  },
+  {
+    "title": "Astrathon",
+    "discovery_url": "https://astrathon.devfolio.co/",
+    "source": "Devfolio",
+    "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2027-01-01"
+  },
+  {
     "title": "Sonic Labs Announces $250,000 Sonic DeFAI Hackathon in Partnership with DoraHacks and Zerebro - Decrypt",
     "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOLXAwc2hFUGNsYmE1Y1VOaEpndmRMXzgtaUd6S0VLSUZEZnV2YjR6MEdOOW5ESGRSUWMtQkxKQkFocmpJVXF0SjIyVW92cGl3XzBHMHBDTlI4NTFHZXN6OTdDX2lRREh6ajVwNFk2aVRrRGJxZGRaT1VLdEw1bERCMjlOX0lEVXFPU0xsTEJKVEF5LVNoU0dGdGhSNE5ZbmlabDQ5U1gwVXNQZmRKRkxMSV9seG15c3Ry",
     "source": "Google News",
@@ -88,22 +136,6 @@
     "discovered_on": "2026-12-29"
   },
   {
-    "title": "EDUC-A-THON '27",
-    "discovery_url": "https://educathon.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-29"
-  },
-  {
-    "title": "Apply Now: Smart India Hackathon 2026 (India) - fundsforNGOs",
-    "discovery_url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQemZIV3VSeFRLYWZoSkpWSTN0eHY3Q3EtV3pOeHVLeVNVcFB0cTJjeklrb2RPU2xuWFh2OXYwREVIUW1YZkViUzRQT3BYRXlUUmxSUXRDV3pFRDdhSVBDQ1dGcWV1V25rdGxnUE5idVd6dlk4cjVId0JyRzhBWDRmNUlkZGNSdmc2MmJaR9IBkgFBVV95cUxPaFZqc2NRS1NQeEFNZHdidVhUZVlGSk1ySm1KOTl6aDF4a1VTZl95R0xJaW8wT1E5VmNYcnhqRE1IRlBLRkUzbzUxYk80ZTctSGFtTFU1Qk1TbElRQ2pKWkluc0lFaTZ1QVVidVdFcmhPYVI5N3VNVTdBZVdTbGhsRkdEaUs1RjdWMjhsdE1MdzJVQQ",
-    "source": "Google News",
-    "query": "hackathon Africa 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-29"
-  },
-  {
     "title": "Minefesto 2K27",
     "discovery_url": "https://minefesto2k27.devfolio.co/",
     "source": "Devfolio",
@@ -128,26 +160,10 @@
     "discovered_on": "2026-12-27"
   },
   {
-    "title": "HorizonFest 2027",
-    "discovery_url": "https://horizonfest2027.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-27"
-  },
-  {
     "title": "DevNexus Vidisha",
     "discovery_url": "https://devnexus-3.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-27"
-  },
-  {
-    "title": "DICT opens pre-registration for eGov Hackathon 2026 - YugaTech",
-    "discovery_url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQX05pVjJ1NHN1YXVITkhKWnN1YjJuV0sxeUZaWGd0aTBwd0g4dHExd19VXzlhMEg2NkpoTGo5SkJxR3RqQ2hObjVfUGdNYkVGOHRoNEJ4c0NzczNaeGlmLXdMRjZPcFVEMDIzc0NXUU51T2o1S1l5Y2tPRHN3QzBxYmlCNUlBZw",
-    "source": "Google News",
-    "query": "X hackathon 2027 registration",
     "status": "unverified",
     "discovered_on": "2026-12-27"
   },
@@ -192,14 +208,6 @@
     "discovered_on": "2026-12-25"
   },
   {
-    "title": "Mantle Launches Turing Test Hackathon 2026 backed by Tencent Cloud, Bybit, Byreal and BGA - TradingView",
-    "discovery_url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOMS1HY3Vfc2JmR1g0a2gxOS0ybmE1RzdES3dxTVRLOEpIaExIU2JaT1RLVEJwN0hPTm5hTWd6X21PXzd0NUhyUmp5VFcwY2ZKX0trcGhLMGlwNnNpaV9YQ011ZFlvVzQ4cGNpNmV0b09WOUlHWE5SQ0JJcWhwQ0pqY3BxY2JLc2ptVXdDZm1EWFhyd3JKbzFRelROYThZV0hlMTJYbFBycWFmVktNT1lYMTk4T1RabEo1QUQ5amxsOWU0WWtKS3JZbHNjWTlrY2VRZEhSMWNzVFJkZ1ROYzZjZw",
-    "source": "Google News",
-    "query": "DoraHacks hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-25"
-  },
-  {
     "title": "INEC, Meta, Rise Networks, Others Join Forces to Launch #AI4Elections Hackathon - THISDAYLIVE",
     "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQM005am15V25sN0ZGUUNpdjhJUml3aDIwdUpPSllmb0pPRzBLSUxrQVVYclVDY3kxTWF5Z2pKcF8yanFnRGc5UXk3aUZuOFpLRFQwZU1hejd3S2JJNEZoNlA5TWM0WGVod0RVN1VMYTRRRVVqZXkyeDdFZmIwNlpSLURZVmNsV3VXZFNJSVRDdXFScFQzU2dvUExxa3JDYnFoZ0VMaGtWOTUzMGVnT2JmeUJXeFVZZw",
     "source": "Google News",
@@ -222,22 +230,6 @@
     "query": "hackathon South America 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-25"
-  },
-  {
-    "title": "AI for All Hackathon 2026 Applications Open for Young Innovators in North Africa - Global South Opportunities",
-    "discovery_url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1xVFYzcWlXNmFnVXlpWGdieWlLeGxNVkNjckdlUnlSd053VjhhSTNJZDBoVV9lZDNFSzA3MnlnenJJTEh1ekllSGsxaUZCMWtZMUNnQktMNXpsSGwtNFZRazlPNTZsNXg1R2V5cnJDUVZ1dw",
-    "source": "Google News",
-    "query": "hackathon Africa 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-25"
-  },
-  {
-    "title": "HTC VIVERSE Announces \"VIVERSE Spark 2026\" Global University Hackathon with Cash Prizes - Lelezard",
-    "discovery_url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNbGltODU3Qkg4S3ZUekZRZWp3UnMySjFVUEJNQnNGalJ3ek5QSmFqNEN1QkxSRXdOdy1zS0JBenQ1WG1ScEs4V0NPdlpzM0ZITnZ1THlfWUF0RHYzbVJrZHpGd2piOV9WazdfYXdNVVpZZkNfNkhpOEtGZXZuSktpU2dGTUsyaXhVLVBpUnpPTk1LTU9xcXZsZ0ZzU0E2bW9pTWo2aWt6MFhUUExjZGxHLU1udHdydkstU01oSEsyckZOMkJYMmJacHdWRFc",
-    "source": "Google News",
-    "query": "LinkedIn hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-24"
   },
   {
     "title": "Announcing the GAR-LCIA Hackathon - Global Arbitration Review",
@@ -352,14 +344,6 @@
     "discovered_on": "2026-12-21"
   },
   {
-    "title": "Call for Applications: QNX Global Hackathon 2026 (Up to $50,000 in Prizes) - MSME Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNck1YS2pROVZFMkpETTFQQ293Q2pTN2duN0RDMVZ2UU16VzdxX21EZUVqSUxTc193VlN6SnVqaDdDRUp2Y2NfRm9Xd1kzNHJ6NXd1WV83T3JRNWhIZDQtMVg2aHg1ZWxJaG9FZ1FEVXcyei1SQmlfV2pLZHBqVExhemxnQjlQSjRZdFgzRWZyYUtKTnRvaldISDR6aEtzV0NF",
-    "source": "Google News",
-    "query": "Devpost hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-21"
-  },
-  {
     "title": "BrébeufHx 10.0",
     "discovery_url": "https://brebeufhackathon.com/",
     "source": "MLH",
@@ -392,30 +376,6 @@
     "discovered_on": "2026-12-20"
   },
   {
-    "title": "Call For Applications: Rise Networks AI4Elections Hackathon 2026 (Up To ₦10 Million Prize Pool) - MSME Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFB6TTdhNHdta01mWUF5enV1cUo4U0Q1OVlrUi1qY3RsTUthNzMwcTBDUEp4OHRWS19CX2hyRGZYbk9uYi1WOG5lSlJocTNjNjFEeUt6cHRiWmlUc1I2ZklzYXpMWE9zeC1pOGtvMk44ZnVkdnY2c21mQTU1LVNZMGlFRTJTT1dGVW45aEJnZExvRTduSEZydXYwaTI1Vzg2OU9weXRwZkFYTEU1bUlJZjIyc3RYOEstMmRwS0Z1eGZJQTUxYW8tclNB",
-    "source": "Google News",
-    "query": "hackathon Africa 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-20"
-  },
-  {
-    "title": "Call For Applications: NASA Space Apps Challenge 2026 (Free Global Hackathon) - MSME Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPblJYYUZqRUhsZlpTNFJJYnp6TzNka05fUFJuVTZ5RzlMUko3MXdlQUZiMmRzeDRiUzRPMVNlVWpfSmJ2dkwyWF9wSTJIMWNXOElEa1pYUEVHZC1WMVkxSWdCNEJ5cWtoOWhaUEtFNkk3RVlWc25SeGZkOTc3UmpCbU44aGc2Wkl6b3RRMDh4MFEtLU53SkFsMFRkeVFkeFpsZEFxbUJoWQ",
-    "source": "Google News",
-    "query": "hackathon Africa 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-20"
-  },
-  {
-    "title": "Build What Moves India: OpenAI Public UX Hackathon (2026) - explainx.ai",
-    "discovery_url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPRnNrWEN0WEJvRHpLOXRPNHlkZGdsQW1wMGdSdlJHMHlqWV92anRGa1NqZFJFbnh1T3lzYW9tUDZESWdfVUhrSkxjbUlXa3V5am9Uamdqbkppa2NzdUstNS1EbG1mYTFjcDRhZXNQZ2tpRllEZ2tzLXlXS3BwWUVzTG8zNlFDX2ZtNTFJZnRacHlHdUNSbEhN",
-    "source": "Google News",
-    "query": "X hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-20"
-  },
-  {
     "title": "Singapore-India Hackathon brings together 120 student innovators and opens pathways to careers and further study - us.acrofan.com",
     "discovery_url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1WRTBwa3A5NkhCbm42OTNnQzRtYlcwd21nZUdmZVRaMHVHQUlGbUNzelJSMENiTk5Ec29MOUZvTlh0ZlRNQXowZ1poSWJBb3FlajZNRWxBX2trUldG",
     "source": "Google News",
@@ -432,36 +392,12 @@
     "discovered_on": "2026-12-19"
   },
   {
-    "title": "Call for Applications: Youth4Climate Services Innovation Hackathon 2026 - - MSME Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNX3RHUlJGWnh3RThaQWtyclFUbXE4SnAtXzk5UVJleDVhcTRSelE5UXdsVi1GRWVSb3dUQ202eGU4MTg5N1d4YUhyNUtWN1A4anBrd2lYOFFlVlpNOGtucWExbEZXakVBN1ZkRmVXenBGdFpFbkVIVXBfbVBQQkZDWWNuN2Y5dzdBVUgxRjRRS29ZM3c5MmxSNHpYd0VhNXlSZ2c",
-    "source": "Google News",
-    "query": "hackathon Africa 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-19"
-  },
-  {
-    "title": "Call for Applications: Meta Global AI Developer Hackathon 2026 (Up To $1 Million in Prizes) - MSME Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOUZtNEs0LTl5WmxtMUZVYnlEUU4zUnhOSTNNMDR2NnhTeDFxT1NOSW85Q1hlSlZfNkRYQ2lVaXo4MnVGQl9UNElkU1Y5ekdTeUpvSm11X3JZQjduN0p5Z3NoTUxCT1gySWlVOEZYa1RUV2JfYnk1UXBhejJfSzJQWDRwMXFYSDRhZTJOX0luc08xbkd2N0diaUlHd3dKVFhaY3Rwa1R6cWJnSVBsRlRWbF9fUklsMHh2",
-    "source": "Google News",
-    "query": "LinkedIn hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-19"
-  },
-  {
     "title": "Call for Applications: Ericsson National Hackathon & Ericsson Educate - MSME Africa",
     "discovery_url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPQnh3d2MxTm13alVORzI3T1hJZTRvNm1IeGVkWV9IZFRXdlVJODRVMldBcGZqQkpzTW9WYXRvbUJxaGpYV3FmUGhxb3JFdGQzWkR1SWZBZ1JGb1JFRGJvS21xMWhCemZ1b1M5NjlnSzFIOG5GUTZscE5veDlzU2UybjcwTXptaFZ1MXRsc21HQ3hHMllWQU5nUGd2VnN2NHVzVWdmd2ZhaG9Qc0FZMFU2MEpHWWI5S1hkN1FZRDlUNjNrbEQtUW5lb2ppX0E3bUM2a0VrOHpCc05ndw",
     "source": "Google News",
     "query": "Luma hackathon 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-19"
-  },
-  {
-    "title": "NIELIT launches CYBER KUSHTI 2026 cybersecurity, AI hackathon - ANI News",
-    "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPZF9McHZZdnVlUmNIYmRvMzQzTHhFd1lYWFNzaFlwOEFhYWpxOWtzcmtHYzFhOFZVeHF0R3gzUnU5eGpJMG1rQ2FnaFpXcDR2RGgwSVhBSGJDcmZFTmpjQXdJdXhSUEtqMmp0VlpNNDFxMnhxT2w1QmJKbVhRYlJRWnRLd0ViTGtSclNVMUpxQkNaNjdzdkdhTTFCbFBWMzJ2ODZTa212by1Sa21kcUZhQ29n",
-    "source": "Google News",
-    "query": "hackathon Europe 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-18"
   },
   {
     "title": "Startup Sengal 2027",
@@ -512,42 +448,10 @@
     "discovered_on": "2026-12-17"
   },
   {
-    "title": "₦5 Million in Prizes for the Ogun Digital Summit 2026 Hackathon Application Call - After School Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9tVTRCQUIwa3dXRDVtLS1rZGFxUkZ6dEJMM21wS2hlUDhGSDBBZy1XWi1VbF9jYkM4Y2dqTWtmaGctZ2VKMmRwSGE4UkM0Mml2NnRmRENqd0xCTklmTWZwTko3Sm5weGZZckJ3bHhzRF9UR2Y4Wjg1VFVIMA",
-    "source": "Google News",
-    "query": "hackathon Africa 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "mevconomics.wtfMar 24th, 2023Mar 24th, 2023Summit",
     "discovery_url": "https://ethglobal.com/events/mevconomics-wtf",
     "source": "ETHGlobal",
     "query": "https://ethglobal.com/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "iQOO Hackathon 2026 launched as India’s first hybrid mobile development challenge - FoneArena.com",
-    "discovery_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPdmdHc0JaNHZsR1hfOGo1WGMwcHpaQUpSYWhESTEzRk42VVB1bVFlcXV4NW1tOGx6MVVoUDE1RWhZTVdvUmdfQmUtRUNheV80Smc1SlB0UzdqQkNualMyZjl1alphdzZPVnFTd1lkMzNaLWtqSExxX0RBS0VnZTk0NmcyU0dDVmlBQjBPU2dMbG9FdFVnNVhsSkNhdTVqNkXSAaQBQVVfeXFMTm54NllmeFg5d0Z6dkVITXR0VHhQMGFIMzloeFh3bmR1QjN1M2RjQ3Z0b2VYcVVMOWZQekdzS1BTNjVpZ2dNT2ZMM1dpbmZOWDM1N2FfaFZFU3VDVzZRNnNFcnVkTjVHWVpkZ0s0VFNWVzhGTTZuS0g3LVR6SkhON3pCcHlRMzNNRjhYc051dEZ5NlhnVUVpTjlwWURQanFJZU1WTV8",
-    "source": "Google News",
-    "query": "Reskilll hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "iQOO Hackathon 2026 Opens Top City Battles - Techgenyz",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBSMWM5aFJjdWhZTlR1bWNZeGxCc051b1prM2VDeERYWmZhQ0JIcEJjR2ptQVdYMGh3dkNPTDkzaGZmVW5LVWh6MjJCUGswV1FCREo3c0lPeUVIcGdjcmJlbEFTdTJYZw",
-    "source": "Google News",
-    "query": "Reskilll hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "iQOO Hackathon 2026 Opens Registrations Across India - Passionate In Marketing",
-    "discovery_url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPZjhlMlBXU0d5Y0ZCVXpUTm1YR25TYV9BVmNHQTRVbDhGRW9Xd3hHYWVwMmlQOUFwbFRhVG83WXg4X25MdHZYbVh1SlFLVktvclA5Q3FxaXBYbEhGN3pyOVJQNTBOMENQVkp2b2M1b2NCelo2N1Z6cUxRby1mRWtkeTRHd2MxNWxQQm9HZXlFVXZpSkNHX0NEUThyVGNqU09BYVR5Mkp5TVF5bXR5emhPU2RPQ1RqNTlqYTEtVXVjd3hSSjZtWlJOYzVhbW93ano0aF81eGxFMjBXZXJ0cC14VTE1c3dFd2pZaE1HSjg2WmpPeDQxSDJXR216dUZDS3ZUVWU3bjVaOUJBZDQ5aGxr",
-    "source": "Google News",
-    "query": "Reskilll hackathon 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
@@ -752,22 +656,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "Registration Open for 2026 H2O Hackathon Coding and Multimedia Competition - San Joaquin County Office Of Education",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNM2FTa1RtU1pBRGtnRmxDSkI2TGk4dXo2VTV6eFNMTlNzRVpnRm1hVVFfTUNsNXRCUFpRWkkzZ2l2U1hOZUUxZThoYWoxd2xaUy1wSUh2ZkJvdW1UVFpOSjVUUUVKTlkxOFVXVTRSVnljSXNOLXRDOVNFZ3N4c2wybGRJOWowb3dXWUc2SXlPV1djR3I1ZjB5eFdRLWVKTEw0RHYyOENDRDdIZUJNemZaQk1EUHhkNkFEZm9fbkc0MVhEWXRMLThUcA",
-    "source": "Google News",
-    "query": "university hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Ready to Build AI That Matters? Register for the Snowflake CoCo CLI Hackathon 2026 - YourStory.com",
-    "discovery_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQZ1BfUVJSSGl0TFRXcHBlZU9JZ3hSb1UxeXJuZUFkTHRaU3VtZHBxOWtIVDdsU0RFRTNXdG8zbjVNemhWWUFBdlkzY2JMMVBwM2dFa09BZmExWEE2cWFTSGo4Uk1UdUNZZFlwV0d5UkVxZmhIVHdqZks1SjRNZ0wyUFhXUEFzaWs3eDR3dGJrdE9DbGxraDYzcldDUnBLbHJTS2FCYnc3MGh6S2liMmZVYg",
-    "source": "Google News",
-    "query": "X hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Pump.fun Launches Investment Arm With $3M Hackathon - CoinMarketCap",
     "discovery_url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPU0Jlcl9OaVE1clpneTNsZGZfQ2JaTEdzd3B5cGVtTDduaHdpeXFkTnliZFF5VHd2SVo4b2lteDUzZEFqVXFrS053djNHTWs0amlaMk1STFpxWjZURjhGRUNFa0NqN3RINXh0b3FBWExOVk12a2RXOHJBWjRkTF9FM1pwdTJwejBYQmxKSy1BMHhyUVRMeDk1VUtndEhTZw",
     "source": "Google News",
@@ -960,14 +848,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "Perfect Corp. Showcases AI Skin, Beauty and Fashion APIs and Launches Global Hackathon at WeAreDevelopers Berlin 2026 | PERFECT - www.perfectcorp.com",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBQU0RfemJvSlkzalBWOEZjZ1d5aExib2pCOTRBYTY2aGJWSWRsaG8xQW1TVmFrSGczT3hJWHdCNUZrMlNiTEVPNVZwT0JPdzdHV2c5cXFNTldEN3duY2JHRnhvVGhlTTRN",
-    "source": "Google News",
-    "query": "Devpost hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Open AgentsApr 24th – May 6th, 2026Apr 24th – May 6th, 2026Online",
     "discovery_url": "https://ethglobal.com/events/openagents",
     "source": "ETHGlobal",
@@ -992,14 +872,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "OAS, Universidad Anáhuac México Launch 2026 Hackathon - Mirage News",
-    "discovery_url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPRXR6YjhnM3VBUU04X280U0pkOXptS0NrOEtsR2wza0lyNDRLTnE2NV9zSEExWVkzZXVxdXg2R0MydXI1ejhiclRub3c1ODctMldMb0I0d2hxVV8tcWZ6Nkx6WkJ4T1FtR3lOVURpQjJwT3NCcEZTdlBVZ2h5eEpqb2lFcHQ",
-    "source": "Google News",
-    "query": "hackathon México",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "National Taiwan U & IBM Hosted A Quantum Computing Hackathon - Quantum Zeitgeist",
     "discovery_url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9FeFNHc2stczFiX3FzV2lzcllFRWI1Z2Rzc05DRHo0eEtKOWRWZ0FyOWNFdGdOamR6RkdPVU1sX3EtUHFrODhmMUt5NXVnTndYWElHejFfUUV3ZUk0X05yZjhnWWtzTDJXQzV5cjJubEp5eGdXWmU0",
     "source": "Google News",
@@ -1012,14 +884,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOb0N2dWhIYXByZVRGSGZ2bW1fN0FzTjFHMTV3a19Ja2JEXzdQRnJnTDk4MnFCVzBnb3dMM0huejJLcXRGQk82NURLQm1FOGdCc2o4OHhGeG4yTW1iV1d4enhiSlNWWjFyNUhMaGtJWVZBc1BVQnhDRUxReW9GVlVNWV9nYm5XMHpUNlo0dmhPaVEycXM4M0c0eXJnYzN3UDItaTRyS3Z1c2FQc2hFMEh4dNIBtgFBVV95cUxQXzZtblp5bTZqbDhtR1oxTlJ2R3FxaDVSMEloUy14MWV5ZWdjUmNYajhaT2pnQmhXMXp3b0VNYnpRZlZoNTN4djdoYWxES3RFUkgwMlBtZDZkdFNuODFub19haXVnbkh5aDhmMzlURmZjOUJMcnlhQk9TZ3did1NDaHNRZ3RfLXdBWklqZkw3dG9MTGZlUUFfeGVUbVZTS1ZFWkp6NHE3VERuUUprTEhPS2R0cDZSdw",
     "source": "Google News",
     "query": "hackathon France",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "NIELIT Launches CYBER KUSHTI 2026: National Cybersecurity & AI Hackathon scores judgment rather than detection speed - Press Information Bureau",
-    "discovery_url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBjbmlqRzM3azRtU0VPM2xzdVZNcUtIMXJPTEV5cWhJdUR5UkVETy1lQVBGSzUxdGhaSjN4ZDNORV9JeDB4X2gwZHNfZWpmNUJNLXZVdWpfN2ZUSmJlaGM4S0wwX0ZReDdCaURLMVd0bDhnbXJVMmJ6M2pDSQ",
-    "source": "Google News",
-    "query": "university hackathon 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
@@ -1056,14 +920,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "Launch of the Asian Hackathon for Green Future 2026 with a Total Prize Pool of USD 24,000 - Macau Business",
-    "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOaGZFdVhTTTdUR0pybVlHUFVIUjg4RGdKYjdmVFdjWG93bUNYUkhqdjAzUGlmdzlKdzlpeVZBV3d2djJYdF9ZQVQxMkEwRmJMelM3RUVTa1pseXBxZVUxaW1XQ18wUVdqWDBzbnR5eTNGN21kWmhHSWNXOEZLTzNqQXRzT3dRTUtrNi1sOEp1aWxTRnNDbFRlUGVoT1VvbmotdUhiek9YZjZHV1NxQV8zTG1wTWh0QQ",
-    "source": "Google News",
-    "query": "hackathon Asia 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "LFGHOJan 12th – Jan 24th, 2024Jan 12th – Jan 24th, 2024Online",
     "discovery_url": "https://ethglobal.com/events/lfgho",
     "source": "ETHGlobal",
@@ -1084,22 +940,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPMlFNZ3BuMU53UnAwRXhEZUxzdGt6UEpCZmJibUpEQW16S2Zma1d0RmtEakJPeHJ3Ymc1dkNnNUlGNDN0WTY0dHY1bkVQZ0Y1TThiU0ZwTWJ5NjhEWEZVdEdncVFIbUROVi1La3FoQ3JWcEczOWRLLU10T09NUFE0YldNU0tOcWgxSkxKU2xaZjNnME5hWVE",
     "source": "Google News",
     "query": "hackathon Middle East 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Indian Army Cyber Quest 2026 hackathon: Who can apply, rewards and more - The Indian Express",
-    "discovery_url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPaEpIc2pkUXZPZVlXbzhEOWhmZXh4TnZMamp6ZS1kb1p6M1VYVVJ2MXFpR1gtUXdwTGEzUzBRdW1DbGYzRzZDTjByUExyWkxsR3plcFNtdldzSW5fNDRhSnVzTnhVS2RBWG02ZzZmcHVRRlYtQWJXdm04SU1LZWtsZzd3VzJnaHJZU3BzUlVOMmNuQ1pGT0RXeEJqM3dzVlM2TG1Xb3YySkNuSUotM1M3LVdVaWhFMEFxWkstQTV1ODhxRDRYNWNXeno2ODRrMFd1SS1zb1ZfMNIB3gFBVV95cUxNYldGYzFuTjgxbnJLbHU0QTdGVHZZMWdKTi1YSnhSdmQwcURaN3hiS0g1OUxUU05GRjVJWVhXVWNpMzh3Y0tGQnQyN09rMTE0X3A4bVZfVFY3Q2kwVmMyVWl6YW1GYnBDSjcwWmJQUkdta1I5ckFnaUswTWJtbGRTMXpMME1KWXdFQXotQl9lMTg4ODd4Y2U1Tm5jTFdxek1GLVFtZ2w3QU00ZWxxaUpzb2VZaHdIVTJlNGVRLXlPNTMzU0F0djhucWdDZEVqYnVCa0t5QWNxell5WmVvS0E",
-    "source": "Google News",
-    "query": "Reddit hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "IIT Madras launches AI road safety hackathon 2026 for students; check details and participation rules - The Times of India",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQbmlaendGQUpzUG5VQmJoVzJXdjk4WWN0WGpYQ1lsTVZWN2ZlQTJjazVzR1l3bndNNkU1ZllYZnNveWY0NE1IT0VQNl9naUJMcm5sWDVHb0RWVTRvV05QRXBFNjItRHFvR05DRU1uTllBaE9jdWhLYjZVRFBERzVKS3V4eEVfd25GbDBuZDQ5c2ZEdDB5d0E0cXR2dkxhc0R6djB2Y09DeElRX2hLeFRaX0N1cFFaeFRKUGJ2dUxJdmJiWmd1eEJDNVd6VlFwaUh1VWx5TzJQUmFfX3RsekxaZUtiRDMzVFFSdDZOMmJ3ck5ZZkJzSm9pQXhzTkp0eXFRU0h0TXFQMkPSAY4CQVVfeXFMTW1xa1dfMGN2WjFVMWdzWEhlTlctVHBMMDVmTDREZGg5Vlo2M3ZJVXVHLWtsemhXeVlDV2dqSEFHT184TDlZekNpUEE1Vkh2SnJjV2hIZEtUdXpDMDRYZE94SHhrUkRjZ29qS0sxSy15ajZqNDM0RFNhcldSTGEzaWVRTEFpT3E2WWxhMEN0ZGNXa1FIeDJfYjUzWTk5ZUJLMmdzQ082eDhyQTFuNW80R2tlQ2JlMjgxbEFWeEJBNVItU1FRaW1tSzVUNHFHUjlTeVlIdjhoMnBtOHdhN0loMWdJNmVWMktGTDk3ZnptMDgxQXd5MHFqNWJ3QkRfZGd3Q09hR1NHcjFrTzktUUVR",
-    "source": "Google News",
-    "query": "Unstop hackathon 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
@@ -1168,14 +1008,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "GirlCode opens registration for 2026 Pan-African Hackathon - ITWeb",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNejZYcEVpVlJPd2hhVFNNTC1XeTZoc3ZxV0hDaVdzVzR2UTBMU2xXV01hVm01OHFkVDAzMVd2NWhreXp1X0ZYUVh4RUFEQ2NkVGhva05DcDlGRFNMalo2NlJ0SEM2cW5SdktfTElGOWdQNzZuUTNQMWZYck1lcTl1dXVZQ191azJZemo3V0M1M2JjWTZuSkd1U0NYU1pGdlVwQm1vZWM4TDlYNTA",
-    "source": "Google News",
-    "query": "hackathon Africa 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Germany hosts coronavirus pandemic hackathon - DW.com",
     "discovery_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNS2syRUpiNHhMU2ltWTdialpDOGwxR0RkMGwtdjkzbFFVYkdYSHg2MWRWa05UUEMzV1pOUWFBS1Nlb1NHZGFGck93bHYyNlFSa2tkMkdOTkpIX2RzSjlqYWd0eXZvbTRHLVI5VGJkMEl2VWFIVTBwYUY5c3FSelVXeFpnYUtLUXlDdmVMbnFjSTHSAZABQVVfeXFMTVBXbENTZjRHaGxuVkI4MWhubVptVzlBWmktQkxia0NFRzRNa0hTVzRIazNTbzhoc2NJSDFNTTBfdXlVN3RWY1Jkd2pSa0Zhb29BOWgtRjk0enZ3cTBkRktXOEJqRGlxUHg0NlpYbGF3aXBHWUI5MUhCLXFKQS1tYjZPS2hKMmdsZmhyYm14UFlB",
     "source": "Google News",
@@ -1192,26 +1024,10 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "From Hosting To Hackathons: Karma Enterprises Brings Rack It Up 2026 - ED Times",
-    "discovery_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOeno1b3pzLS1hWE9xMHNHbjBINmh0RnR0eVFlNk44SjZXRUVEZFhGRmthZFc3bzNhUGplTHJ1aVdva1RzTVExaVBhb2NrbEVVREpHR0RLMGtTTElqX2dZTFNDS2ZzeHdZcGJkY3VDWHJmSzBZWTl2UUQwcmZNc2tzVUJBN3VXRmxzNFBaRWt1RTM",
-    "source": "Google News",
-    "query": "Unstop hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "FrameworksMar 22nd – Mar 24th, 2024Mar 22nd – Mar 24th, 2024Online",
     "discovery_url": "https://ethglobal.com/events/frameworks",
     "source": "ETHGlobal",
     "query": "https://ethglobal.com/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Fostering Young Technosociopreneurs: IPB University Launches ASA 2026 and the PRIME STeP Hackathon - IPB University",
-    "discovery_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOMW1RWGVtZHlYekxFb2VYd2RsUDhVcHU3RnVGNzc5UE42V3NfYUVjRDZUQnBzbFpxMldhU0xDajR5ZUx6bkp1UHZ6YzRSTFMzNV8xdmp1Tk9jTDBFUVJqTnQ2c3VGZ0tya05rUzBDMWFXbklxeXZRVEN3V21naDlhV3JBU3dndGRZdDJuWmRTRkFtTkpkOUVEbmwwQ2l1S1VVR2xDRHdUaW5RYzRyS2E2MVZfejF3U2ZRVjMzSUJpR2ZoS3JVTnhUNHp6NXdvU2lXNW82ZDRn",
-    "source": "Google News",
-    "query": "hackathon Indonesia",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
@@ -1248,14 +1064,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "Entries Open: UNESCO Youth Hackathon 2026 - fundsforNGOs - Grants and Resources for Sustainability",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQTjhPdVY5NEh0ZHZ0MlBCRER4X3BjbkRiTXhmSTdzSzR2SS1LTHhTcWlTWmNTZjRZT0JBeUJOcWVWaHFKMFpsak9EY0N1MTJNOGtOMVctbWM4clJack5KQzdEbS1hY24tU1V6c1MtYlJnNzhVanZBbnpzbnBhN1Z0NEdXRXFYSnRiTUHSAY8BQVVfeXFMUGw1SnI0U3FvYkJyMkVRRC1RYVdVbTY4Uy1jaFJVb2R5aFQtaWVzYWtOa0xHa095Tm9JRWM1WHoxX0I0T3M4Vk1lZ21LRVFBS0J2YmppLXhKSXVwdGNjSUdYSDJlMW5ZaHUtQ2tCX0FuakpaT05Mb1RyclZVUDR0MnJzdVlGUC1NWk9oNmNkSUE",
-    "source": "Google News",
-    "query": "hackathon North America 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Egypt launches AI hackathon to develop innovative government services - iAfrica.com",
     "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNQjA0R09Pd0d0VU9OZERrOGdGWHMyNFd1MVdteXVfQ0tvb0FZTU1kUEp6MFVrS2RWVHhpRktsSUZ6QThBTHhUZ1RNQ0szZGdvcTR5S3JCU0FSMUFFbFdMcGstczN6U1ZJQm81VUEyUnRRT19QcWx6UVVZY092bG42Qnpya254SW5Xb2pwZm5UaXVPVEFG",
     "source": "Google News",
@@ -1268,14 +1076,6 @@
     "discovery_url": "https://news.google.com/rss/articles/CBMiP0FVX3lxTE43VFQtSGhORklLUnAxMnFFLWtOVFZBdXlGbDlXamZGM0p5anBPRzY3cXdUdFRFNjZWTm9VeXJUMA",
     "source": "Google News",
     "query": "hackathon مصر",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "EUDIS Defence Hackathon Spring 2026 opens call for participants - https://defence-industry-space.ec.europa.eu/",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcUdjSmV6VURoWlRHLWY0LUx0TXFYSWRYTHlhWXNnTEVfOXpoc0NwZ2JFX1hVYU1Tc1oxVmNMMVc4TW1xS1FzS1RUN0c5Q3NtbGhJdzA4LW5pa1NuYjEtODl3cHB2Mkt0VWNDdXpxUHJSdmpYUTFzUDR0cGZjU29wZElqbjlMU3J5SDlnTmVXVEhkQmRWQWRNSUxwb0FtLWRGQ2pCaG5iVmlHS1hIUlZnLW4xMXNIeTdI",
-    "source": "Google News",
-    "query": "hackathon Europe 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
@@ -1544,22 +1344,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "E-GOV’A Hackathon 2026: Registration Deadline Extended to October 12 - Digital Business Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPQ0tWOC1fN3I0RTRIYTlUbkJRbUV1cEJiczF6VVpwZS1yVXF5MGFUbXliOExEcEIyem5uVWtGcUttY004T3VXd2ZWSFN2ZVJhTUR0b08ySkNRMmt1VnFPMG82QU1MbklBTWNzSTUwLXVqMTZRS2prTFBVcy1kMFBGb0lhMlhHSnd4V0p3MUZMM2M2c3FRSFJRb2dKVTV3NHhUcU1ibkJyTjY",
-    "source": "Google News",
-    "query": "hackathon Africa 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Daffodil International University to host AI Hackathon 2026 with global collaboration - bdnews24.com",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9McDNiNGtKWE1BTjUyWGFqRUViZVVUWTJHZFE5SFdTSVNtMVFHeTVVbUJHNkJDWHFCRHdDWnBnY1NvTF9SaS0zdkdNaEgwTjZWRHc",
-    "source": "Google News",
-    "query": "LinkedIn hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Cowork with ETHGlobal in Barcelona with ETH SpainJul 16th, 2026Jul 16th, 2026BarcelonaSpainCo-working",
     "discovery_url": "https://ethglobal.com/events/cowork-with-ethglobal-in-barcelona-with-eth-spain-rxpyf",
     "source": "ETHGlobal",
@@ -1604,30 +1388,6 @@
     "discovery_url": "https://ethglobal.com/events/censorship-wtf-istanbul",
     "source": "ETHGlobal",
     "query": "https://ethglobal.com/events",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Call for Satellite Hosts: Wiki Indaba Hackathon 2026 - Wikimedia.org",
-    "discovery_url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNMklUS3dPTFdFR3pDTGFGU3JqNGlOa0tJdVpXLXA2VC1UaURHQ1ZUNW5IYXV4WExtVU9GUU40N2tUbnh5bVVqUFJDNi1JU19aLTVyLVRDc3lkMlMxdlhiWUgxb1gzaHliS1ZERExDa0R1ZWZfWVhEU0dnRlJXOXozd3RRWHNEY0RXaERfTXhLQThVTkpq",
-    "source": "Google News",
-    "query": "hackathon Africa 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Call For Applications: World Bank Group Small AI for Development Hackathon Challenge 2026 - MSME Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQeWdIeHo2RE5xQ3dXSjJoUkI0NmpVbjN2UzVnTU82TE9xS3lJQzNUbUZpUWQweTBJUHNzNC1uRUx1VUhJdGlCcFNNVGJTOFg1THphZFRqT1F2SnNGT0dCNHBPeG42VTR4enVScWdNaFp6cW5rZmpnYVB5bzdadWtDTmdkYThVM1dtSnhjU05sN1V5a2IyWm82d3hvYlpBTTJ6NGZjWnhzWDNYQzlneG1jNnRGVTYxbnZ5YlE",
-    "source": "Google News",
-    "query": "hackathon Afrique",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Call For Applications: Sandbox Africa Hackathon 2026 ( Up to ₦10 Million in Cash Prizes) - MSME Africa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPQWt6Wk5GTVFDWmduUXNkdGdsdEJoMWtzem5OamFwMlFJUkFNQlJDUVBTRjRKMHNnaTAwd043ekx2dXp2cWl3ZWNOVVVLa2I4SndmTk9ncjI0Wk9NclJCbXVqenFLZDJLRGlPZzJ1dVpBRzJ3NU1HSnN3VkhJSVFLODllZ2lVdmJ2aHRsUTdaU3NnRVFiYmsyTmRzejlpTmhvQ1RFdEY3T1BxLUlKczF5MEd0VzFYbjlfd1JuTFpXSWlQbk1fWEZtbzZQbGdpSVhB",
-    "source": "Google News",
-    "query": "hackathon Africa 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
@@ -1696,14 +1456,6 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "Batam Innovation Center announces Batam Singapore Hackathon 2026, invites global experts to participate - Issuewire.com",
-    "discovery_url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQbEYyc0dyVjNXNG5rMHBQODdzVXhWN0xVRXllVHQ4RG5qd0RjS2E3eHpGWnMyS056TFZ4SDB4NzU5dlplYi1JZVVuQzFmOEdQYUtzUDJPTlN5RXJQcTE2ZjRndDdYcnN2eWdJaDZ5aGgwUUFyZzFRU3U5MDBlUUhuRFpMeG1kbDdSQzVidHlHVjhPZnoxbTdWb3A1UjdPU0EySy1jdS1CRDBIMWhPQUtJdUdnMkZad21RaUdEMlh6X05Cbk03aFljcEdYaTdqVWYycTgwSmhidXFTVVI2d1E",
-    "source": "Google News",
-    "query": "LinkedIn hackathon 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Autonomous WorldsExplore Autonomous Worlds and MUD with 0xPARC, Lattice, and ETHGlobalMay 18th – May 26th, 2023May 18th – May 26th, 2023Online",
     "discovery_url": "https://ethglobal.com/events/autonomous",
     "source": "ETHGlobal",
@@ -1744,26 +1496,10 @@
     "discovered_on": "2026-12-16"
   },
   {
-    "title": "Applications for the Hackathon Climate U 2026 - Faculdade de Ciências da Universidade de Lisboa",
-    "discovery_url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOVWRVOTJqMTBOeVRaVXk0aVBMdU5PUm5WdE1PYXlteEJvSVhmODJ1Rkx4c200ZEQ1b2VNUjNfZHlnUFJ5SGRoNlZFcnRTQjJqdmM0ZTdTSkROVmZib1R2enVwTjJDY3hUcF92d0NaSkQ1VmJSV3FhWFUzVUk3TWxFTg",
-    "source": "Google News",
-    "query": "hackathon inscrição",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
     "title": "Announcing-inaugural-GSMA-MENA-Open-Gateway-Hackathon - GSMA",
     "discovery_url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNQldJX3RYNGc1eFNDMTRGb1dpSzNBb3BVeGVHTlRDdW41bTI5a0pYVVpaeHcwZVg3QmJuc2FsdU1OYVVUdXBKOXN4MzBmek8teWJMNHRrRWpGNUY2Q0FhaHo5RGptVTJvQ0pVYWxkUURUV2VrWGZyYjl4WDJROUt3NDB1VDJEWG9TUlljTmkyWlZ4YWZyYlgwb2VuMUdTeWFOTV9icE16T1Nld1JCQUM5OVhB",
     "source": "Google News",
     "query": "hackathon North America 2026 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-16"
-  },
-  {
-    "title": "Announcing the Relate by Neo4j Hackathon 2026: Build AI Agents on an Embedded Graph Database - Neo4j",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNUEVwU2RzRlBsSUZiT2hYazFpbFkyTnhZNE9ndTVlR3gyNldoV1hFSkJOQnRsczdPaW9zVjUweWJvSWM0d01VR1p1YXNRM3RVQjAyY0pfNzVxZmZfWEYyV1hCOHF1U2hnamZodWtEMEtTRGRYOFozNE4xU2J3bVdHUzNlcjNlbmhtZjlQT1Nzam5EcExlem5qLThJNHQtU2FDX0JLQ1FsSE1RZG9WTXU4Q19iU0llZ2UzcW9QaTRJcndxRi1jZzFyMjBB",
-    "source": "Google News",
-    "query": "Devpost hackathon 2026 registration",
     "status": "unverified",
     "discovered_on": "2026-12-16"
   },
@@ -1872,14 +1608,6 @@
     "discovered_on": "2026-12-14"
   },
   {
-    "title": "Registration for NASA Space Apps 2026 Hackathon Now Open in Turkmenistan - Arzuw.news",
-    "discovery_url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOTXJ1NjhuVjdrYVd2YldxY04yQ2x6TXFJdHF3WHpkV1NmVlpHYVNoeE1LcVNSOF8xT2xHZFYzVjJMTGd3UnRuMnNwQU1BbVBVVzZPVGxUMXpLandSbXlsZEhReTFLbmdncV85N2JYX2ZfcFpMd0NreVl0bWxDVmJDdWR3VG9NYzlDN1ZRRFg5T1JRSnFsTXE2Q0FST3NMXzZCR2gw?oc=5",
-    "query": "university hackathon 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-14",
-    "source": "Google News"
-  },
-  {
     "title": "QWER Hacks",
     "discovery_url": "https://qwerhacks.com/",
     "source": "MLH",
@@ -1894,14 +1622,6 @@
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "NASA Space Apps Challenge 2026: Global Hackathon Registration Opens August 26| Free Participation Open to Applicants Worldwide - Global South Opportunities",
-    "discovery_url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBiQ1haMUk5VDFkeHFWcUkwU05WMDh0VmFEbnl4TGRyQUFRcTBNWWszWEdBWkZTUE1tRGJKcHdlTWcwNG9LSHM2N0VOTlNnOThYOThfMC13ckg1SjJKT2JuX0JTTjRXdFlMZ1lF?oc=5",
-    "query": "X hackathon 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-14",
-    "source": "Google News"
   },
   {
     "title": "McHacks 14",
@@ -1984,14 +1704,6 @@
     "discovered_on": "2026-12-14"
   },
   {
-    "title": "Hack Nexus 2027",
-    "discovery_url": "https://hack-nexus.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
-  },
-  {
     "title": "Hack Canada 2027",
     "discovery_url": "https://hackcanada.org/",
     "source": "MLH",
@@ -2014,22 +1726,6 @@
     "status": "unverified",
     "discovered_on": "2026-12-14",
     "source": "Google News"
-  },
-  {
-    "title": "Galgotias University Hosts Smart India Hackathon 2026 Pre-Qualifier For Deep Tech Innovations - Shiksha.com",
-    "discovery_url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQNldGbVIzb1JIMUVJUGZKRFlTc3prMXV0QlhzZTVETk91MjJIR3E2NjViLV9xbVNDdWpESVlPNXc4MHh4R0RiSDl1N3FlVFBWYjU0d2p3R1pTM2h4ODlYdDl4NXlOYnNsSFJOb2R6S2FvZS1OR2o3a3FSazJMSFZnV19heTFZX0M0bEZVaE43TEl4dkZJSFpxWlFOV1JxUkdPTVRXcU1DR2ViZEpONnZfUE5sR3JvVmVtZnNqWHh2T3d4WGh6MEowRG9KeThRS3RtSWhXMmQtYUphd1hj?oc=5",
-    "query": "university hackathon 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-14",
-    "source": "Google News"
-  },
-  {
-    "title": "GOA BUILDATHON 27",
-    "discovery_url": "https://goa-buildathon.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2026-12-14"
   },
   {
     "title": "ElleHacks",
@@ -2072,14 +1768,6 @@
     "source": "Google News"
   },
   {
-    "title": "Call for Applications: AI Fiqh Hackathon in Islamic Finance 2026 (Malaysia) - fundsforNGOs - Grants and Resources for Sustainability",
-    "discovery_url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPZ2lnMm4wM2JNRk91T1VsOTlORjh0eERYSU1NQUZGSEp6alZFMjlsVHJjWWt6bVoyWUZqbGNEeWRRYThfU0JmWVdHQ19RUjFJQ2FVcUN0TURNWDY4YTBuTS1LdTBseVYyVWhDZHd2WWJ4VlZfWGJicEI3bGtKcHpUSmtZd3gxNTBiejRmbFFnZmdMYWFYY2dHUEZWVDgzQ2dsbW1MQ1FQVmlCQVJnbnpDZFR3Q0ZRX3VReENXTFlEekY2U29x0gHKAUFVX3lxTE15ZUdHUW5SLUFia2tYckRoSlJySjlMbllfRk5QVm5VbktYWWRzX2JKS1JMbVQwSmxkSkNYaWZXNE9UMkNqZFNzWHFVWkdUU1BaTkRqZFhqTWFsQjZmTFhVQS1PeDRhb3ZDYzVDeGdkdGdXYUtPR2xkSXkxeVgwMkkxMUJjaXU2NU1MNmloM3NybzhYN0JTT2RqTDJ4QThKTEZkYUowckRjVFRSTy1GQ0I0RlB3czBENW9vendSVzY1SlZ0dHB0R0NxRkE?oc=5",
-    "query": "hackathon Africa 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-14",
-    "source": "Google News"
-  },
-  {
     "title": "Call For Applications: HelpMum CareCode Hackathon For Students, New - MSME Africa",
     "discovery_url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNYmdsSlhVU1U1ODlwOXhuR1RNbEN1Y1cxTU1ZQ1psUmRnc2tEaFBrZDRYVlB3U2tPRC1HWDNQU3VXLWlsZFBiQnRkQjJXb2p1aFNsRkFkS2MySjFfa1B3d1NTNHBZRTMyajFRcENlS2kzeXFOR2hEMHZlcmVGOTVlUUgwOUZhazRFNlJQME5NeGl1YUVCbko5elY1SEFwNUpNbFZSQW9VaDV2ZkJBSFloeUVKSWtFRERKWWVoQ3lhOWtZWFZJeG9wMGh2YXNxaGc2WjJ1NHVTVkZSOWZ5V0RIUUZ5Y0hEXzlRc2wtWjF0UGxubWp6ZUlRTzJIUUtFNjlG?oc=5",
     "query": "hackathon Africa 2027 registration",
@@ -2102,13 +1790,5 @@
     "query": "https://www.mlh.com/seasons/2027/events",
     "status": "unverified",
     "discovered_on": "2026-12-14"
-  },
-  {
-    "title": "Atomic Hack India 2026: IIT Bombay and Rosatom Launch National Hackathon for Engineering Students - Jagran Josh",
-    "discovery_url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOaW5NRlEySjZLSjVIMDg2N0xxQUd0ZG1NUUptNnRGbHRQT3oyRVA5UnVzSDZ1NjhjYW9rdHlPWHh0Q3BHUmVKUy1pdGxQcS1nZmNURGsyVmNSc3BobzBIVWo5UkwxcGNmRE9GS1RMZWtKNkhubGlQb2xlWWphNnVELTYzQVFhdmYzRnNZZjJ5QXVzODJ0djI5WTF6SEtERGdQdjhTQW1aOVgwUVk2OUd4dFJ1eGlMN0twaFY4Y0dTRHNPUWJjTTJid1llYmFseVFJ0gHXAUFVX3lxTE82b2t5SWNRamZtR21YckVHRGstNlR2ci1HWE02WDBiQVBnNHF4di02UTZnSDJwN0JTQ3FhLTdSaUJVamNHd2pLbGlZNEVGZGlaSWlmSXp2Sl9jV0pxUWd4V1FpVVQ5dmJzTTVTYVp6OUwxVHhBNjlzNWxMMmVidlJOcVlLd2dMcFU4azBuNzVzNlpiOUhWZnR5Y0tFUVF0d3VhU1VuaVFDa3l6MU5MS1BOZG9iejJrcmhoYVVhWElHbldKUTNOdHd2a0xRUVNKQ3NxOHdIY1hR?oc=5",
-    "query": "HackIndia hackathon 2027 registration",
-    "status": "unverified",
-    "discovered_on": "2026-12-14",
-    "source": "Google News"
   }
 ]

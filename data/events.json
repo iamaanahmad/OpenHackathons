@@ -877,14 +877,14 @@
     "id": "simats-hack-2027",
     "name": "HACK 2027 (SIMATS Engineering)",
     "organizer": "SIMATS Engineering",
-    "description": "Submit a PPT online through Devfolio. Shortlisted teams attend the in-person February 18–19 final at SIMATS Engineering; the January 20 date is for Round 1 submissions, not a confirmed registration cutoff.",
+    "description": "Submit an idea PPT through Devfolio for Round 1. Shortlisted teams attend the February 18–19 final in Chennai. The organizer says PPT submissions run through January 20, while Devfolio lists registration closing at 12:00 AM IST that day. Confirm the exact cutoff on Devfolio before applying. Prize figures also differ across the two official pages.",
     "start_date": "2027-01-01",
     "end_date": "2027-02-19",
     "deadline": "2027-01-20",
-    "deadline_label": "Round 1 PPT due 20 Jan 2027 (time not stated)",
+    "deadline_label": "20 Jan 2027; Devfolio says 12:00 AM IST, organizer says PPTs through Jan 20",
     "region": "Asia",
     "country": "India",
-    "city": null,
+    "city": "Chennai",
     "mode": "hybrid",
     "technologies": [],
     "eligibility": "Undergraduate and postgraduate students in engineering, science, or technology. Shortlisted teams must attend the in-person final.",
@@ -892,7 +892,7 @@
     "prize": {
       "amount": 200000,
       "currency": "INR",
-      "label": "₹2 lakh advertised prize pool (cash, perks and credits)"
+      "label": "Organizer advertises ₹2 lakh incl perks; Devfolio shows ₹18,000"
     },
     "travel_sponsorship": null,
     "fee": "Free online round; ₹199 per person for shortlisted teams",
@@ -900,12 +900,13 @@
     "official_url": "https://hack2027.in/",
     "source_urls": [
       "https://hack2027.in/",
-      "https://hack2027.devfolio.co/overview"
+      "https://hack2027.devfolio.co/overview",
+      "https://hack2027.devfolio.co/schedule"
     ],
-    "last_verified": "2026-12-15",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-15",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
