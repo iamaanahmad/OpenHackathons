@@ -1,5 +1,48 @@
 [
   {
+    "id": "day-zero-amritapuri-2027",
+    "name": "DAY ZERO 2027",
+    "organizer": "Team Synapz, Amrita Vishwa Vidyapeetham",
+    "description": "Startup-focused hackathon with two filtering rounds and a 24-hour on-campus finale in Vallikavu on 6–7 March. The organizer lists healthcare, automobile, defence, education, hardware, and open innovation tracks.",
+    "start_date": "2027-03-06",
+    "end_date": "2027-03-07",
+    "deadline": "2027-01-25T00:00:00+05:30",
+    "deadline_label": "Registration closes 25 Jan 2027, 12:00 AM IST",
+    "region": "Asia",
+    "country": "India",
+    "city": "Vallikavu",
+    "mode": "offline",
+    "technologies": ["Software", "Hardware"],
+    "eligibility": "Students, developers, designers, builders, and aspiring founders. Teams need 2–4 members. No residency rule is stated.",
+    "team_size": "2–4",
+    "prize": {
+      "amount": 100000,
+      "currency": "INR",
+      "label": "Up to ₹1,00,000 in listed prizes"
+    },
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": ["Healthcare", "Automobile", "Defence", "Education", "Hardware", "Open innovation"],
+    "official_url": "https://day-zero27.devfolio.co/",
+    "source_urls": [
+      "https://day-zero27.devfolio.co/",
+      "https://day-zero27.devfolio.co/schedule",
+      "https://day-zero27.devfolio.co/prizes"
+    ],
+    "last_verified": "2027-01-01",
+    "featured": false,
+    "added_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "No residency rule is published; finalists attend the on-campus event in Vallikavu, India."
+    }
+  },
+  {
     "id": "water4future-students-2027",
     "name": "Water4Future Students Hackathon 2027",
     "organizer": "UNESCO ICIREWARD International Centre, University of Montpellier",
@@ -4848,27 +4891,26 @@
     "eligibility": "Digital professionals worldwide may enter solo or in teams of 1–5. Organizer, jury, and relevant partner affiliates cannot compete; see official rules.",
     "team_size": "1–5",
     "prize": {
-      "amount": 4000,
-      "currency": "USD",
-      "label": "$4,000 cash pool across four tracks; $800 first place per track"
+    "amount": 4050,
+    "currency": "USD",
+    "label": "$4,050 cash pool across three tracks; $1,100 first place per track"
     },
     "travel_sponsorship": false,
     "fee": "Free",
     "tracks": [
       "Development & Engineering",
-      "Product & Design",
-      "Data & AI",
-      "Entrepreneurship & Innovation"
+    "Data & AI",
+    "Product & Business"
     ],
     "official_url": "https://genesis.smartsng.dev/en",
     "source_urls": [
       "https://genesis.smartsng.dev/en",
       "https://genesis.smartsng.dev/en/rules"
     ],
-    "last_verified": "2026-12-31",
+  "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-29",
-    "updated_at": "2026-12-29",
+  "updated_at": "2027-01-01",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
