@@ -1,13 +1,5 @@
 [
   {
-    "title": "Hacktonix'27",
-    "discovery_url": "https://hacktonix-27.devfolio.co/",
-    "source": "Devfolio",
-    "query": "https://devfolio.co/hackathons",
-    "status": "unverified",
-    "discovered_on": "2027-01-01"
-  },
-  {
     "title": "HACK2027",
     "discovery_url": "https://hack2027.devfolio.co/",
     "source": "Devfolio",
@@ -16,16 +8,16 @@
     "discovered_on": "2027-01-01"
   },
   {
-    "title": "DAY ZERO 2027",
-    "discovery_url": "https://day-zero27.devfolio.co/",
+    "title": "EDUC-A-THON '27",
+    "discovery_url": "https://educathon.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
     "discovered_on": "2027-01-01"
   },
   {
-    "title": "CUREX 2K27 National-Level Hackathon",
-    "discovery_url": "https://curex-2k27.devfolio.co/",
+    "title": "DAY ZERO 2027",
+    "discovery_url": "https://day-zero27.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
@@ -44,6 +36,14 @@
     "discovery_url": "https://astrathon.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
+    "status": "unverified",
+    "discovered_on": "2027-01-01"
+  },
+  {
+    "title": "A New SMU Scholarship Is Open to Singapore-India Hackathon Participants - danamic",
+    "discovery_url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa1FsREQxLUtsMTd4QWhma3R5dGljSkhJNzRtNUZfRTcwVlh2Z0g5SHJsc1NRMVFSMHh1S0VLVjVFcUhRTE9JQU91OGFWY21vTVRfVlZPdzU5S0JjYlZOeUNfSzRDN0xaUTRPU0xxTmx3N3FOdncydV9OUVJUS28zMEJRZ28wSTUzVDFPYUN0TDJ2NjNxQ2laWEZuazg0cEZoUHJpZFNheUpXd2Ff",
+    "source": "Google News",
+    "query": "hackathon India",
     "status": "unverified",
     "discovered_on": "2027-01-01"
   },
