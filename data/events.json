@@ -1225,7 +1225,7 @@
     "id": "callin-voice-ai-2027",
     "name": "Callin.io Hackathon: January Edition",
     "organizer": "Callin.io",
-    "description": "Build a reliable phone agent or developer tool using Callin.io during the 48-hour build; declare reused code and AI tooling. Use consented test numbers only and disclose the AI. Submit repo, up-to-3-minute video and one-page summary by Jan 10, 6 PM Rome time.",
+    "description": "Build a Callin.io voice-agent quality system during the Jan 8–10 event. Detect, diagnose, and fix problems, then compare 30 required calls. Submit public code, call results with evidence, and a video of up to three minutes by Jan 10, 6 PM Rome time.",
     "start_date": "2027-01-08",
     "end_date": "2027-01-10",
     "deadline": "2027-01-07T23:59:00+01:00",
@@ -1249,20 +1249,17 @@
     "travel_sponsorship": null,
     "fee": "Free",
     "tracks": [
-      "Testing and simulation",
-      "Natural conversation",
-      "Safe actions",
-      "Human handoff",
-      "Open track"
+      "Voice-agent reliability challenge"
     ],
     "official_url": "https://callin.io/hackathon",
     "source_urls": [
-      "https://callin.io/hackathon"
+      "https://callin.io/hackathon",
+      "https://callin.io/hackathon/brief"
     ],
-    "last_verified": "2026-12-27",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-15",
-    "updated_at": "2026-12-24",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
@@ -1897,7 +1894,7 @@
     "id": "checkpoint-1-games-for-good-2027",
     "name": "Checkpoint 1: Games for Good",
     "organizer": "Checkpoint",
-    "description": "A 48-hour game jam to build a new game for social good. Create code and assets within the event window.",
+    "description": "Build a new social-good game during Jan 8–10. Devpost lists $18,221 in cash, but its individual prize descriptions say no cash. Confirm prize terms with the organizer before relying on them.",
     "start_date": "2027-01-08",
     "end_date": "2027-01-10",
     "deadline": "2027-01-10T19:00:00+07:00",
@@ -1913,9 +1910,9 @@
     "eligibility": "Ages 13–18 at registration, with parent or guardian permission. Devpost account required.",
     "team_size": "1–4",
     "prize": {
-      "amount": 16393,
+      "amount": null,
       "currency": "USD",
-      "label": "$16,393 advertised in-kind prize value (not cash)"
+      "label": "Prize terms conflict: $18,221 cash headline; item details say no cash"
     },
     "travel_sponsorship": null,
     "fee": "Free",
@@ -1927,10 +1924,10 @@
       "https://checkpoint-1.devpost.com/",
       "https://checkpoint-1.devpost.com/rules"
     ],
-    "last_verified": "2026-12-17",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-17",
-    "updated_at": "2026-12-17",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {

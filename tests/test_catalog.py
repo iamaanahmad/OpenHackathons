@@ -24,6 +24,18 @@ class CatalogTests(unittest.TestCase):
         events[1]['official_url'] = events[0]['official_url']
         self.assertTrue(any('duplicate official URL' in error for error in validate(events)))
 
+    def test_conflicting_prize_can_have_unknown_amount(self):
+        event = copy.deepcopy(self.events[0])
+        event['prize'] = {'amount': None, 'currency': 'USD', 'label': 'Prize terms conflict'}
+        self.assertEqual(validate([event]), [])
+        with TemporaryDirectory() as temporary:
+            root = Path(temporary)
+            with patch('scripts.catalog.ROOT', root), patch('scripts.catalog.SITE', root / 'site'):
+                render([event], datetime(2027, 1, 1, tzinfo=timezone.utc))
+                self.assertIn('Prize terms conflict', (root / 'site/index.html').read_text())
+        event['prize']['amount'] = -1
+        self.assertTrue(any('invalid prize' in error for error in validate([event])))
+
     def test_invalid_date_and_naive_time_are_rejected(self):
         for value in ('tomorrow', '2027-01-01T15:00:00'):
             events = copy.deepcopy(self.events[:1])
