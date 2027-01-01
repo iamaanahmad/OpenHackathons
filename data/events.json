@@ -1,5 +1,99 @@
 [
   {
+    "last_verified": "2027-01-01",
+    "featured": false,
+    "added_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "city": null,
+    "mode": "online",
+    "id": "asia-hackathon-devharbour-2027",
+    "name": "Asia Hackathon 2027",
+    "organizer": "DevHarbour",
+    "description": "Free one-day individual online competition. One problem statement released Jan 3; create a fresh solution and submit a working prototype and source repository. AI tools allowed with disclosure. Cash prizes separate from partner rewards and conditional internships.",
+    "start_date": "2027-01-03",
+    "end_date": "2027-01-03",
+    "deadline": "2027-01-03T00:00:00+05:30",
+    "deadline_label": "Register by 3 Jan 2027, 12:00 AM IST (start of day)",
+    "region": "Asia",
+    "country": null,
+    "technologies": [
+      "Software",
+      "Open innovation"
+    ],
+    "eligibility": "Students, developers and beginners; individual entries only. No specific citizenship or residence rule is stated.",
+    "team_size": "1",
+    "prize": {
+      "amount": 12000,
+      "currency": "INR",
+      "label": "₹12,000 cash; partner benefits separately advertised"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Organizer problem statement"
+    ],
+    "official_url": "https://api.unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609",
+    "source_urls": [
+      "https://api.unstop.com/hackathons/asia-hackathon-2027-devharbour-1859609"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer lists eligibility as all; no explicit country restrictions. Confirm platform eligibility."
+    }
+  },
+  {
+    "last_verified": "2027-01-01",
+    "featured": false,
+    "added_at": "2027-01-01",
+    "updated_at": "2027-01-01",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "city": null,
+    "mode": "online",
+    "id": "hackindia-finnext-2027",
+    "name": "HackIndia Originals FIN//NEXT 2027",
+    "organizer": "HackIndia",
+    "description": "Virtual fintech challenge for Indian builders. Key dates show Jan 18 kickoff and Feb 28 finish; one overview section instead lists Feb 26, so confirm final submission timing. Registration is open with no published cutoff. Original solutions and disclosure of significant third-party/AI components required.",
+    "start_date": "2027-01-18",
+    "end_date": "2027-02-28",
+    "deadline": "2027-01-18",
+    "deadline_label": "Kickoff 18 Jan 2027; registration cutoff not stated",
+    "region": "Asia",
+    "country": "India",
+    "technologies": [
+      "Fintech",
+      "AI",
+      "Blockchain",
+      "Software"
+    ],
+    "eligibility": "Students, developers, professionals, researchers and startup founders across India. Rules allow individual or teams of 2–4; header says 2+, so solo applicants should confirm.",
+    "team_size": "1–4 (solo confirm)",
+    "prize": null,
+    "fee": "Free",
+    "tracks": [
+      "Digital payments",
+      "Fraud, identity and security",
+      "Lending and inclusion"
+    ],
+    "official_url": "https://hackindia.org/2027/hackindia-originals-finnext-2027",
+    "source_urls": [
+      "https://hackindia.org/2027/hackindia-originals-finnext-2027"
+    ],
+    "geographic_eligibility": {
+      "scope": "country",
+      "allowed_countries": [
+        "India"
+      ],
+      "excluded_countries": [],
+      "notes": "National virtual programme for participants across India."
+    }
+  },
+  {
     "id": "day-zero-amritapuri-2027",
     "name": "DAY ZERO 2027",
     "organizer": "Team Synapz, Amrita Vishwa Vidyapeetham",
@@ -12,7 +106,10 @@
     "country": "India",
     "city": "Vallikavu",
     "mode": "offline",
-    "technologies": ["Software", "Hardware"],
+    "technologies": [
+      "Software",
+      "Hardware"
+    ],
     "eligibility": "Students, developers, designers, builders, and aspiring founders. Teams need 2–4 members. No residency rule is stated.",
     "team_size": "2–4",
     "prize": {
@@ -22,7 +119,14 @@
     },
     "travel_sponsorship": null,
     "fee": "Free",
-    "tracks": ["Healthcare", "Automobile", "Defence", "Education", "Hardware", "Open innovation"],
+    "tracks": [
+      "Healthcare",
+      "Automobile",
+      "Defence",
+      "Education",
+      "Hardware",
+      "Open innovation"
+    ],
     "official_url": "https://day-zero27.devfolio.co/",
     "source_urls": [
       "https://day-zero27.devfolio.co/",
@@ -73,7 +177,7 @@
       "https://en.unesco-montpellier.org/water4future-students",
       "https://en.unesco-montpellier.org/events?date=2027-02-10"
     ],
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-31",
     "updated_at": "2026-12-31",
@@ -145,11 +249,11 @@
     "id": "coderave-2-longowal-2027",
     "name": "CODERAVE 2.0",
     "organizer": "Internwell SLIET Club",
-    "description": "Devfolio registration opens Jan 1 at noon IST and closes Jan 15, 11:59 PM IST with proposal PPT. Shortlisted teams pitch Feb 13; top five online teams build remotely in a 24-hour event Feb 13–14. Core work must be fresh; disclose existing work. Devfolio also mentions a campus track for SLIET students, while the event site emphasizes online entry; confirm local arrangements.",
+    "description": "Devfolio intake is now open; register and submit proposal PPT by Jan 15 at 11:59 PM IST. Shortlisted teams pitch Feb 13; top five national online teams build remotely in the 24-hour contest Feb 13–14. SLIET students have a separate on-campus track; core work must be fresh, disclose prior work.",
     "start_date": "2027-02-13",
     "end_date": "2027-02-14",
     "deadline": "2027-01-15T23:59:00+05:30",
-    "deadline_label": "Registration opens 1 Jan, noon IST; proposal due 15 Jan, 11:59 PM IST",
+    "deadline_label": "Proposal due 15 Jan 2027, 11:59 PM IST",
     "region": "Asia",
     "country": "India",
     "city": "Longowal",
@@ -172,12 +276,12 @@
       "https://coderave-2.devfolio.co/",
       "https://coderave-2.devfolio.co/schedule"
     ],
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-31",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
-    "registration_status": "unknown",
+    "registration_status": "open",
     "geographic_eligibility": {
       "scope": "country",
       "allowed_countries": [
@@ -1200,7 +1304,7 @@
       "https://aicommunitydays.ai/hackathon",
       "https://aicommunitydays.ai/hackathon/rules"
     ],
-    "last_verified": "2026-12-30",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-30",
@@ -1297,7 +1401,7 @@
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-31",
@@ -1449,7 +1553,7 @@
       "https://yai.sg/university/",
       "https://yai.sg/rules/"
     ],
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-31",
@@ -1887,7 +1991,7 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-18",
     "updated_at": "2026-12-28",
@@ -2281,22 +2385,22 @@
     }
   },
   {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-21",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "unknown",
     "travel_sponsorship": null,
     "fee": "Free",
     "id": "future-agi-hacks-2027",
     "name": "Future AGI Hacks",
     "organizer": "Geek Room × Future AGI",
-    "description": "Build and demonstrate a working AI agent using Future AGI to evaluate, guard, or observe. Public runnable repository and 2–3 minute demo due Jan 7, 11:59 PM IST. Declare work built before Dec 15. Pick a problem statement and one of five reliability tracks.",
+    "description": "Organizer now displays a Jan 15 registration cutoff and Jan 16–17 mentoring round with Jan 23 finale; older FAQ still says registration Dec 31 and submission Jan 7. Sign-in is required to check actual intake/submission dates. Public runnable agent repo and 2–3 minute demo; use Future AGI for evaluation, guardrails or observability; declare work predating Dec 15.",
     "start_date": "2026-12-15",
-    "end_date": "2027-01-16",
-    "deadline": "2026-12-31T23:59:00+05:30",
-    "deadline_label": "Register by 31 Dec 2026, 11:59 PM IST",
+    "end_date": "2027-01-23",
+    "deadline": "2027-01-15T23:59:00+05:30",
+    "deadline_label": "New banner: 15 Jan, 11:59 PM IST; older FAQ conflicts; confirm",
     "region": "Global",
     "country": null,
     "city": null,
@@ -2663,17 +2767,17 @@
     "adult_minimum": "18-plus"
   },
   {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-23",
-    "updated_at": "2026-12-23",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "travel_sponsorship": null,
     "id": "hackout-branchout-2027",
     "name": "HackOut! 2027: Technology for Good",
     "organizer": "BranchOut! Veritas Education Leaders",
-    "description": "Create a fresh project during January; planning and research before the event permitted. Every teammate must complete Devpost and BranchOut registration before hacking starts. Submit source/project files and a demo video up to 3 minutes by 31 Jan at 11:59 PM EST.",
+    "description": "Registration ended Jan 1 at midnight EST per official rules; the Feb 1 Devpost header is the submission cutoff, not registration. Enrolled teams build during January and submit source files and a demo up to 3 minutes by Jan 31 at 11:59 PM EST. AI use must be disclosed; AI-written code should be no more than about 30%.",
     "start_date": "2027-01-01",
     "end_date": "2027-01-31",
     "deadline": "2027-01-01T00:00:00-05:00",
@@ -3063,7 +3167,7 @@
     "id": "techacks-5-rajpura-2027",
     "name": "TecHacks 5.0",
     "organizer": "TecHacks",
-    "description": "24-hour in-person MLH member hackathon at Chitkara University, Punjab. Problem statements unlock at kickoff; food and rest provided, travel not covered. The Devfolio schedule closes 31 Dec at 11:59 PM IST, earlier than the 10 Jan date in organizer text; use the earlier date until confirmed.",
+    "description": "Organizer website and Devfolio schedule confirm registrations closed Dec 31. Two-day in-person MLH member event at Chitkara University; food and rest provided, travel not covered. Problem statements unlock at kickoff.",
     "start_date": "2027-01-15",
     "end_date": "2027-01-16",
     "deadline": "2026-12-31T23:59:00+05:30",
@@ -3083,7 +3187,7 @@
     "prize": {
       "amount": 60000,
       "currency": "INR",
-      "label": "₹60,000 headline; listed cash awards total ₹1.65 lakh (conflict)"
+      "label": "₹60,000 advertised cash (₹30k/₹20k/₹10k), plus partner prizes; Devfolio overview lists ₹6 lakh worth"
     },
     "travel_sponsorship": false,
     "fee": "Free",
@@ -3110,12 +3214,12 @@
       "notes": "Organizer welcomes anyone aged 18+; no explicit residency rule, must attend in Rajpura."
     },
     "adult_minimum": "18-plus",
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-25",
-    "updated_at": "2026-12-31",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
-    "registration_status": "open"
+    "registration_status": "closed"
   },
   {
     "id": "hackground-india-2-2027",
@@ -3371,7 +3475,7 @@
       ],
       "notes": "See the official rules for excluded Ukrainian regions and possible additional compliance exclusions."
     },
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-25",
     "updated_at": "2026-12-28",
@@ -3874,17 +3978,17 @@
     }
   },
   {
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-27",
-    "updated_at": "2026-12-27",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "unknown",
     "travel_sponsorship": null,
     "id": "innovate-2-pak-federation-2027",
     "name": "Innovate 2.0 — Empowering Businesses Using AI",
     "organizer": "Pakistan Federation / The World Federation",
-    "description": "Selected 25 teams build a functional AI business MVP and present a live demo, pitch and technical summary by Jan 17 noon PKT. Remote entry from six regional federations, or on-site in Karachi for local entrants. Community membership required.",
+    "description": "Selected 25 teams build an AI business MVP and present a demo, pitch and technical summary by Jan 17 noon PKT. The organizer still advertises Jan 1 registration (no time stated), but its registration form describes a review version whose entries are not saved. Confirm intake before sharing information. Community membership required.",
     "start_date": "2027-01-15",
     "end_date": "2027-01-17",
     "deadline": "2027-01-01",
@@ -4891,26 +4995,26 @@
     "eligibility": "Digital professionals worldwide may enter solo or in teams of 1–5. Organizer, jury, and relevant partner affiliates cannot compete; see official rules.",
     "team_size": "1–5",
     "prize": {
-    "amount": 4050,
-    "currency": "USD",
-    "label": "$4,050 cash pool across three tracks; $1,100 first place per track"
+      "amount": 4050,
+      "currency": "USD",
+      "label": "$4,050 cash pool across three tracks; $1,100 first place per track"
     },
     "travel_sponsorship": false,
     "fee": "Free",
     "tracks": [
       "Development & Engineering",
-    "Data & AI",
-    "Product & Business"
+      "Data & AI",
+      "Product & Business"
     ],
     "official_url": "https://genesis.smartsng.dev/en",
     "source_urls": [
       "https://genesis.smartsng.dev/en",
       "https://genesis.smartsng.dev/en/rules"
     ],
-  "last_verified": "2027-01-01",
+    "last_verified": "2027-01-01",
     "featured": false,
     "added_at": "2026-12-29",
-  "updated_at": "2027-01-01",
+    "updated_at": "2027-01-01",
     "verification_status": "verified",
     "registration_status": "open",
     "geographic_eligibility": {
