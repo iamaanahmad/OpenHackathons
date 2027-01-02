@@ -1,6 +1,211 @@
 [
   {
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
+    "featured": false,
+    "added_at": "2027-01-02",
+    "updated_at": "2027-01-02",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "city": null,
+    "country": null,
+    "mode": "online",
+    "region": "Global",
+    "id": "agentic-game-jam-1-2027",
+    "name": "Agentic Game Jam #1",
+    "organizer": "VibeAsk",
+    "description": "Free browser-game jam: fresh build Jan 9 00:00 UTC to Jan 11 00:00 UTC, when the first playable is required. Improve from community feedback and submit final update by Jan 15 00:00 UTC; voting ends Jan 17 20:00 UTC. Meaningful AI coding-agent use, human contribution and licensed assets must be disclosed. Optional VibeAsk playtesting is not required.",
+    "start_date": "2027-01-09",
+    "end_date": "2027-01-17",
+    "deadline": "2027-01-11T00:00:00Z",
+    "deadline_label": "First playable due 11 Jan, 00:00 UTC; no separate join cutoff stated",
+    "technologies": [
+      "Games",
+      "AI",
+      "Web"
+    ],
+    "eligibility": "Beginners and experienced creators worldwide; solo or team, one entry per team. Free browser-playable game required.",
+    "team_size": "Solo or team (cap unstated)",
+    "prize": {
+      "amount": 140,
+      "currency": "USD",
+      "label": "$140 cash plus separate $300 optional noncash playtest credits; payout methods pending"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Game development"
+    ],
+    "official_url": "https://itch.io/jam/agentic-game-jam-1",
+    "source_urls": [
+      "https://itch.io/jam/agentic-game-jam-1",
+      "https://github.com/iamaanahmad/OpenHackathons/issues/16"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide per organizer; award payout options may vary by country."
+    }
+  },
+  {
+    "last_verified": "2027-01-02",
+    "featured": false,
+    "added_at": "2027-01-02",
+    "updated_at": "2027-01-02",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "city": "Dakar",
+    "country": "Senegal",
+    "mode": "hybrid",
+    "region": "Africa",
+    "id": "senegal-hack-dakar-2027",
+    "name": "SENEGAL HACK 2027",
+    "organizer": "Le Berger HiTech / GLM Digital",
+    "description": "Apply online with a one-page idea note and selected track by Jan 16. About 20 teams selected around Mar 6; finalists attend CICES Dakar Mar 19–21. Build during the event and deliver a working prototype, 3-minute demo, 5-minute pitch and source for judges; winners receive 3–6 months of follow-up support.",
+    "start_date": "2027-03-19",
+    "end_date": "2027-03-21",
+    "deadline": "2027-01-16T23:59:00Z",
+    "deadline_label": "Apply by 16 Jan 2027, 11:59 PM Dakar time (UTC)",
+    "technologies": [
+      "Software",
+      "AI",
+      "Data",
+      "Civic technology"
+    ],
+    "eligibility": "Anyone aged 18+ on March 19; no diploma or experience requirement. Teams must include at least one technical member; solo applicants can be matched.",
+    "adult_minimum": "18-plus",
+    "team_size": "3–5; solo applicants accepted",
+    "prize": {
+      "amount": 5000000,
+      "currency": "XOF",
+      "label": "5,000,000 FCFA prize fund across five team awards; payment terms to winners"
+    },
+    "fee": "Free",
+    "tracks": [
+      "Cybersecurity",
+      "AI and data",
+      "Fintech and inclusion",
+      "Health",
+      "Agriculture and environment",
+      "Education",
+      "Mobility",
+      "Smart city"
+    ],
+    "official_url": "https://senegalhack.com/",
+    "source_urls": [
+      "https://senegalhack.com/",
+      "https://senegalhack.com/reglement"
+    ],
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "National Senegal-focused event; rules state no nationality requirement, but confirm international eligibility. Finalists attend Dakar."
+    }
+  },
+  {
+    "last_verified": "2027-01-02",
+    "featured": false,
+    "added_at": "2027-01-02",
+    "updated_at": "2027-01-02",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "city": null,
+    "country": null,
+    "mode": "online",
+    "region": "Global",
+    "id": "quanthacks-simulated-markets-2027",
+    "name": "QuantHacks 2027",
+    "organizer": "QuantHacks",
+    "description": "Student programming competition using fictional market assets and virtual funds, with no real-money trade. Use the Python starter kit and submit a repo, research report up to 3 pages and demo up to 3 minutes by Feb 10. Devpost advertises up to $23,000 including retail-valued memberships, services and participant perks; explicitly no cash payout.",
+    "start_date": "2027-01-10",
+    "end_date": "2027-02-10",
+    "deadline": "2027-02-10T23:59:00-08:00",
+    "deadline_label": "Project due 10 Feb, 11:59 PM PST; separate join cutoff unstated",
+    "technologies": [
+      "Python",
+      "Fintech",
+      "Simulation"
+    ],
+    "eligibility": "Students at or above the legal age of majority in their country of residence; worldwide subject to platform exclusions. No prior trading experience required.",
+    "adult_minimum": "majority",
+    "team_size": "1–4",
+    "prize": {
+      "amount": 23000,
+      "currency": "USD",
+      "label": "Up to $23,000 advertised retail value of memberships, services and perks; no cash"
+    },
+    "fee": null,
+    "tracks": [
+      "Simulated markets",
+      "Quantitative finance"
+    ],
+    "official_url": "https://quanthacks.devpost.com/",
+    "source_urls": [
+      "https://quanthacks.devpost.com/",
+      "https://quanthacks.devpost.com/rules",
+      "https://quanthacks.pages.dev/"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide students subject to Devpost standard exclusions and age of majority."
+    }
+  },
+  {
+    "last_verified": "2027-01-02",
+    "featured": false,
+    "added_at": "2027-01-02",
+    "updated_at": "2027-01-02",
+    "verification_status": "verified",
+    "registration_status": "open",
+    "travel_sponsorship": null,
+    "city": null,
+    "country": null,
+    "mode": "online",
+    "region": "Global",
+    "id": "innovation-ai-butt-networks-2027",
+    "name": "Innovation AI 2027",
+    "organizer": "Butt Networks",
+    "description": "Build a functional AI product during Jan 15–22. Submit a live deployment, public code repository, screenshots, tech stack, AI usage details and demo up to 3 minutes before 9 PM PKT Jan 22. Organizer lists six certificate awards, not cash.",
+    "start_date": "2027-01-15",
+    "end_date": "2027-01-22",
+    "deadline": "2027-01-22T21:00:00+05:00",
+    "deadline_label": "Project due 22 Jan, 9 PM PKT; separate join cutoff unstated",
+    "technologies": [
+      "AI",
+      "Web",
+      "Software"
+    ],
+    "eligibility": "Builders worldwide age 13+, subject to Devpost standard exclusions; solo or teams.",
+    "team_size": "Solo or team (cap unstated)",
+    "prize": null,
+    "fee": null,
+    "tracks": [
+      "AI agents",
+      "Developer tools",
+      "Health and education",
+      "Consumer and creative AI",
+      "Climate and sustainability",
+      "E-commerce"
+    ],
+    "official_url": "https://innovation-ai.devpost.com/",
+    "source_urls": [
+      "https://innovation-ai.devpost.com/",
+      "https://innovation-ai.devpost.com/rules"
+    ],
+    "geographic_eligibility": {
+      "scope": "global",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Worldwide per organizer; standard Devpost exclusions apply."
+    }
+  },
+  {
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2027-01-01",
     "updated_at": "2027-01-01",
@@ -177,7 +382,7 @@
       "https://en.unesco-montpellier.org/water4future-students",
       "https://en.unesco-montpellier.org/events?date=2027-02-10"
     ],
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-31",
     "updated_at": "2026-12-31",
@@ -1301,7 +1506,7 @@
       "https://aicommunitydays.ai/hackathon",
       "https://aicommunitydays.ai/hackathon/rules"
     ],
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-30",
@@ -1398,7 +1603,7 @@
       "https://innerve-11.devfolio.co/schedule",
       "https://www.innerve.tech/"
     ],
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-31",
@@ -1550,7 +1755,7 @@
       "https://yai.sg/university/",
       "https://yai.sg/rules/"
     ],
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-15",
     "updated_at": "2026-12-31",
@@ -1988,20 +2193,20 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-18",
-    "updated_at": "2026-12-28",
+    "updated_at": "2027-01-02",
     "verification_status": "verified",
     "registration_status": "open",
     "id": "acm-codenite-gwalior-2027",
     "name": "ACM CodeNite 2027",
     "organizer": "ACM Student Chapter, MITS-DU Gwalior",
-    "description": "Submit an idea deck online. Shortlisted teams must attend the 12-hour finale at MITS Gwalior on 17 Jan. The deck is due 3 Jan at 11:59 PM IST, after the separate registration cutoff.",
+    "description": "Registration extended to Jan 10 at the start of day per Unstop; compulsory idea deck due Jan 10 at 11:59 PM IST. Top 50 teams invited to the 12-hour on-campus finale at MITS Gwalior, Jan 17.",
     "start_date": "2026-12-14",
     "end_date": "2027-01-17",
-    "deadline": "2027-01-03T00:00:00+05:30",
-    "deadline_label": "Register before midnight starting 3 Jan 2027 IST",
+    "deadline": "2027-01-10T00:00:00+05:30",
+    "deadline_label": "Register by 10 Jan, midnight IST; PPT due 10 Jan, 11:59 PM IST",
     "region": "Asia",
     "country": "India",
     "city": "Gwalior",
@@ -2286,10 +2491,10 @@
   },
   {
     "travel_sponsorship": null,
-    "last_verified": "2026-12-31",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-20",
-    "updated_at": "2026-12-20",
+    "updated_at": "2027-01-02",
     "verification_status": "verified",
     "registration_status": "open",
     "id": "innovart-hack-day-2027",
@@ -2309,7 +2514,7 @@
       "Media",
       "UI/UX"
     ],
-    "eligibility": "International, any skill level; the organizer welcomes all ages, but the required Devpost submission lists ages 13+.",
+    "eligibility": "Organizer rules welcome all ages and levels, but Devpost eligibility currently lists students aged 13+; non-students should confirm before submitting.",
     "team_size": null,
     "prize": null,
     "fee": "Free",
@@ -2870,7 +3075,7 @@
     }
   },
   {
-    "last_verified": "2026-12-24",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-24",
     "updated_at": "2026-12-24",
@@ -4310,10 +4515,10 @@
     }
   },
   {
-    "last_verified": "2026-12-30",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-28",
-    "updated_at": "2026-12-30",
+    "updated_at": "2027-01-02",
     "verification_status": "verified",
     "registration_status": "open",
     "travel_sponsorship": null,
@@ -4324,15 +4529,15 @@
       "currency": "INR",
       "label": "₹1.7 lakh cash advertised in event-specific brochure"
     },
-    "fee": "Organizer advertises ₹499/team through 2 Jan, ₹699 thereafter; Unstop currently shows ₹699; check checkout",
+    "fee": "Organizer advertises ₹499/team through 4 Jan, ₹699 thereafter; Unstop shows ₹699; check checkout",
     "id": "ignisia-agentic-ai-pune-2027",
     "name": "Ignisia 2027: Agentic AI Hackathon",
     "organizer": "MIT-WPU Department of Polytechnic and Skill Development / Ignisia Club",
-    "description": "Problems released Jan 3, online PPT qualifier Jan 14–19, results Jan 20 per organizer. Unstop still closes Jan 4, earlier than website Jan 6; use earlier cutoff. Finalists build fresh agents in Pune Feb 26 noon–Feb 27 noon, with live GitHub commits, jury feedback and demo. Meals and campus stay for outstation finalists included; travel is not funded. Visa invitation letters available for international finalists.",
+    "description": "Problem statements released Jan 3, online PPT qualifier Jan 14–19, results Jan 20 per earlier organizer schedule. Unstop extended registration to Jan 6; organizer site says Jan 8, so use earlier cutoff. Finalists build fresh agents in Pune Feb 26 noon–Feb 27 noon, with live GitHub commits, jury feedback and demo. Meals and campus stay for outstation finalists included; travel not funded; visa invitation letters available.",
     "start_date": "2027-01-14",
     "end_date": "2027-02-27",
-    "deadline": "2027-01-04T23:59:00+05:30",
-    "deadline_label": "Register by 4 Jan 2027, 11:59 PM IST (Unstop); site says 6 Jan",
+    "deadline": "2027-01-06T23:59:00+05:30",
+    "deadline_label": "Register by 6 Jan, 11:59 PM IST (Unstop); site says 8 Jan",
     "region": "Asia",
     "mode": "hybrid",
     "technologies": [
@@ -4975,7 +5180,7 @@
     "id": "genesis-winter-2027",
     "name": "SMARTSNG: GENESIS Winter 2027",
     "organizer": "International Association of Software Developers",
-    "description": "Join a free solo or team challenge. Register by Jan 2 at noon UTC+3. Partner tasks arrive Jan 3, and results are due Jan 7 at 18:00 UTC+3. The exact task and upload format appear in the entrant dashboard at release.",
+    "description": "Registration deadline Jan 2 noon UTC+3 has elapsed. Entrants receive partner tasks Jan 3; submit in dashboard by Jan 7 at 18:00 UTC+3, judging Jan 8–12 and awards Jan 12.",
     "start_date": "2027-01-03",
     "end_date": "2027-01-12",
     "deadline": "2027-01-02T12:00:00+03:00",
@@ -5008,12 +5213,12 @@
       "https://genesis.smartsng.dev/en",
       "https://genesis.smartsng.dev/en/rules"
     ],
-    "last_verified": "2027-01-01",
+    "last_verified": "2027-01-02",
     "featured": false,
     "added_at": "2026-12-29",
-    "updated_at": "2027-01-01",
+    "updated_at": "2027-01-02",
     "verification_status": "verified",
-    "registration_status": "open",
+    "registration_status": "closed",
     "geographic_eligibility": {
       "scope": "global",
       "allowed_countries": [],
