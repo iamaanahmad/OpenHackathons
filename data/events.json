@@ -5323,5 +5323,43 @@
       "excluded_countries": [],
       "notes": "No geographic restriction published; event is listed in Kolkata, India."
     }
+  },
+  {
+    "id": "hacktonix-27-kolkata-2027",
+    "name": "Hacktonix'27",
+    "organizer": "Team XplOriCa at Phoenix, Future Institute of Engineering and Management",
+    "description": "A free 24-hour in-person hackathon in Kolkata. Registration opens January 15. The organizer states teams of two to four; participant eligibility, entry deliverables, and prizes are not stated.",
+    "start_date": "2027-03-27",
+    "end_date": "2027-03-28",
+    "deadline": "2027-03-01T09:00:00+05:30",
+    "deadline_label": "Register by 1 Mar 2027, 9:00 AM IST; opens 15 Jan",
+    "region": "Asia",
+    "country": "India",
+    "city": "Kolkata",
+    "mode": "offline",
+    "technologies": [],
+    "eligibility": "Not stated by organizer.",
+    "team_size": "2–4",
+    "prize": null,
+    "travel_sponsorship": null,
+    "fee": "Free",
+    "tracks": [],
+    "official_url": "https://hacktonix-27.devfolio.co/",
+    "source_urls": [
+      "https://hacktonix-27.devfolio.co/",
+      "https://hacktonix-27.devfolio.co/schedule"
+    ],
+    "last_verified": "2027-01-02",
+    "featured": false,
+    "added_at": "2027-01-02",
+    "updated_at": "2027-01-02",
+    "verification_status": "verified",
+    "registration_status": "unknown",
+    "geographic_eligibility": {
+      "scope": "unknown",
+      "allowed_countries": [],
+      "excluded_countries": [],
+      "notes": "Organizer does not state residency or nationality rules."
+    }
   }
 ]
