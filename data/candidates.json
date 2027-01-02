@@ -1,15 +1,31 @@
 [
   {
-    "title": "HACK2027",
-    "discovery_url": "https://hack2027.devfolio.co/",
+    "title": "OpenAI hackathon - OpenAI",
+    "discovery_url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBXamVVZDdwYlF5UjJaQnJMLWItdDgzN3ZCelowVkl2QjNxejV4cDVYRjA1YVUzZms2RERkNXI2Z3REZVc3V3JLenc0eXgxV0lwR3lTeQ",
+    "source": "Google News",
+    "query": "hackathon España",
+    "status": "unverified",
+    "discovered_on": "2027-01-02"
+  },
+  {
+    "title": "National Space Hackathon 2027 Registration Open, IIT Delhi Invites UG and PG Students - College Mentor",
+    "discovery_url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQbGJnMklDVXRMUEdLUTRUbW1kMEdvelZ2OGs3VWFMdFpsY1lyYThnQ0FrVFVnR3k3aWhIUUI0VWRhQVFEMEk0ODNQSnp3dDNrbUd0Y0tnakZnd0xVdkx3TmpaTW1IVk9YdGRCTmNlZFR0UEZJczVTZTdadlZSeF9qbHZ6M0pUNXRvUjNLejBHaDljNGVoNE02aHJFXzdJMFRjY2ZrSHYzX2xFODVucks4am8zbjFodw",
+    "source": "Google News",
+    "query": "Unstop hackathon 2027 registration",
+    "status": "unverified",
+    "discovered_on": "2027-01-02"
+  },
+  {
+    "title": "Hacktonix'27",
+    "discovery_url": "https://hacktonix-27.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
-    "discovered_on": "2027-01-01"
+    "discovered_on": "2027-01-02"
   },
   {
-    "title": "EDUC-A-THON '27",
-    "discovery_url": "https://educathon.devfolio.co/",
+    "title": "HACK2027",
+    "discovery_url": "https://hack2027.devfolio.co/",
     "source": "Devfolio",
     "query": "https://devfolio.co/hackathons",
     "status": "unverified",
